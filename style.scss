@@ -1331,6 +1331,7 @@ a.tl-title:focus {
 .sv-sub {
   display: block;
   margin-top: 1px;
+  word-break: keep-all; // 한글을 단어 중간에서 끊지 않음
   font-size: 0.76rem;
   line-height: 1.5;
   color: #66625a;
