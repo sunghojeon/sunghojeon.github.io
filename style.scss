@@ -1253,3 +1253,328 @@ a.tl-title:focus {
 // ... Otherwise it really bloats up the top of the CSS file and makes it difficult to find the start
 @import "highlights";
 @import "svg-icons";
+
+// About — Professional Service: Standards & International Roles timeline (gantt) + Other Service list (2026-12-19)
+// 색은 사이트 값 그대로: 금색 #9a7a3a, 글자 #141414, 흐린 글자 #66625a, 바탕 #faf9f5.
+
+.svc-gantt {
+  margin: 1.3rem 0 0;
+}
+
+.gt-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin: 0 0 0.5rem;
+  font-size: 0.74rem;
+  color: #66625a;
+}
+
+.gt-key {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.gt-key i {
+  display: inline-block;
+  flex: none;
+}
+
+.gt-key .k-bar {
+  width: 22px;
+  height: 8px;
+  border-radius: 4px;
+  background: #9a7a3a;
+}
+
+.gt-key .k-early {
+  background: #faf9f5;
+  box-shadow: inset 0 0 0 1.5px #9a7a3a;
+}
+
+.gt-key .k-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #141414;
+}
+
+.gt-key .k-arrow {
+  width: 0;
+  height: 0;
+  border-left: 7px solid #9a7a3a;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+}
+
+.gt-row {
+  display: grid;
+  // 사이드바 옆 좁은 본문(약 590px)에서도 트랙이 남도록 왼쪽 칸은 최대 42%
+  // GitHub Pages 기본 빌드의 Sass는 min()을 자기 함수로 읽어 px·% 단위 오류를 내므로 unquote로 그대로 넘긴다
+  grid-template-columns: unquote("min(320px, 42%)") 1fr;
+  column-gap: 18px;
+}
+
+.gt-label {
+  padding: 7px 0;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  border-bottom: 1px solid rgba(20, 20, 20, 0.06);
+}
+
+.gt-label strong {
+  font-weight: 600;
+}
+
+.gt-sub,
+.sv-sub {
+  display: block;
+  margin-top: 1px;
+  font-size: 0.76rem;
+  line-height: 1.5;
+  color: #66625a;
+}
+
+.gt-sub a,
+.sv-sub a {
+  color: #66625a;
+  border-bottom: 1px dotted #b8b2a4;
+  white-space: nowrap;
+}
+
+.gt-sub a:hover,
+.gt-sub a:focus,
+.sv-sub a:hover,
+.sv-sub a:focus {
+  color: #846433;
+  border-color: #846433;
+}
+
+// 연도 칸: 세로 실선 한 줄씩(1년 = 축 길이의 1/--gt-years, 값은 make_gantt.py가 넣음)
+// margin-right: 진행 중 화살표가 오른쪽 끝에서 잘리지 않게
+.gt-track {
+  position: relative;
+  min-height: 30px;
+  margin-right: 12px;
+  border-bottom: 1px solid rgba(20, 20, 20, 0.06);
+  border-right: 1px solid rgba(20, 20, 20, 0.07);
+  background-image: linear-gradient(to right, rgba(20, 20, 20, 0.07) 1px, transparent 1px);
+  background-size: calc(100% / var(--gt-years, 14)) 100%;
+}
+
+.gt-bar {
+  position: absolute;
+  top: 50%;
+  height: 10px;
+  margin-top: -5px;
+  min-width: 8px;
+  border-radius: 4px;
+  background: #9a7a3a;
+}
+
+// 같은 줄의 앞 단계(예: WG8027 간사 → 의장): 빈 막대, 뒤 막대와 2px 띄움
+.gt-bar--early {
+  background: #faf9f5;
+  box-shadow: inset 0 0 0 1.5px #9a7a3a;
+  border-right: 2px solid #faf9f5;
+}
+
+// 진행 중: 오른쪽 끝을 화살표로
+.gt-bar--on {
+  border-radius: 4px 0 0 4px;
+}
+
+.gt-bar--on::after {
+  content: "";
+  position: absolute;
+  right: -7px;
+  top: 0;
+  border-left: 7px solid #9a7a3a;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+}
+
+.gt-dot {
+  position: absolute;
+  top: 50%;
+  width: 9px;
+  height: 9px;
+  margin: -4.5px 0 0 -4.5px;
+  border-radius: 50%;
+  background: #141414;
+  box-shadow: 0 0 0 2px #faf9f5;
+  border-bottom: none;
+  cursor: default;
+}
+
+// 링크가 있는 점(기고서·보고서·학회 페이지)
+a.gt-dot {
+  cursor: pointer;
+}
+
+a.gt-dot:hover,
+a.gt-dot:focus {
+  background: #846433;
+}
+
+a.gt-dot:focus-visible {
+  outline: 2px solid #846433;
+  outline-offset: 3px;
+}
+
+// 마우스로 잡기 쉽게 보이지 않는 범위를 넓힘
+.gt-dot::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+}
+
+// 하위 반(예: RRA 위원회 아래 KS X 3156 연구반): 위 줄과 밑줄 없이 붙이고,
+// 이름을 들여 꺾은 연결선을 긋고, 막대를 조금 가늘게
+.gt-row--parent .gt-label,
+.gt-row--parent .gt-track {
+  border-bottom-color: transparent;
+}
+
+.gt-row--child .gt-label {
+  position: relative;
+  padding-top: 0;
+  padding-left: 22px;
+}
+
+.gt-row--child .gt-label::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 0;
+  width: 9px;
+  height: 0.8em;
+  border-left: 1px solid #b8b2a4;
+  border-bottom: 1px solid #b8b2a4;
+}
+
+// 하위 줄이 더 이어지면(├) 세로선을 줄 끝까지
+.gt-row--more .gt-label::after {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 0;
+  bottom: 0;
+  border-left: 1px solid #b8b2a4;
+}
+
+.gt-row--child .gt-bar {
+  height: 6px;
+  margin-top: -3px;
+}
+
+.gt-row--child .gt-bar--on::after {
+  border-left-width: 5px;
+  border-top-width: 3px;
+  border-bottom-width: 3px;
+  right: -5px;
+}
+
+// 축
+.gt-axis .gt-label,
+.gt-axis .gt-track {
+  border-bottom: 1px solid rgba(20, 20, 20, 0.18);
+}
+
+.gt-axis .gt-track {
+  min-height: 24px;
+}
+
+.gt-year {
+  position: absolute;
+  bottom: 3px;
+  transform: translateX(-50%);
+  font-size: 0.7rem;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: #66625a;
+}
+
+// 묶음 제목(International / National)
+.gt-grp .gt-label {
+  padding: 16px 0 4px;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #66625a;
+}
+
+.gt-grp .gt-track {
+  min-height: 0;
+}
+
+// Other Service — 간트 왼쪽 글과 같은 두 줄 짜임(직함 · 기관 / 회색 세부) + 오른쪽 연도 칸
+.sv-list {
+  margin: 1.3rem 0 0;
+}
+
+.sv-grp {
+  padding: 16px 0 4px;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #66625a;
+  border-bottom: 1px solid rgba(20, 20, 20, 0.06);
+}
+
+.sv-grp:first-child {
+  padding-top: 0;
+}
+
+.sv-row {
+  display: grid;
+  grid-template-columns: 1fr 8em;
+  column-gap: 18px;
+  padding: 7px 0;
+  border-bottom: 1px solid rgba(20, 20, 20, 0.06);
+}
+
+.sv-main {
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.sv-main strong {
+  font-weight: 600;
+}
+
+.sv-when {
+  padding-top: 0.25em;
+  font-size: 0.76rem;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+  color: #66625a;
+  white-space: nowrap;
+}
+
+@media screen and (max-width: 640px) {
+  .sv-row {
+    grid-template-columns: 1fr auto;
+  }
+
+  .gt-row {
+    grid-template-columns: 1fr;
+  }
+
+  .gt-label {
+    border-bottom: none;
+    padding-bottom: 2px;
+  }
+
+  .gt-track {
+    min-height: 22px;
+  }
+
+  .gt-axis .gt-label,
+  .gt-grp .gt-track {
+    display: none;
+  }
+}
