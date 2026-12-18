@@ -8,7 +8,7 @@ hide_page_title: true
 ## At a Glance
 
 - **Senior R&D Engineer (Deputy Director), MBC** — Broadcast RTK (eGPS) commercialization & global expansion, ATSC 3.0 data services (2025–)
-- **Standards** — Secretary of TTA PG802 (terrestrial broadcasting) and WG80210 (drone-based antenna measurement); lead of the KS X 3156 revision study group; ITU-R WP6A Korea delegate
+- **Standards** — Secretary of TTA PG802 (terrestrial broadcasting) and WG80210 (drone-based antenna measurement); lead of the KS X 3156 revision study group; ITU-R WP6A Korea delegate (2014–15, 2020–21); member of IEEE BTSC
 - **Academia** — Ph.D. (Yonsei Univ.), IEEE Senior Member, IEEE BMSB TPC Co-Chair (2019–2023), publications in *IEEE Transactions on Broadcasting* and more
 - **Flagship project** — Broadcast RTK (eGPS): world-first commercial cm-level positioning over terrestrial broadcast, expanding to the U.S. · India · Brazil
 
@@ -71,83 +71,85 @@ hide_page_title: true
   </div>
 </div>
 
-## Professional Memberships & Service
+## Professional Service
 
-### IEEE
+### Standards & International Roles
 
-<div class="svc">
-  <div class="svc-group">The Institute of Electrical and Electronics Engineers (<a href="https://ieeexplore.ieee.org/author/37292893500">IEEE</a>)</div>
-  <div class="svc-item"><span class="svc-label"><a href="https://ieee-collabratec.ieee.org/app/p/SunghoJeon11818">Senior Member</a></span><span class="svc-date">2020.10</span></div>
-  <div class="svc-item"><span class="svc-label">Member</span><span class="svc-date">2007.03 – 2020.10</span></div>
-  <div class="svc-item"><span class="svc-label">Student Member</span><span class="svc-date">2005.09 – 2007.02</span></div>
+<div class="svc-gantt" style="--gt-years:14" role="figure" aria-label="Timeline of standards and international roles, 2013 to present">
+  <div class="gt-legend"><span class="gt-key"><i class="k-bar"></i>role</span><span class="gt-key"><i class="k-bar k-early"></i>earlier role in the same group</span><span class="gt-key"><i class="k-dot"></i>contribution · report</span><span class="gt-key"><i class="k-arrow"></i>ongoing</span></div>
+  <div class="gt-row gt-axis"><div class="gt-label"></div><div class="gt-track"><span class="gt-year" style="left:10.71%">2014</span><span class="gt-year" style="left:25.00%">2016</span><span class="gt-year" style="left:39.29%">2018</span><span class="gt-year" style="left:53.57%">2020</span><span class="gt-year" style="left:67.86%">2022</span><span class="gt-year" style="left:82.14%">2024</span><span class="gt-year" style="left:96.43%">2026</span></div></div>
+  <div class="gt-row gt-grp"><div class="gt-label">ITU</div><div class="gt-track"></div></div>
+  <div class="gt-row gt-row--parent">
+    <div class="gt-label" title="한국ITU연구위원회 SG6 연구반"><strong>Member</strong> · <a href="https://www.koreaitu.or.kr/ITU_R/user_menu6/index.do?menu_gubun=mid&amp;menu_no=2&amp;menu_no2=6&amp;menu_no3=&amp;params=">Korea ITU Committee, SG6</a><span class="gt-sub">Broadcasting Service study group · since 2013</span></div>
+    <div class="gt-track"><span class="gt-bar gt-bar--on" style="left:5.95%;right:0" title="Member, Korea ITU Committee, SG6 · Nov 2013 – present"></span></div>
+  </div>
+  <div class="gt-row gt-row--child">
+    <div class="gt-label"><strong>Korea Delegate</strong> · ITU-R WP6A<span class="gt-sub">2014 – 2015, 2020 – 2021 · input contributions <a href="https://www.itu.int/md/R12-WP6A-C-0413/en">C-0413</a> · <a href="https://www.itu.int/md/R12-WP6A-C-0561/en">C-0561</a> · <a href="https://www.itu.int/md/R19-WP6A-C-0105/en">C-0105</a> · <a href="https://www.itu.int/md/R19-WP6A-C-0171/en">C-0171</a> · <a href="https://www.itu.int/md/R19-WP6A-C-0240/en">C-0240</a></span></div>
+    <div class="gt-track"><span class="gt-bar" style="left:8.33%;width:calc(15.48% - 8.33%)" title="Korea Delegate, ITU-R WP6A · Mar 2014 – Feb 2015"></span><span class="gt-bar" style="left:55.36%;width:calc(63.10% - 55.36%)" title="Korea Delegate, ITU-R WP6A · Oct 2020 – Oct 2021"></span><a class="gt-dot" style="left:8.79%" title="C-0413 · Mar 2014" href="https://www.itu.int/md/R12-WP6A-C-0413/en" aria-label="C-0413 · Mar 2014"></a><a class="gt-dot" style="left:15.13%" title="C-0561 · Feb 2015" href="https://www.itu.int/md/R12-WP6A-C-0561/en" aria-label="C-0561 · Feb 2015"></a><a class="gt-dot" style="left:55.46%" title="C-0105 · Oct 2020" href="https://www.itu.int/md/R19-WP6A-C-0105/en" aria-label="C-0105 · Oct 2020"></a><a class="gt-dot" style="left:58.59%" title="C-0171 · Mar 2021" href="https://www.itu.int/md/R19-WP6A-C-0171/en" aria-label="C-0171 · Mar 2021"></a><a class="gt-dot" style="left:62.82%" title="C-0240 · Oct 2021" href="https://www.itu.int/md/R19-WP6A-C-0240/en" aria-label="C-0240 · Oct 2021"></a></div>
+  </div>
+  <div class="gt-row gt-grp"><div class="gt-label">TTA</div><div class="gt-track"></div></div>
+  <div class="gt-row gt-row--parent">
+    <div class="gt-label" title="지상파방송 프로젝트 그룹"><strong>Secretary</strong> · <a href="https://committee.tta.or.kr/standard/general.jsp?commit_code=PG802&amp;firstDepthCode=TC8&amp;secondDepthCode=PG802&amp;thirdDepthCode=">TTA PG802</a><span class="gt-sub">Terrestrial Broadcasting Project Group · since 2020</span></div>
+    <div class="gt-track"><span class="gt-bar gt-bar--on" style="left:50.60%;right:0" title="Secretary, TTA PG802 · Feb 2020 – present"></span></div>
+  </div>
+  <div class="gt-row gt-row--child gt-row--parent gt-row--more">
+    <div class="gt-label" title="지상파UHD RF 정합테스트 실무반"><strong>Chair</strong> · <a href="https://committee.tta.or.kr/standard/general.jsp?commit_code=WG8027&amp;firstDepthCode=TC8&amp;secondDepthCode=PG802&amp;thirdDepthCode=WG8027">WG8027</a><span class="gt-sub">Terrestrial UHD RF Conformance Testing · Secretary 2016 – 2018, Chair 2018 – 2023</span></div>
+    <div class="gt-track"><span class="gt-bar gt-bar--early" style="left:24.40%;width:calc(36.31% - 24.40%)" title="Secretary, WG8027 · Jun 2016 – Feb 2018"></span><span class="gt-bar" style="left:36.31%;width:calc(77.98% - 36.31%)" title="Chair, WG8027 · Feb 2018 – Nov 2023"></span></div>
+  </div>
+  <div class="gt-row gt-row--child">
+    <div class="gt-label" title="방송대역 안테나 특성 및 현장 측정 방법 실무반"><strong>Secretary</strong> · <a href="https://committee.tta.or.kr/standard/schedule_view.jsp?thirdDepthCode=WG80210&amp;secondDepthCode=PG802&amp;thirdSubmit=%BC%B1%C5%C3&amp;meeting_no=ME-WG80210-002&amp;commit_code=WG80210">WG80210</a><span class="gt-sub">VHF/UHF broadcast antenna &amp; field (drone-based) measurement · since 2024</span></div>
+    <div class="gt-track"><span class="gt-bar gt-bar--on" style="left:83.33%;right:0" title="Secretary, WG80210 · Sep 2024 – present"></span></div>
+  </div>
+  <div class="gt-row">
+    <div class="gt-label" title="ICT 국제표준화 전문가"><strong>ICT International Standardization Expert</strong> · TTA<span class="gt-sub">Broadcasting · since 2026</span></div>
+    <div class="gt-track"><span class="gt-bar gt-bar--on" style="left:97.62%;right:0" title="ICT International Standardization Expert, TTA · Sep 2026 – present"></span></div>
+  </div>
+  <div class="gt-row gt-grp"><div class="gt-label">IEEE · ABU</div><div class="gt-track"></div></div>
+  <div class="gt-row">
+    <div class="gt-label"><strong>Co-Project Manager</strong> · <a href="https://www.abu.org.my/2019/05/04/study-topics-projects/">ABU T/NGTB</a><span class="gt-sub">Next Generation Terrestrial Broadcasting, Distribution Topic Area · 2022 – 2025 · reports <a href="https://www.abu.org.my/wp-content/uploads/2012/04/7-Topic-Chairmans-Report-Transmission.pdf">2022</a> · <a href="https://www.abu.org.my/wp-content/uploads/2024/11/T-24-7-Distribution.pdf">2024</a></span></div>
+    <div class="gt-track"><span class="gt-bar" style="left:64.29%;width:calc(92.86% - 64.29%)" title="Co-Project Manager, ABU T/NGTB · Jan 2022 – Dec 2025"></span><a class="gt-dot" style="left:70.74%" title="Transmission topic report · Nov 2022" href="https://www.abu.org.my/wp-content/uploads/2012/04/7-Topic-Chairmans-Report-Transmission.pdf" aria-label="Transmission topic report · Nov 2022"></a><a class="gt-dot" style="left:83.91%" title="Distribution topic report · Sep 2024" href="https://www.abu.org.my/wp-content/uploads/2024/11/T-24-7-Distribution.pdf" aria-label="Distribution topic report · Sep 2024"></a></div>
+  </div>
+  <div class="gt-row">
+    <div class="gt-label"><strong>Member</strong> · <a href="https://sagroups.ieee.org/btsc/">IEEE BTSC</a><span class="gt-sub">Broadcast Technology Standards Committee · since 2023 · <a href="https://standards.ieee.org/ieee/3420/11369/">P3420</a>, <a href="https://standards.ieee.org/ieee/3420.1/11830/">P3420.1</a>, <a href="https://standards.ieee.org/ieee/3421/11370/">P3421</a></span></div>
+    <div class="gt-track"><span class="gt-bar gt-bar--on" style="left:74.40%;right:0" title="Member, IEEE BTSC · Jun 2023 – present"></span></div>
+  </div>
+  <div class="gt-row gt-grp"><div class="gt-label">RRA</div><div class="gt-track"></div></div>
+  <div class="gt-row gt-row--parent">
+    <div class="gt-label" title="국립전파연구원 방송기술전문위원회"><strong>Member</strong> · RRA Broadcasting Technology Expert Committee<span class="gt-sub">National Radio Research Agency · since 2024</span></div>
+    <div class="gt-track"><span class="gt-bar gt-bar--on" style="left:80.36%;right:0" title="Member, RRA Broadcasting Technology Expert Committee · Apr 2024 – present"></span></div>
+  </div>
+  <div class="gt-row gt-row--child">
+    <div class="gt-label" title="지상파 디지털 TV 방송 송수신 정합표준 개정 연구반"><strong>Lead</strong> · KS X 3156 Revision Study Group<span class="gt-sub">Terrestrial DTV transmission/reception standard · since 2025</span></div>
+    <div class="gt-track"><span class="gt-bar gt-bar--on" style="left:89.29%;right:0" title="Lead, KS X 3156 Revision Study Group · Jul 2025 – present"></span></div>
+  </div>
 </div>
 
-### International Standards & Projects
+### Other Service
 
-<div class="svc">
-  <div class="svc-group">Delegate, Republic of Korea (Member States), ITU-R WP6A</div>
-  <div class="svc-item svc-item--sub"><span class="svc-label">Input contribution <a href="http://www.itu.int/md/R12-WP6A-C-0413/en">WP6A C-0413</a></span><span class="svc-date">2014.03.25 – 04.02</span></div>
-  <div class="svc-item svc-item--sub"><span class="svc-label">Input contribution <a href="http://www.itu.int/md/R12-WP6A-C-0561/en">WP6A C-0561</a></span><span class="svc-date">2015.02.13 – 20</span></div>
-  <div class="svc-item svc-item--sub"><span class="svc-label">Input contribution <a href="https://www.itu.int/md/R19-WP6A-C-0105/en">WP6A C-0105</a></span><span class="svc-date">2020.10.06 – 14</span></div>
-  <div class="svc-item svc-item--sub"><span class="svc-label">Input contribution <a href="https://www.itu.int/md/R19-WP6A-C-0171/en">WP6A C-0171</a></span><span class="svc-date">2021.03.16 – 24</span></div>
-  <div class="svc-item svc-item--sub"><span class="svc-label">Input contribution <a href="https://www.itu.int/md/R19-WP6A-C-0240/en">WP6A C-0240</a></span><span class="svc-date">2021.10.18 – 26</span></div>
-  <div class="svc-group">Co-project Manager, Next Generation Terrestrial Broadcasting (T/NGTB) in <a href="https://www.abu.org.my/2019/05/04/study-topics-projects/">Distribution Topic Area</a>, ABU Technical Department</div>
-  <div class="svc-item svc-item--sub"><span class="svc-label"><a href="https://www.abu.org.my/wp-content/uploads/2012/04/7-Topic-Chairmans-Report-Transmission.pdf">Transmission topic report</a></span><span class="svc-date">2022.11.27</span></div>
-  <div class="svc-item svc-item--sub"><span class="svc-label"><a href="https://www.abu.org.my/wp-content/uploads/2024/11/T-24-7-Distribution.pdf">Distribution topic report</a></span><span class="svc-date">2024.09.30</span></div>
-  <div class="svc-item"><span class="svc-label"><strong>Member, <a href="https://sagroups.ieee.org/btsc/">IEEE Broadcast Technology Standards Committee</a></strong> — IEEE <a href="https://standards.ieee.org/ieee/3420/11369/">P3420</a>, <a href="https://standards.ieee.org/ieee/3420.1/11830/">P3420.1</a>, <a href="https://standards.ieee.org/ieee/3421/11370/">P3421</a></span><span class="svc-date">2023.06</span></div>
-</div>
-
-### National Standards / Working Groups
-
-<div class="svc">
-  <div class="svc-group">Korea ITU Committee, SG6 Study Group (Broadcasting Service) <span class="ko-gloss">한국ITU연구위원회 SG6(방송업무) 연구반</span></div>
-  <div class="svc-item svc-item--sub"><span class="svc-label">Member <span class="ko-gloss">반원</span></span><span class="svc-date"><a href="https://www.koreaitu.or.kr/ITU_R/user_menu6/index.do?menu_gubun=mid&amp;menu_no=2&amp;menu_no2=6&amp;menu_no3=&amp;params=">2013.11</a></span></div>
-  <div class="svc-group">TTA PG802 — Terrestrial Broadcasting Project Group <span class="ko-gloss">지상파방송 프로젝트 그룹</span></div>
-  <div class="svc-item svc-item--sub"><span class="svc-label">Secretary <span class="ko-gloss">간사</span></span><span class="svc-date"><a href="http://committee.tta.or.kr/standard/general.jsp?commit_code=PG802&amp;firstDepthCode=TC8&amp;secondDepthCode=PG802&amp;thirdDepthCode=">2020.02</a></span></div>
-  <div class="svc-group">TTA WG8027 — Terrestrial UHD RF Conformance Testing Working Group <span class="ko-gloss">지상파UHD RF 정합테스트 실무반</span></div>
-  <div class="svc-item svc-item--sub"><span class="svc-label">Chair <span class="ko-gloss">의장</span></span><span class="svc-date">2018.02 – <a href="http://committee.tta.or.kr/standard/general.jsp?commit_code=WG8027&amp;firstDepthCode=TC8&amp;secondDepthCode=PG802&amp;thirdDepthCode=WG8027">2023.11</a></span></div>
-  <div class="svc-item svc-item--sub"><span class="svc-label">Secretary <span class="ko-gloss">간사</span></span><span class="svc-date">2016.06 – 2018.02</span></div>
-  <div class="svc-group">TTA WG80210 — Antenna Characteristics &amp; Field Measurement Methods in VHF/UHF Broadcast Bands <span class="ko-gloss">VHF 및 UHF 방송대역 안테나 특성 및 현장 측정 방법</span></div>
-  <div class="svc-item svc-item--sub"><span class="svc-label">Secretary <span class="ko-gloss">간사</span></span><span class="svc-date"><a href="https://committee.tta.or.kr/standard/schedule_view.jsp?thirdDepthCode=WG80210&amp;secondDepthCode=PG802&amp;thirdSubmit=%BC%B1%C5%C3&amp;meeting_no=ME-WG80210-002&amp;commit_code=WG80210">2024.09</a></span></div>
-</div>
-
-### Advisory & Committees
-
-<div class="svc">
-  <div class="svc-item"><span class="svc-label">Member, Broadcasting Technology Expert Committee, National Radio Research Agency (RRA) <span class="ko-gloss">국립전파연구원 방송통신표준 방송기술전문위원회 위원</span></span><span class="svc-date">2024.04</span></div>
-  <div class="svc-item svc-item--sub"><span class="svc-label">Lead, KS X 3156 Revision Study Group — terrestrial DTV transmission/reception <span class="ko-gloss">반장, KS X 3156(지상파 디지털TV 방송 송수신 정합표준) 표준 개정 연구반</span></span><span class="svc-date">2025.07</span></div>
-  <div class="svc-item svc-item--sub"><span class="svc-label">Reviewer, KS X 3158-1/3158-3 Revision — T-DMB <span class="ko-gloss">검토위원, KS X 3158-1/3158-3(지상파 디지털멀티미디어방송(DMB)) 표준 개정</span></span><span class="svc-date">2026.04</span></div>
-  <div class="svc-item"><span class="svc-label">KOSEN Expert — <a href="http://kosen21.org/notice/noticeView.do?noticeSeq=NOT_0000000000025932">2016/2017</a> · <a href="http://kosen21.org/notice/noticeView.do?noticeSeq=NOT_0000000000074464">2018</a> · <a href="http://www.kosen21.org/notice/noticeView.do?noticeSeq=NOT_0000000000103130">2019</a> terms <span class="ko-gloss">한민족과학기술자네트워크 전문가</span></span></div>
-  <div class="svc-item"><span class="svc-label">Director of Policy — <a href="http://journal.kobeta.com/%ed%95%9c%ea%b5%ad%eb%b0%a9%ec%86%a1%ea%b8%b0%ec%88%a0%ec%9d%b8%ec%97%b0%ed%95%a9%ed%9a%8c-2022%eb%85%84-%ec%a0%95%ea%b8%b0-%eb%8c%80%ec%9d%98%ec%9b%90%eb%8c%80%ed%9a%8c-%ea%b0%9c%ec%b5%9c/">27th</a> · <a href="http://journal.kobeta.com/%ec%a0%9c29-30%eb%8c%80-%ed%95%9c%ea%b5%ad%eb%b0%a9%ec%86%a1%ea%b8%b0%ec%88%a0%ec%9d%b8%ec%97%b0%ed%95%a9%ed%9a%8c-%ec%9d%b4%ec%b7%a8%ec%9e%84%ec%8b%9d-%ec%97%b4%eb%a0%a4/">29th</a> terms, <a href="http://www.kobeta.com/organization/">KOBETA</a> <span class="ko-gloss">한국방송기술인연합회 정책실장</span></span></div>
-  <div class="svc-item"><span class="svc-label">Evaluation Committee Member — <a href="http://ezone.iitp.kr/">IITP</a> · <a href="https://smtech.go.kr/front/main/main.do">SMTECH</a> · <a href="https://pms.kocca.kr/epms/">KOCCA</a> <span class="ko-gloss">평가위원 (정보통신기획평가원 · 중소기업기술정보진흥원 · 한국콘텐츠진흥원)</span></span></div>
-  <div class="svc-item"><span class="svc-label">Member, <a href="http://www.kibme.org/research/transmissionTech">Broadcast Transmission Technology Research Group</a>, KIBME <span class="ko-gloss">방송전송기술연구회 위원 (한국방송미디어공학회)</span></span></div>
-  <div class="svc-item"><span class="svc-label">Examiner, <a href="https://www.cq.or.kr/qh_cusgm17_001.do">KCA National Technical Qualification Exams</a> <span class="ko-gloss">국가기술자격검정 시험위원 (방송통신기사·제한무선통신사 종목)</span></span><span class="svc-date">2022.12</span></div>
-  <div class="svc-item"><span class="svc-label"><a href="https://hrd.work24.go.kr/hrdp/kc/pkcfo/PKCFO0100D.do?pageIndex=1&amp;orderKey=1&amp;orderBy=ASC&amp;hnfMnno=2224107&amp;upperNcsCd=&amp;middleNcsCd=&amp;ncsCd=&amp;srchAplYy=&amp;srchCstmrNm=%EC%A0%84%EC%84%B1%ED%98%B8&amp;pageOrder=1ASC&amp;pageRow=10">NCS Certified Instructor</a> — Broadcasting Platform Technology (200302) <span class="ko-gloss">NCS확인강사 방송플랫폼기술</span></span><span class="svc-date">2023.09</span></div>
+<div class="sv-list">
+  <div class="sv-grp">Professional Societies, Conferences &amp; Peer Review</div>
+  <div class="sv-row"><div class="sv-main"><strong><a href="https://ieee-collabratec.ieee.org/app/p/SunghoJeon11818">Senior Member</a></strong> · <a href="https://ieeexplore.ieee.org/author/37292893500">IEEE</a><span class="sv-sub">Member 2007 · Student Member 2005</span></div><div class="sv-when">since 2020</div></div>
+  <div class="sv-row"><div class="sv-main"><strong>TPC Co-Chair</strong> · IEEE BMSB<span class="sv-sub"><a href="https://www.bmsb2019.org/organizing_committee.do">2019</a> · <a href="https://bmsb2020.isep.fr/organization.html">2020</a> · <a href="https://bts.ieee.org/images/files/BMSB/CFP-BMSB2021_v2.19.pdf">2021</a> · <a href="https://bmsb2022.com/">2022</a> · <a href="https://www.bmsb2023.com/committee.html">2023</a> · Session Co-Chair <a href="http://www.wica.intec.ugent.be/bmsb2015/wednesday-june-17#session4">2015</a></span></div><div class="sv-when">2019 – 2023</div></div>
+  <div class="sv-row"><div class="sv-main"><strong>Review Editor</strong> · <a href="https://loop.frontiersin.org/people/977903/overview"><em>Frontiers in Space Technology</em></a><span class="sv-sub">Aerial and Space Networks</span></div><div class="sv-when">since 2020</div></div>
+  <div class="sv-row"><div class="sv-main"><strong>Reviewer</strong> · IEEE journals<span class="sv-sub"><em>Trans. Broadcasting</em> · <em>Communications Letters</em> · <em>Trans. Vehicular Technology</em> · <em>Trans. Wireless Communications</em></span></div><div class="sv-when">since 2009</div></div>
+  <div class="sv-row"><div class="sv-main"><strong>Member</strong> · <a href="https://www.kibme.org/research/transmissionTech">Broadcast Transmission Technology Research Group</a>, KIBME<span class="sv-sub">한국방송미디어공학회 방송전송기술연구회</span></div><div class="sv-when">since 2015</div></div>
+  <div class="sv-grp">Evaluation &amp; Examination</div>
+  <div class="sv-row"><div class="sv-main"><strong>Evaluation Committee Member</strong> · <a href="https://ezone.iitp.kr/">IITP</a> · <a href="https://smtech.go.kr/front/main/main.do">SMTECH</a> · <a href="https://pms.kocca.kr/epms/">KOCCA</a><span class="sv-sub">정보통신기획평가원 · 중소기업기술정보진흥원 · 한국콘텐츠진흥원</span></div><div class="sv-when">since 2020</div></div>
+  <div class="sv-row"><div class="sv-main"><strong>Examiner</strong> · <a href="https://www.cq.or.kr/qh_cusgm17_001.do">KCA National Technical Qualification Exams</a><span class="sv-sub">Broadcasting &amp; Communications Engineer · Restricted Radio Operator · 국가기술자격검정</span></div><div class="sv-when">since 2022</div></div>
+  <div class="sv-grp">Professional Associations</div>
+  <div class="sv-row"><div class="sv-main"><strong>Director of Policy</strong> · <a href="http://www.kobeta.com/organization/">KOBETA</a><span class="sv-sub"><a href="http://journal.kobeta.com/%ed%95%9c%ea%b5%ad%eb%b0%a9%ec%86%a1%ea%b8%b0%ec%88%a0%ec%9d%b8%ec%97%b0%ed%95%a9%ed%9a%8c-2022%eb%85%84-%ec%a0%95%ea%b8%b0-%eb%8c%80%ec%9d%98%ec%9b%90%eb%8c%80%ed%9a%8c-%ea%b0%9c%ec%b5%9c/">27th</a> · <a href="http://journal.kobeta.com/%ec%a0%9c29-30%eb%8c%80-%ed%95%9c%ea%b5%ad%eb%b0%a9%ec%86%a1%ea%b8%b0%ec%88%a0%ec%9d%b8%ec%97%b0%ed%95%a9%ed%9a%8c-%ec%9d%b4%ec%b7%a8%ec%9e%84%ec%8b%9d-%ec%97%b4%eb%a0%a4/">29th</a> terms · 한국방송기술인연합회</span></div><div class="sv-when">2020–21, 2024–25</div></div>
+  <div class="sv-row"><div class="sv-main"><strong>Expert</strong> · KOSEN<span class="sv-sub"><a href="http://kosen21.org/notice/noticeView.do?noticeSeq=NOT_0000000000025932">2016/2017</a> · <a href="http://kosen21.org/notice/noticeView.do?noticeSeq=NOT_0000000000074464">2018</a> · <a href="http://www.kosen21.org/notice/noticeView.do?noticeSeq=NOT_0000000000103130">2019</a> terms · 한민족과학기술자네트워크</span></div><div class="sv-when">2016 – 2019</div></div>
 </div>
 
 ## Licenses & Certifications
 
 <div class="svc">
   <div class="svc-group">Ministry of Science and ICT / <a href="https://career.kica.or.kr/">Korea Information &amp; Communication Contractors Association (KICA)</a> <span class="ko-gloss">과학기술정보통신부 / 한국정보통신공사협회</span></div>
-  <div class="svc-item"><span class="svc-label"><strong>Special-Grade Information &amp; Communication Engineer</strong> (highest grade) <span class="ko-gloss">정보통신특급기술자</span> · Reg. No. 111202511193E</span><span class="svc-date">2025.12.02</span></div>
-  <div class="svc-item"><span class="svc-label"><strong>Special-Grade Information &amp; Communication Construction Supervisor</strong> (highest grade) <span class="ko-gloss">정보통신특급감리원</span> · Reg. No. 110202508862SE</span><span class="svc-date">2025.12.18</span></div>
+  <div class="svc-item"><span class="svc-label"><strong>Special-Grade Information &amp; Communication Engineer</strong> (highest grade) <span class="ko-gloss">정보통신특급기술자</span></span><span class="svc-date">2025.12.02</span></div>
+  <div class="svc-item"><span class="svc-label"><strong>Special-Grade Information &amp; Communication Construction Supervisor</strong> (highest grade) <span class="ko-gloss">정보통신특급감리원</span></span><span class="svc-date">2025.12.18</span></div>
   <div class="svc-group">National Technical Qualification / <a href="https://www.cq.or.kr/">Korea Communications Agency (KCA)</a> <span class="ko-gloss">국가기술자격 / 한국방송통신전파진흥원</span></div>
-  <div class="svc-item"><span class="svc-label"><strong><a href="https://www.cq.or.kr/qh_quagm01_008.do">Engineer, Broadcasting &amp; Communications</a></strong> <span class="ko-gloss">방송통신기사</span> · Reg. No. 24081100023</span><span class="svc-date">2024.05.31</span></div>
-  <div class="svc-item"><span class="svc-label"><strong><a href="https://www.cq.or.kr/qh_acegm08_001.do">Restricted Radio Operator</a></strong> <span class="ko-gloss">제한무선통신사</span> · Reg. No. 163221164</span><span class="svc-date">2016.10.11</span></div>
-</div>
-
-## Professional Activities
-
-### Conference Service
-
-<div class="svc">
-  <div class="svc-item"><span class="svc-label">Technical Program Committee Co-Chair, IEEE BMSB — <a href="https://www.bmsb2019.org/organizing_committee.do">2019</a> · <a href="https://bmsb2020.isep.fr/organization.html">2020</a> · <a href="https://bts.ieee.org/images/files/BMSB/CFP-BMSB2021_v2.19.pdf">2021</a> · <a href="https://bmsb2022.com/">2022</a> · <a href="https://www.bmsb2023.com/committee.html">2023</a></span></div>
-  <div class="svc-item"><span class="svc-label">Session Co-Chair, <a href="http://www.wica.intec.ugent.be/bmsb2015/wednesday-june-17#session4">Broadcast Systems, IEEE BMSB 2015</a> (Ghent, Belgium)</span></div>
-</div>
-
-### Editorial & Review
-
-<div class="svc">
-  <div class="svc-item"><span class="svc-label">Reviewer — IEEE Transactions on Broadcasting · IEEE Communications Letters · IEEE Transactions on Vehicular Technology · IEEE Transactions on Wireless Communications</span></div>
-  <div class="svc-item"><span class="svc-label">Review Editor, <a href="https://loop.frontiersin.org/people/977903/overview">Frontiers in Space Technology</a> (Aerial and Space Networks)</span></div>
+  <div class="svc-item"><span class="svc-label"><strong><a href="https://www.cq.or.kr/qh_quagm01_008.do">Engineer, Broadcasting &amp; Communications</a></strong> <span class="ko-gloss">방송통신기사</span></span><span class="svc-date">2024.05.31</span></div>
+  <div class="svc-item"><span class="svc-label"><strong><a href="https://www.cq.or.kr/qh_acegm08_001.do">Restricted Radio Operator</a></strong> <span class="ko-gloss">제한무선통신사</span></span><span class="svc-date">2016.10.11</span></div>
+  <div class="svc-group">National Competency Standards (NCS) <span class="ko-gloss">국가직무능력표준</span></div>
+  <div class="svc-item"><span class="svc-label"><strong><a href="https://hrd.work24.go.kr/hrdp/kc/pkcfo/PKCFO0100D.do?pageIndex=1&amp;orderKey=1&amp;orderBy=ASC&amp;hnfMnno=2224107&amp;upperNcsCd=&amp;middleNcsCd=&amp;ncsCd=&amp;srchAplYy=&amp;srchCstmrNm=%EC%A0%84%EC%84%B1%ED%98%B8&amp;pageOrder=1ASC&amp;pageRow=10">NCS Certified Instructor</a></strong> — Broadcasting Platform Technology (200302) <span class="ko-gloss">NCS확인강사 방송플랫폼기술</span></span><span class="svc-date">2023.09</span></div>
 </div>
