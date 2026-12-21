@@ -1,6 +1,6 @@
 ---
 layout: post
-category: paper
+category: talk
 title: ATSC 3.0 STLTP Distribution over Multicast-Unsupported VPN @ IEEE BMSB 2025 (Dublin)
 ---
 

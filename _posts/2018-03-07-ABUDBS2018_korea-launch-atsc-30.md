@@ -7,7 +7,7 @@ title: ATSC 3.0 based Regular Terrestrial Broadcasting Launch in Korea. 4K-UHD a
 ## [Session 7: Future Technologies for Production and Delivery](http://dbs.abu.org.my/)
 
 ### Session Date and Time 
-Wednesday 7th March, 2017
+Wednesday 7th March, 2018
 
 14:00 — 15:30
 
