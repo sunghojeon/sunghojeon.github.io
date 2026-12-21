@@ -657,6 +657,38 @@ a.pub-badge--award:focus {
   border-radius: 50%;
 }
 
+.tl-item--article::before {
+  background: $accent;
+  border-color: $accent;
+}
+
+.tl-legend {
+  margin: 0.7rem 0 0;
+  font-size: 0.82rem;
+  color: $inkMuted;
+}
+
+.tl-legend span {
+  display: inline-block;
+  margin-right: 1.4em;
+}
+
+.tl-mark {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  margin-right: 7px;
+  vertical-align: -1px;
+  background: $paper;
+  border: 1.5px solid $inkMuted;
+  border-radius: 50%;
+}
+
+.tl-mark--article {
+  background: $accent;
+  border-color: $accent;
+}
+
 .tl-title {
   font-weight: 600;
   color: $ink;
