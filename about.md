@@ -153,5 +153,6 @@ hide_page_title: true
   <div class="svc-item"><span class="svc-label"><strong><a href="https://www.cq.or.kr/qh_quagm01_008.do">Engineer, Broadcasting &amp; Communications</a></strong> <span class="ko-gloss">방송통신기사</span></span><span class="svc-date">2024.05.31</span></div>
   <div class="svc-item"><span class="svc-label"><strong><a href="https://www.cq.or.kr/qh_acegm08_001.do">Restricted Radio Operator</a></strong> <span class="ko-gloss">제한무선통신사</span></span><span class="svc-date">2016.10.11</span></div>
   <div class="svc-group">National Competency Standards (NCS) <span class="ko-gloss">국가직무능력표준</span></div>
+  <div class="svc-item"><span class="svc-label"><strong>NCS Certified Instructor</strong> — Artificial Intelligence <span class="ko-gloss">NCS확인강사 인공지능</span></span><span class="svc-date">2026</span></div>
   <div class="svc-item"><span class="svc-label"><strong>NCS Certified Instructor</strong> — Broadcasting Platform Technology (200302) <span class="ko-gloss">NCS확인강사 방송플랫폼기술</span></span><span class="svc-date">2023.09</span></div>
 </div>

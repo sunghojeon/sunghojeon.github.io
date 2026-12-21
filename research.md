@@ -23,6 +23,7 @@ A three-year window (2024-2026) of representative journals, conferences, and sta
 <li><span class="pub-year">2026</span> <span class="pub-badge pub-badge--conf">CONF · IEEE BMSB</span> <a href="https://doi.org/10.1109/BMSB69102.2026.11760771">Coverage &amp; outage bounding in hybrid ATSC 3.0/LTE RTK delivery</a> <em>(first author)</em></li>
 <li><span class="pub-year">2026</span> <span class="pub-badge pub-badge--conf">CONF · IEEE BMSB</span> <a href="https://doi.org/10.1109/BMSB69102.2026.11761075">ATSC 3.0 end-to-end latency for emergency alert delivery</a> <span class="pub-badge pub-badge--award">Best Paper Award</span></li>
 <li><span class="pub-year">2026</span> <span class="pub-badge pub-badge--conf">CONF · IEEE BMSB</span> <a href="https://doi.org/10.1109/BMSB69102.2026.11760750">Nationwide time sourcing over terrestrial broadcast networks — BPS Project</a></li>
+<li><span class="pub-year">2026</span> <span class="pub-badge pub-badge--standard">STANDARD · TTA</span> Drone-based DTV antenna radiation pattern measurement method — TTAK.KO-07.0175 <em>(co-editor)</em></li>
 <li><span class="pub-year">2025</span> <span class="pub-badge pub-badge--journal">JOURNAL · IEEE TBC</span> <a href="https://doi.org/10.1109/TBC.2024.3482183">ATSC 3.0 vs. 5G Broadcast — comparative physical-layer assessment</a></li>
 <li><span class="pub-year">2025</span> <span class="pub-badge pub-badge--conf">CONF · IEEE BMSB</span> <a href="https://doi.org/10.1109/BMSB65076.2025.11165666">ATSC 3.0 STLTP distribution over multicast-unsupported VPN</a></li>
 <li><span class="pub-year">2025</span> <span class="pub-badge pub-badge--standard">STANDARD · TTA</span> <a href="/TTAR-07-0048/">Drone-based DTV antenna pattern verification — TTAR-07.0048</a></li>
@@ -391,8 +392,8 @@ The complete list — author lists, volumes, and pages.
 
 #### TTA
 
+- 드론을 이용한 지상파 방송국 안테나 방사패턴 측정방법 - DTV (Measurement Method of Terrestrial Broadcasting Station Antenna Radiation Pattern Using a Drone - DTV), TTA Standard **TTAK.KO-07.0175**, December 2026. — 제정 (2026-12). (표준 초안 에디터)
 - 드론을 이용한 지상파 DTV 방송국 안테나 패턴 현장 검증 (Field Verification of Terrestrial DTV Broadcast Station Antenna Patterns Using Drones), TTA Technical Report **TTAR-07.0048**, October 2025. (TTA WG80210 간사 — RRA·ETRI 협력)
-- 드론을 이용한 지상파 방송국 안테나 방사 패턴 측정 방법 - DTV, TTA 표준 제정 과제 **2024-0611** — 제정 진행 중 (TTA WG80210, 2026 제정 목표).
 - ATSC 3.0 및 5G Broadcast 융합 전송 기술 개발 현황 (Status of ATSC 3.0 and 5G Broadcast Transmission Convergence Technology), TTA Technical Report **TTAR-07.0043/R1**, November 2024. — 제정 (2023-10), R1 개정 (2024-11). (과제 제안자)
 - 지상파 UHD 시스템 모니터링 가이드라인 (Monitoring Guidelines for Terrestrial UHD Systems), TTA Standard **TTAK.KO-07.0154/R1**, December 2023. — 제정 (2021-12), R1 개정 (2023-12).
 - 지상파 UHD 무선설비 시험방법 가이드라인 (Measurement Guidelines for Transmitting Equipment on ATSC 3.0 Digital Broadcasting Signals), TTA Standard **TTAK.KO-07.0157**, December 2022.
