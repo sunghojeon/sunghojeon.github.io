@@ -88,7 +88,7 @@ The complete list — author lists, volumes, and pages.
 
 - **Sungho Jeon**, Seong-Man Min, Dawoon Chung, Kangsoo Kim, Jahoon Ku, Sunhyoung Kwon and Sung-Ik Park, "[Simple Anomaly Detection Technique from Long-term Time-series Data by ATSC 3.0 Single Frequency Broadcast Network Monitoring System](https://doi.org/10.1109/BMSB58369.2023.10211288)," in *The 18th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2023), Beijing, China, June 2023. [[Slide](https://drive.google.com/file/d/1GbqJO0yzgRm6oos9VSFFRkebe-R1auQB/preview)]
 
-- Sungjun Ahn, Seok-Ki Ahn, Sung-Ik Park, Jeongchang Kim, **Sungho Jeon**, Mats Ek, Sesh Simha, Mark Aitken, Anindya Saha, Prashant Maru, Parag Naik and Joonhyuk Kang, "[Adaptive Modification of Fading Channel Models for Terrestrial SFN Environments](https://www.bmsb2023.com/index.html)," in *The 18th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2023), Beijing, China, June 2023. <a class="pub-badge pub-badge--award" href="http://journal.kobeta.com/%ec%95%88%ec%84%b1%ec%a4%80-kaist-%eb%b0%95%ec%82%ac%ea%b3%bc%ec%a0%95-ieee-bmsb-2023-%ed%95%99%ec%88%a0%eb%8c%80%ed%9a%8c%ec%84%9c-%ec%88%98%ec%83%81/">Best Paper Award</a>
+- Sungjun Ahn, Seok-Ki Ahn, Sung-Ik Park, Jeongchang Kim, **Sungho Jeon**, Mats Ek, Sesh Simha, Mark Aitken, Anindya Saha, Prashant Maru, Parag Naik and Joonhyuk Kang, "[Adaptive Modification of Fading Channel Models for Terrestrial SFN Environments](https://doi.org/10.1109/BMSB58369.2023.10211545)," in *The 18th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2023), Beijing, China, June 2023. <a class="pub-badge pub-badge--award" href="http://journal.kobeta.com/%ec%95%88%ec%84%b1%ec%a4%80-kaist-%eb%b0%95%ec%82%ac%ea%b3%bc%ec%a0%95-ieee-bmsb-2023-%ed%95%99%ec%88%a0%eb%8c%80%ed%9a%8c%ec%84%9c-%ec%88%98%ec%83%81/">Best Paper Award</a>
 
 #### 2022
 
@@ -124,23 +124,23 @@ The complete list — author lists, volumes, and pages.
 
 - Jaekwon Lee, **Sungho Jeon**, and Dong Ku Kim, "[A Pre-Correction Algorithm for Broadcasting Transmitter](http://dx.doi.org/10.1109/TBC.2016.2540521)," *IEEE Transactions on Broadcasting*, vol. 62, no. 2, pp. 487-495, June 2016.
 
-- Soonki Jo, [Jae-Shin Han](https://sites.google.com/site/hjs4015/contact), **Sungho Jeon**, [Jeong-Min Choi](https://kr.linkedin.com/pub/jeong-min-choi/8a/a59/93/en), and Jong-Soo Seo, "[Distributed differential quasi-orthogonal space-time block coded system for multiple-relay networks](http://link.springer.com/article/10.1007/s11277-015-3074-y)," *Wireless Personal Communications*, vol. 87, no. 4, pp. 1401-1414, April 2016.
+- Soonki Jo, Jae-Shin Han, **Sungho Jeon**, [Jeong-Min Choi](https://kr.linkedin.com/pub/jeong-min-choi/8a/a59/93/en), and Jong-Soo Seo, "[Distributed differential quasi-orthogonal space-time block coded system for multiple-relay networks](http://link.springer.com/article/10.1007/s11277-015-3074-y)," *Wireless Personal Communications*, vol. 87, no. 4, pp. 1401-1414, April 2016.
 
 #### 2015
 
-- Zifeng Kui, [Jae-Shin Han](https://sites.google.com/site/hjs4015/contact), [Jeong-Min Choi](https://kr.linkedin.com/pub/jeong-min-choi/8a/a59/93/en), **Sungho Jeon**, Joosung Park, Youngho Oh, and Jong-Soo Seo, "[Advanced preamble transmit diversity of polarized DVB-T2 MISO system using hybrid differential modulation](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=7222410)," *IEEE Transactions on Broadcasting*, vol. 61, no. 4, pp. 723-728, December 2015.
-- **Sungho Jeon**, [Jae-Shin Han](https://sites.google.com/site/hjs4015/contact), [Robin Shrestha](https://kr.linkedin.com/pub/robin-shrestha/37/409/757), Sung Ik Park, Ha-Kyun Mok, Heung Mook Kim, and Jong-Soo Seo, "[MIMO Cloud Transmission Based on BICM-ID for High Data Rate Local Contents Delivery](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=7185362)," *IEEE Transactions on Broadcasting*, vol. 61, no. 4, pp. 580-589, December 2015.
-- [Jeong-Min Choi](https://kr.linkedin.com/pub/jeong-min-choi/8a/a59/93/en), [Robin Shrestha](https://kr.linkedin.com/pub/robin-shrestha/37/409/757), **Sungho Jeon**, and Jong-Soo Seo, "[A study on the performance of channel-mismatched equalizations in D-TR-STBC-SC relaying networks](http://search.ieice.org/bin/summary.php?id=e98-b_10_2079&category=B&year=2015&lang=E&abst=)," *IEICE Transactions on Communications*, vol. E98-B, no. 10, pp. 2079-2096, October 2015.
+- Zifeng Kui, Jae-Shin Han, [Jeong-Min Choi](https://kr.linkedin.com/pub/jeong-min-choi/8a/a59/93/en), **Sungho Jeon**, Joosung Park, Youngho Oh, and Jong-Soo Seo, "[Advanced preamble transmit diversity of polarized DVB-T2 MISO system using hybrid differential modulation](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=7222410)," *IEEE Transactions on Broadcasting*, vol. 61, no. 4, pp. 723-728, December 2015.
+- **Sungho Jeon**, Jae-Shin Han, [Robin Shrestha](https://kr.linkedin.com/pub/robin-shrestha/37/409/757), Sung Ik Park, Ha-Kyun Mok, Heung Mook Kim, and Jong-Soo Seo, "[MIMO Cloud Transmission Based on BICM-ID for High Data Rate Local Contents Delivery](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=7185362)," *IEEE Transactions on Broadcasting*, vol. 61, no. 4, pp. 580-589, December 2015.
+- [Jeong-Min Choi](https://kr.linkedin.com/pub/jeong-min-choi/8a/a59/93/en), [Robin Shrestha](https://kr.linkedin.com/pub/robin-shrestha/37/409/757), **Sungho Jeon**, and Jong-Soo Seo, "[A study on the performance of channel-mismatched equalizations in D-TR-STBC-SC relaying networks](https://doi.org/10.1587/transcom.E98.B.2079)," *IEICE Transactions on Communications*, vol. E98-B, no. 10, pp. 2079-2096, October 2015.
 - **Sungho Jeon**, Junghyun Kim, Ha-Kyun Mok, and Jong-Soo Seo, "[Formulating the Net Gain of MISO-SFN in the Presence of Self-Interferences](http://www.radioeng.cz/fulltexts/2015/15_02_0643_0649.pdf)," *Radioengineering*, vol. 24, no. 2, pp. 643-649, June 2015.
-- **Sungho Jeon**, Junghyun Kim, [Jae-Shin Han](https://sites.google.com/site/hjs4015/contact), and Jong-Soo Seo, "[Formulating the Net Gain of an SISO-SFN in the Presence of Erasure Effect](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=7047712)," *IEEE Transactions on Broadcasting*, vol. 61, no. 2, pp. 323-326, June 2015.
-- **Sungho Jeon**, [Jae-Shin Han](https://sites.google.com/site/hjs4015/contact), [Jeong-Min Choi](https://kr.linkedin.com/pub/jeong-min-choi/8a/a59/93/en), and Jong-Soo Seo, "[Cooperative Space-Time Block Coded Full-Duplex Relaying over Frequency-Selective Channel](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=7095657)," *IET Communications*, vol. 9, no. 7, pp. 960–968, May 2015.
+- **Sungho Jeon**, Junghyun Kim, Jae-Shin Han, and Jong-Soo Seo, "[Formulating the Net Gain of an SISO-SFN in the Presence of Erasure Effect](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=7047712)," *IEEE Transactions on Broadcasting*, vol. 61, no. 2, pp. 323-326, June 2015.
+- **Sungho Jeon**, Jae-Shin Han, [Jeong-Min Choi](https://kr.linkedin.com/pub/jeong-min-choi/8a/a59/93/en), and Jong-Soo Seo, "[Cooperative Space-Time Block Coded Full-Duplex Relaying over Frequency-Selective Channel](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=7095657)," *IET Communications*, vol. 9, no. 7, pp. 960–968, May 2015.
 
 #### 2014
 
-- Jeong-Min Choi, Jae-Shin Han, **Sungho Jeon**, and Jong-Soo Seo, "[Design of Training Sequences and Channel Estimation for Amplify-and-Forward Two-Path Relaying Networks](http://jwcn.eurasipjournals.com/content/2014/1/113)," *EURASIP Journal of Wireless Communications and Networking*, vol. 2014:113, July 2014.
+- Jeong-Min Choi, Jae-Shin Han, **Sungho Jeon**, and Jong-Soo Seo, "[Design of Training Sequences and Channel Estimation for Amplify-and-Forward Two-Path Relaying Networks](https://link.springer.com/article/10.1186/1687-1499-2014-113)," *EURASIP Journal of Wireless Communications and Networking*, vol. 2014:113, July 2014.
 - Jae-Shin Han, Jong-Seob Baek, **Sungho Jeon**, and Jong-Soo Seo, "[Cooperative networks with amplify-and-forward multiple-full-duplex relays](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=6760609)," *IEEE Transactions on Wireless Communications*, vol. 13, no. 4, pp. 2137-2149, April 2014.
 - **Sungho Jeon**, Jaekwon Lee, Jeong-Min Choi, and Jong-Soo Seo, "[Definition and Properties of the Erasure Effect in Single Frequency Network with Two Synchronized Transmitters](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=6755499)," *IEEE Antennas and Wireless Propagation Letters*, vol. 13, pp. 439-442, March 2014.
-- **Sungho Jeon**, Jong-Seob Baek, Junghyun Kim, and Jong-Soo Seo, "[Analysis on the Network Gains of SISO and MISO Single Frequency Network Broadcast Systems](http://search.ieice.org/bin/summary.php?id=e97-b_1_182&category=B&lang=E&year=2014&abst=)," *IEICE Transactions on Communications*, vol. E97-B, no. 1, pp. 182-189, January 2014.
+- **Sungho Jeon**, Jong-Seob Baek, Junghyun Kim, and Jong-Soo Seo, "[Analysis on the Network Gains of SISO and MISO Single Frequency Network Broadcast Systems](https://doi.org/10.1587/transcom.E97.B.182)," *IEICE Transactions on Communications*, vol. E97-B, no. 1, pp. 182-189, January 2014.
 
 #### 2013
 
@@ -152,7 +152,7 @@ The complete list — author lists, volumes, and pages.
 
 - **Sungho Jeon**, Jin-Yong Choi, Zungkon Yim, and Jong-Soo Seo, "[Error Floor Analysis of Signal Space Diversity Schemes under Erasure Effect in Single Frequency Network](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=6196185)," *IEEE Transactions on Broadcasting*, vol. 58, no. 3, pp. 508-513, September 2012.
 
-- **Sungho Jeon**, Junghyun Kim, Jaekwon Lee, Young-Woo Suh, and Jong-Soo Seo, "[Adaptive Digital Predistortion with Iterative Noise Cancelation for Power Amplifier Linearization](http://search.ieice.org/bin/summary.php?id=e95-b_3_943&category=B&lang=E&year=2012&abst=)," *IEICE Transactions on Communications*, vol. E95-B, no. 3, pp. 943-949, March 2012.
+- **Sungho Jeon**, Junghyun Kim, Jaekwon Lee, Young-Woo Suh, and Jong-Soo Seo, "[Adaptive Digital Predistortion with Iterative Noise Cancelation for Power Amplifier Linearization](https://doi.org/10.1587/transcom.E95.B.943)," *IEICE Transactions on Communications*, vol. E95-B, no. 3, pp. 943-949, March 2012.
 
 #### 2011
 
@@ -160,7 +160,7 @@ The complete list — author lists, volumes, and pages.
 
 #### 2010
 
-- **Sungho Jeon**, Soon Up Hwang, Ilsoo Kyung, and Jong-soo Seo, "[On the Distribution of MISO Channel Capacity in the Interference-limited System](http://search.ieice.org/bin/summary.php?id=e93-b_2_377&category=B&lang=E&year=2010&abst=)," *IEICE transactions on Communications*, vol. E93-B, no. 2, pp. 377-380, February 2010.
+- **Sungho Jeon**, Soon Up Hwang, Ilsoo Kyung, and Jong-soo Seo, "[On the Distribution of MISO Channel Capacity in the Interference-limited System](https://doi.org/10.1587/transcom.E93.B.377)," *IEICE transactions on Communications*, vol. E93-B, no. 2, pp. 377-380, February 2010.
 
 #### 2009
 
@@ -176,9 +176,9 @@ The complete list — author lists, volumes, and pages.
 
 #### 2006
 
-- **Sungho Jeon**, and Sanghoon Lee, "[A Radio Synchronization Technique for Asynchronous Broadband Networks](http://search.ieice.org/bin/summary.php?id=e89-b_12_3433&category=B&lang=E&year=2006&abst=)," *IEICE Transactions on Communications*, vol. E89-B, no. 12, pp. 3433-3437, December 2006.
+- **Sungho Jeon**, and Sanghoon Lee, "[A Radio Synchronization Technique for Asynchronous Broadband Networks](https://doi.org/10.1093/ietcom/e89-b.12.3433)," *IEICE Transactions on Communications*, vol. E89-B, no. 12, pp. 3433-3437, December 2006.
 
-- Younghyun Jeon, **Sungho Jeon**, and Sanghoon Lee, "[Performance Gain Analysis of Dynamic Carrier Allocation using Order Statistics](http://search.ieice.org/bin/summary.php?id=e89-b_11_3143&category=B&lang=E&year=2006&abst=)," *IEICE Transactions on Communications*, vol. E89-B, no. 11, pp. 3143-3147, November 2006.
+- Younghyun Jeon, **Sungho Jeon**, and Sanghoon Lee, "[Performance Gain Analysis of Dynamic Carrier Allocation using Order Statistics](https://doi.org/10.1093/ietcom/e89-b.11.3143)," *IEICE Transactions on Communications*, vol. E89-B, no. 11, pp. 3143-3147, November 2006.
 
 ### Articles
 
@@ -193,7 +193,7 @@ The complete list — author lists, volumes, and pages.
 #### 2013
 
 - Zungkon Yim, **Sungho Jeon**, Sanghun Kim, Sangjin Hahm, and Byungsun Kim, "[Experimental Broadcasting of 4K UHDTV via Terrestrial Network in Korea](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&ved=0CCIQFjABahUKEwj5l5LC8-THAhVFFqYKHTRvBcw&url=http%3A%2F%2Fdata.abu.org.my%2Ftechnical%2Ftdwebsite%2Ftr%2F255%2520Q3%25202013.pdf&usg=AFQjCNE0abkd6cF1OBmYQdIUs9-eI7DHsw&sig2=ZvLu7-FU1TT_JoKTgiiWnA)," *ABU Technical Review*, no. 255, pp. 3-8, July-September 2013. (The First Commended Article Prize)
-- Sangjin Hahm, Zungkon Yim, Byungsun Kim, **Sungho Jeon**, and Injoon Cho, "[Application of HEVC and DVB-T2 to Terrestrial 4K UHDTV Broadcast Over-the-Air Trials](http://digital-library.theiet.org/content/conferences/10.1049/ibc.2013.0006)," *The Best of IET and IBC*, vol. 5, pp. 17-23, 2013.
+- Sangjin Hahm, Zungkon Yim, Byungsun Kim, **Sungho Jeon**, and Injoon Cho, "[Application of HEVC and DVB-T2 to Terrestrial 4K UHDTV Broadcast Over-the-Air Trials](https://digital-library.theiet.org/doi/10.1049/ibc.2013.0006)," *The Best of IET and IBC*, vol. 5, pp. 17-23, 2013.
 
 ### Conference Proceedings
 
@@ -217,15 +217,15 @@ The complete list — author lists, volumes, and pages.
 #### 2016
 
 - **Sungho Jeon**, Sanghun Kim, Jeong-Deok Kim, Zungkon Yim, and Jong-Soo Seo, "[Field Trial Results of 4K-UHD over DVB-T2 Single Frequency Network in Republic of Korea](http://dx.doi.org/10.1109/BMSB.2016.7522002)," in *The 11th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2016), Nara, Japan, June 2016.
-- **Sungho Jeon**, Junghyun Kim, Jaekwon Lee, Sanghun Kim, Jeong-Deok Kim, Young-Woo Suh, and Zungkon Yim, "[Laboratory Measurement to Provide Threshold of Visibility for Terrestrial 4K-UHDTV Broadcasting Based on HEVC over DVB-T2 in AWGN Channel](https://drive.google.com/open?id=0B6BaHnN-e1f9ZDlRLTlpdTl4bkk)," in *The 19th International Workshop on Advanced Image Technology* (IWAIT 2016), Busan, Republic of Korea, January 2016.
-- Young-Woo Suh, Junghyun Kim, **Sungho Jeon**, Zungkon Yim, and Sung-Choon Park, "[Implementation of Integrated Multi-Media Measurement and Monitoring System](https://drive.google.com/open?id=0B6BaHnN-e1f9ZVZXZV9oWmlSbDQ)," in *The 19th International Workshop on Advanced Image Technology* (IWAIT 2016), Busan, Republic of Korea, January 2016.
+- **Sungho Jeon**, Junghyun Kim, Jaekwon Lee, Sanghun Kim, Jeong-Deok Kim, Young-Woo Suh, and Zungkon Yim, "[Laboratory Measurement to Provide Threshold of Visibility for Terrestrial 4K-UHDTV Broadcasting Based on HEVC over DVB-T2 in AWGN Channel](https://drive.google.com/file/d/1f-jq18UrWVSGP-B2DMEvDezb5XKbXKCK/view)," in *The 19th International Workshop on Advanced Image Technology* (IWAIT 2016), Busan, Republic of Korea, January 2016.
+- Young-Woo Suh, Junghyun Kim, **Sungho Jeon**, Zungkon Yim, and Sung-Choon Park, "[Implementation of Integrated Multi-Media Measurement and Monitoring System](https://drive.google.com/file/d/14tFfoTUY1HBuxjxE1qQ9EPERqDkszIwG/view)," in *The 19th International Workshop on Advanced Image Technology* (IWAIT 2016), Busan, Republic of Korea, January 2016.
 
 #### 2015
 
 - **Sungho Jeon**, Junghyun Kim, Jae-Shin Han, Sang-Hun Kim, Jeong-Deok Kim, and Jong-Soo Seo, "[Numerical Analysis on the Net Gross MISO-SFNG in DVB-T2 System](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=7177217)," in *The 10th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2015), Ghent, Belgium, June 2015. [[Slide](https://drive.google.com/file/d/1FCHj_LYBex2rlroWGsQtD9dg4d_gJQeV/preview)]
 - Zifeng Kui, Jae-Shin Han, Jeong-Min Choi, **Sungho Jeon**, Youngho Oh and Jong-Soo Seo, "[Improved Preamble Scheme Utilizing Hybrid Differential Modulation in Polarized DVB-T2 MISO System](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=7177210)," in *The 10th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2015), Ghent, Belgium, June 2015.
 - Jae-Shin Han, Jeong-Min Choi, **Sungho Jeon**, Robin Shrestha, and Jong-Soo Seo, "[Interference Suppression and Link Selection for Non-Regenerative Multiple Full Duplex Relaying](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=7177201)," in *The 10th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2015), Ghent, Belgium, June 2015.
-- Sansung Kim, Byungsun Kim, Sangjin Hahm, Injoon Cho, Sanghoon Kim, and **Sungho Jeon**, "[The New Phase of Terrestrial UHD Service: Live 4K UHD Broadcasting via Terrestrial Channel](http://nab15.mapyourshow.com/6_0/sessions/session-details.cfm?ScheduleID=75)," in *NAB Broadcast Engineer Conference 2015*, Las Vegas, NV, April 2015.
+- Sansung Kim, Byungsun Kim, Sangjin Hahm, Injoon Cho, Sanghoon Kim, and **Sungho Jeon**, "The New Phase of Terrestrial UHD Service: Live 4K UHD Broadcasting via Terrestrial Channel," in *NAB Broadcast Engineer Conference 2015*, Las Vegas, NV, April 2015.
 
 #### 2014
 
@@ -234,7 +234,7 @@ The complete list — author lists, volumes, and pages.
 
 #### 2013
 
-- Sangjin Hahm, Zungkon Yim, Byungsun Kim, **Sungho Jeon**, and Injoon Cho, "[Application of HEVC and DVB-T2 to Terrestrial 4K UHDTV Broadcast Over-the-Air Trials](http://www.researchgate.net/publication/269075260_Application_of_HEVC_and_DVB-T2_to_terrestrial_4K_UHDTV_broadcast_over-the-air_trials)," in *The 2013 International Broadcasting Convention* (IBC 2013) Conference, Amsterdam, Netherlands, September 2013. <span class="pub-badge pub-badge--award">Best Paper Award</span>
+- Sangjin Hahm, Zungkon Yim, Byungsun Kim, **Sungho Jeon**, and Injoon Cho, "[Application of HEVC and DVB-T2 to Terrestrial 4K UHDTV Broadcast Over-the-Air Trials](https://doi.org/10.1049/ibc.2013.0006)," in *The 2013 International Broadcasting Convention* (IBC 2013) Conference, Amsterdam, Netherlands, September 2013. <span class="pub-badge pub-badge--award">Best Paper Award</span>
 - Young-Woo Suh, Yeong-Seok Jeong, **Sungho Jeon**, Il-Soo Kyung, Hae-Sul Yang, "[An Efficient Mobile Coverage Measurement System for ATSC DTV Network](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=6621776)," in *The 8th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2013), West London, United Kingdom, June 2013.
 - Jae-Shin Han, Jong-Seob Baek, **Sungho Jeon**, and Jong-Soo Seo, "[Full-Duplex Multiple Relays: A High Data Rate Cooperative Communications over Rayleigh Fading Channels](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=6621744)," in *The 8th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2013), West London, United Kingdom, June 2013.
 - **Sungho Jeon**, Zungkon Yim, Hyeun-Pil Jin, Jeong-Min Choi, and Jong-Soo Seo, "[Performance of maximal ratio combining digital on-channel repeater for terrestrial DMB/DAB](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=6621748)," in *The 8th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2013), West London, United Kingdom, June 2013. [[Slide](https://drive.google.com/file/d/1Ef8-cme66TR-UkKzqs7h0AvqZxvMBB3e/preview)]
@@ -256,7 +256,7 @@ The complete list — author lists, volumes, and pages.
 
 - Jaekwon Lee, **Sungho Jeon**, Junghyun Kim, Ho Jin Ryu, Young-Woo Suh, Ha-Kyun Mok and Man-Sik Kim, "[An Improved LUT based DPD Technique for Nonlinear HPA in ATSC DTV System](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=5463094)," in *2010 IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2010), Shanghai, China, March 2010.
 - **Sungho Jeon**, Junghyun Kim, Jaekwon Lee, Ho Jin Ryu, Young-Woo Suh, Ha-Kyun Mok and Man-Sik Kim, "[An Adaptive Digital Predistorter with Iterative Noise Cancelation](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=5463125)," in *2010 IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2010), Shanghai, China, March 2010.
-- **Sungho Jeon**, Jaekwon Lee, Ilsoo Kyung and Man-Sik Kim, "[Component-Interleaved Alamouti Coding with Rotated Constellations for Signal Space Diversity](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=5463128)," in *2010 IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2010), Shanghai, March 2010.
+- **Sungho Jeon**, Jaekwon Lee, Ilsoo Kyung and Man-Sik Kim, "[Component-Interleaved Alamouti Coding with Rotated Constellations for Signal Space Diversity](https://ieeexplore.ieee.org/document/5463128)," in *2010 IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2010), Shanghai, March 2010.
 - Soon Up Hwang, **Sungho Jeon**, Jin-yong Choi, Jongsoo Seo, "[A Layered Spatial Modulation Technique for MIMO-OFDM Systems](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=5463156)," in *2010 IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2010), Shanghai, March 2010.
 
 #### 2009
@@ -295,7 +295,7 @@ The complete list — author lists, volumes, and pages.
 
 #### 2016
 
-- **전성호**, 김상훈, 함상진, 임중곤, 서영우 (2016.7). [HEVC over DVB-T2 기반 지상파 4K-UHDTV 방송을 위한 양시청 기준값 실험실 테스트 결과](http://ksbe-jbe.org/data/file/m21/1028299528_t6KCFJcz_21-4-04.pdf). 『방송공학회논문지』 <특집논문:IWAIT 2016>, 21(4), 506-514.
+- **전성호**, 김상훈, 함상진, 임중곤, 서영우 (2016.7). [HEVC over DVB-T2 기반 지상파 4K-UHDTV 방송을 위한 양시청 기준값 실험실 테스트 결과](https://doi.org/10.5909/JBE.2016.21.4.506). 『방송공학회논문지』 <특집논문:IWAIT 2016>, 21(4), 506-514.
 
 #### 2015
 
@@ -303,7 +303,7 @@ The complete list — author lists, volumes, and pages.
 
 #### 2014
 
-- 임중곤, 함상진, 김상훈, 김윤형, **전성호**, 김병선 (2014.9). [국내 지상파 UHDTV 표준화와 서비스 추진 동향](http://ocean.kisti.re.kr/IS_mvpopo213L.do?ResultTotalCNT=8&pageNo=1&pageSize=10&method=view&acnCn1=&poid=kees&kojic=JJPHBK&sVnc=v25n5&id=0&setId=11462&iTableId=4&iDocId=1239896&sFree=%3D%3D). 『전자파기술』, 25(5), 3-12.
+- 임중곤, 함상진, 김상훈, 김윤형, **전성호**, 김병선 (2014.9). [국내 지상파 UHDTV 표준화와 서비스 추진 동향](https://scienceon.kisti.re.kr/srch/selectPORSrchArticle.do?cn=JAKO201430754388415). 『전자파기술』, 25(5), 3-12.
 
 - **전성호**, 김상훈, 조인준, 김정덕, 김병선, 서종수 (2014.4). [4K UHDTV 송수신 장비 개발 및 실험방송 현황](http://ocean.kisti.re.kr/IS_mvpopo001P.do?method=multMain&poid=ksbe). 『방송공학회지』, 19(2), 27-35.
 
@@ -337,13 +337,13 @@ The complete list — author lists, volumes, and pages.
 
 #### 2018
 
-- 서영우, **전성호**, 서창호 (2018.6). [UHD 제작 및 송수신 시연을 위한 테스트베드 구축](http://kosbe.or.kr/bbs/board.php?bo_table=m61&wr_id=430). 『한국방송·미디어공학회 하계학술대회』, 제주한라대학교 금호세계교육관.
+- 서영우, **전성호**, 서창호 (2018.6). [UHD 제작 및 송수신 시연을 위한 테스트베드 구축](https://www.koreascience.kr/article/CFKO201815540966558.page). 『한국방송·미디어공학회 하계학술대회』, 제주한라대학교 금호세계교육관.
 
 #### 2017
 
-- **전성호**, 임보미, 박성익, 이재권, 장진영, 이권익 (2017.11). [ATSC 3.0 기반 모바일HD 물리계층 필드테스트 결과: 제주테크노파크 100W 실험국과 제주시내 이동측정을 위주로](http://office.kbs.co.kr/tri/file_down.php?attach=/2017/11/ATSC3.0-%EA%B8%B0%EB%B0%98-%EB%AA%A8%EB%B0%94%EC%9D%BCHD-%EB%AC%BC%EB%A6%AC%EA%B3%84%EC%B8%B5-%ED%95%84%EB%93%9C%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%B0%EA%B3%BC.pdf). 『한국방송미디어공학회 추계학술대회』, 서울과학기술대학교 100주년기념관. [[Slide](https://drive.google.com/file/d/1wQrCt75uot-hwOTu1PqqCtBUNaVCioqy/preview)]
+- **전성호**, 임보미, 박성익, 이재권, 장진영, 이권익 (2017.11). [ATSC 3.0 기반 모바일HD 물리계층 필드테스트 결과: 제주테크노파크 100W 실험국과 제주시내 이동측정을 위주로](https://www.koreascience.kr/article/CFKO201736257093930.page). 『한국방송미디어공학회 추계학술대회』, 서울과학기술대학교 100주년기념관. [[Slide](https://drive.google.com/file/d/1wQrCt75uot-hwOTu1PqqCtBUNaVCioqy/preview)]
 
-- **전성호**, 이재권, 신유상, 최우식, 이헌주, 장진영, 오주봉, 이재호, 강대갑 (2017.6). [ATSC 3.0 기반 지상파 UHD 본방송을 위한 물리계층 필드테스트 결과](http://office.kbs.co.kr/tri/file_down.php?attach=/2017/07/ATSC-3.0-%EA%B8%B0%EB%B0%98-%EC%A7%80%EC%83%81%ED%8C%8C-UHD-%EB%B3%B8%EB%B0%A9%EC%86%A1%EC%9D%84-%EC%9C%84%ED%95%9C-%EB%AC%BC%EB%A6%AC%EA%B3%84%EC%B8%B5-%ED%95%84%EB%93%9C%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%B0%EA%B3%BC.pdf). 『한국방송미디어공학회 하계학술대회』, 제주한라대학교 금호세계교육관.
+- **전성호**, 이재권, 신유상, 최우식, 이헌주, 장진영, 오주봉, 이재호, 강대갑 (2017.6). [ATSC 3.0 기반 지상파 UHD 본방송을 위한 물리계층 필드테스트 결과](https://www.koreascience.kr/article/CFKO201736257096830.page). 『한국방송미디어공학회 하계학술대회』, 제주한라대학교 금호세계교육관.
 
 #### 2014
 

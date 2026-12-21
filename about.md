@@ -36,7 +36,7 @@ hide_page_title: true
     <div class="cv-entry">
       <div class="cv-role">Lead R&amp;D Engineer</div>
       <div class="cv-org"><a href="http://open.kbs.co.kr/">Korean Broadcasting System (KBS)</a> · Seoul, Republic of Korea</div>
-      <div class="cv-detail"><a href="http://office.kbs.co.kr/tri/">Technical Research Institute</a></div>
+      <div class="cv-detail"><a href="https://rnd.kbs.co.kr/">Technical Research Institute</a></div>
     </div>
   </div>
 </div>
@@ -49,7 +49,7 @@ hide_page_title: true
     <div class="cv-entry">
       <div class="cv-role">Ph.D. in Electrical and Electronic Engineering</div>
       <div class="cv-org"><a href="http://www.yonsei.ac.kr/">Yonsei University</a> · Seoul, Republic of Korea</div>
-      <div class="cv-detail"><a href="http://web.yonsei.ac.kr/dtlab/">Digital Transmission Laboratory</a></div>
+      <div class="cv-detail"><a href="https://web.archive.org/web/20170421012400/http://web.yonsei.ac.kr/dtlab/Alumni765.htm">Digital Transmission Laboratory</a></div>
       <div class="cv-detail">Thesis: <a href="http://library.yonsei.ac.kr/search/detail/CAT000001779729">Analysis of Net SISO-SFN and MISO-SFN Gains in Single Frequency Broadcast Network</a></div>
     </div>
   </div>
@@ -129,7 +129,7 @@ hide_page_title: true
 <div class="sv-list">
   <div class="sv-grp">Professional Societies, Conferences &amp; Peer Review</div>
   <div class="sv-row"><div class="sv-main"><strong><a href="https://ieee-collabratec.ieee.org/app/p/SunghoJeon11818">Senior Member</a></strong> · <a href="https://ieeexplore.ieee.org/author/37292893500">IEEE</a><span class="sv-sub">Member 2007 · Student Member 2005</span></div><div class="sv-when">since 2020</div></div>
-  <div class="sv-row"><div class="sv-main"><strong>TPC Co-Chair</strong> · IEEE BMSB<span class="sv-sub"><a href="https://www.bmsb2019.org/organizing_committee.do">2019</a> · <a href="https://bmsb2020.isep.fr/organization.html">2020</a> · <a href="https://bts.ieee.org/images/files/BMSB/CFP-BMSB2021_v2.19.pdf">2021</a> · <a href="https://bmsb2022.com/">2022</a> · <a href="https://www.bmsb2023.com/committee.html">2023</a> · Session Co-Chair <a href="http://www.wica.intec.ugent.be/bmsb2015/wednesday-june-17#session4">2015</a></span></div><div class="sv-when">2019 – 2023</div></div>
+  <div class="sv-row"><div class="sv-main"><strong>TPC Co-Chair</strong> · IEEE BMSB<span class="sv-sub"><a href="https://easychair.org/cfp/BMSB2019">2019</a> · <a href="https://bmsb2020.isep.fr/organization.html">2020</a> · <a href="https://bts.ieee.org/images/files/BMSB/CFP-BMSB2021_v2.19.pdf">2021</a> · 2022 · <a href="https://web.archive.org/web/20231204020849/https://www.bmsb2023.com/committee.html">2023</a> · Session Co-Chair <a href="https://web.archive.org/web/20151220133937/http://www.wica.intec.ugent.be/bmsb2015/wednesday-june-17#session4">2015</a></span></div><div class="sv-when">2019 – 2023</div></div>
   <div class="sv-row"><div class="sv-main"><strong>Review Editor</strong> · <a href="https://loop.frontiersin.org/people/977903/overview"><em>Frontiers in Space Technology</em></a><span class="sv-sub">Aerial and Space Networks</span></div><div class="sv-when">since 2020</div></div>
   <div class="sv-row"><div class="sv-main"><strong>Reviewer</strong> · IEEE journals<span class="sv-sub"><em>Trans. Broadcasting</em> · <em>Communications Letters</em> · <em>Trans. Vehicular Technology</em> · <em>Trans. Wireless Communications</em></span></div><div class="sv-when">since 2009</div></div>
   <div class="sv-row"><div class="sv-main"><strong>Member</strong> · <a href="https://www.kibme.org/research/transmissionTech">Broadcast Transmission Technology Research Group</a>, KIBME<span class="sv-sub">한국방송미디어공학회 방송전송기술연구회</span></div><div class="sv-when">since 2015</div></div>
@@ -138,7 +138,7 @@ hide_page_title: true
   <div class="sv-row"><div class="sv-main"><strong>Examiner</strong> · <a href="https://www.cq.or.kr/qh_cusgm17_001.do">KCA National Technical Qualification Exams</a><span class="sv-sub">Broadcasting &amp; Communications Engineer · Restricted Radio Operator · 국가기술자격검정</span></div><div class="sv-when">since 2022</div></div>
   <div class="sv-grp">Professional Associations</div>
   <div class="sv-row"><div class="sv-main"><strong>Director of Policy</strong> · <a href="http://www.kobeta.com/organization/">KOBETA</a><span class="sv-sub"><a href="http://journal.kobeta.com/%ed%95%9c%ea%b5%ad%eb%b0%a9%ec%86%a1%ea%b8%b0%ec%88%a0%ec%9d%b8%ec%97%b0%ed%95%a9%ed%9a%8c-2022%eb%85%84-%ec%a0%95%ea%b8%b0-%eb%8c%80%ec%9d%98%ec%9b%90%eb%8c%80%ed%9a%8c-%ea%b0%9c%ec%b5%9c/">27th</a> · <a href="http://journal.kobeta.com/%ec%a0%9c29-30%eb%8c%80-%ed%95%9c%ea%b5%ad%eb%b0%a9%ec%86%a1%ea%b8%b0%ec%88%a0%ec%9d%b8%ec%97%b0%ed%95%a9%ed%9a%8c-%ec%9d%b4%ec%b7%a8%ec%9e%84%ec%8b%9d-%ec%97%b4%eb%a0%a4/">29th</a> terms · 한국방송기술인연합회</span></div><div class="sv-when">2020–21, 2024–25</div></div>
-  <div class="sv-row"><div class="sv-main"><strong>Expert</strong> · KOSEN<span class="sv-sub"><a href="http://kosen21.org/notice/noticeView.do?noticeSeq=NOT_0000000000025932">2016/2017</a> · <a href="http://kosen21.org/notice/noticeView.do?noticeSeq=NOT_0000000000074464">2018</a> · <a href="http://www.kosen21.org/notice/noticeView.do?noticeSeq=NOT_0000000000103130">2019</a> terms · 한민족과학기술자네트워크</span></div><div class="sv-when">2016 – 2019</div></div>
+  <div class="sv-row"><div class="sv-main"><strong>Expert</strong> · KOSEN<span class="sv-sub">2016/2017 · 2018 · 2019 terms · 한민족과학기술자네트워크</span></div><div class="sv-when">2016 – 2019</div></div>
 </div>
 
 ## Licenses & Certifications
@@ -151,5 +151,5 @@ hide_page_title: true
   <div class="svc-item"><span class="svc-label"><strong><a href="https://www.cq.or.kr/qh_quagm01_008.do">Engineer, Broadcasting &amp; Communications</a></strong> <span class="ko-gloss">방송통신기사</span></span><span class="svc-date">2024.05.31</span></div>
   <div class="svc-item"><span class="svc-label"><strong><a href="https://www.cq.or.kr/qh_acegm08_001.do">Restricted Radio Operator</a></strong> <span class="ko-gloss">제한무선통신사</span></span><span class="svc-date">2016.10.11</span></div>
   <div class="svc-group">National Competency Standards (NCS) <span class="ko-gloss">국가직무능력표준</span></div>
-  <div class="svc-item"><span class="svc-label"><strong><a href="https://hrd.work24.go.kr/hrdp/kc/pkcfo/PKCFO0100D.do?pageIndex=1&amp;orderKey=1&amp;orderBy=ASC&amp;hnfMnno=2224107&amp;upperNcsCd=&amp;middleNcsCd=&amp;ncsCd=&amp;srchAplYy=&amp;srchCstmrNm=%EC%A0%84%EC%84%B1%ED%98%B8&amp;pageOrder=1ASC&amp;pageRow=10">NCS Certified Instructor</a></strong> — Broadcasting Platform Technology (200302) <span class="ko-gloss">NCS확인강사 방송플랫폼기술</span></span><span class="svc-date">2023.09</span></div>
+  <div class="svc-item"><span class="svc-label"><strong>NCS Certified Instructor</strong> — Broadcasting Platform Technology (200302) <span class="ko-gloss">NCS확인강사 방송플랫폼기술</span></span><span class="svc-date">2023.09</span></div>
 </div>

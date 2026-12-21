@@ -13,19 +13,19 @@ title: ATSC 3.0과 5G 연동, 나아가 5G-Broadcast
   
 * Article by Broadcast & CableSat, [The emergence of 5G broadcasting](https://www.broadcastandcablesat.co.in/the-emergence-of-5g-broadcasting/), 2021.01.
   
-* ATSC 3.0 Automotive Field Tests - [4-branch Diversity Reception](https://www.sony.com/content/dam/sony/landing-pages/whitepaper-atsc30_automotive_field_tests_.pdf), Sony Electronics, Inc.
+* ATSC 3.0 Automotive Field Tests - [4-branch Diversity Reception](https://www.atsc.org/wp-content/uploads/2025/11/WhitePaper-ATSC-3-Sony-Automotive-Field-Tests-r3.pdf), Sony Electronics, Inc.
 
 * 김정창, 박성익, "[미래융합미디어 서비스를 위한 차세대 방송 통신 전송 기술 발전방향](http://www.kibme.org/resources/journal/20210216103106731.pdf)", 한국방송미디어공학회 방송과 미디어 제26권 1호, 2021년 2월.
 
 * Article by SVG Europe, [Controversy, challenges and cunning: Making 5G Broadcast for sport a reality with the Vista 5G Create project](
 https://www.svgeurope.org/blog/headlines/controversy-challenges-and-cunning-making-5g-broadcast-for-sport-a-reality-with-the-vista-5g-create-project/) 2021.02.11.
 
-* [5G-MAG Explainer](https://www.5g-mag.com/explainers)
-  + [New Explainer! LTE-based 5G Broadcast](https://www.5g-mag.com/post/new-explainer-lte-based-5g-broadcast), 2021.02.12. [pdf](https://drive.google.com/file/d/1dlrP3csb_NbIDoLZU-QGciqCyhpUlqBO/view)
+* [5G-MAG Explainer](https://web.archive.org/web/20251117002325/https://www.5g-mag.com/explainers)
+  + [New Explainer! LTE-based 5G Broadcast](https://web.archive.org/web/20250425121135/https://www.5g-mag.com/post/new-explainer-lte-based-5g-broadcast), 2021.02.12. [pdf](https://drive.google.com/file/d/1dlrP3csb_NbIDoLZU-QGciqCyhpUlqBO/view)
 
-* UK-based [5G-VISTA Project](https://uk5g.org/discover/testbeds-and-trials/project-vista/)
-  + [Consortium of Broadcast & Telecom Partners Secure DCMS Support for 5G Live Event Media Delivery Project](https://dtg.org.uk/consortium-of-broadcast-telecom-partners-secure-dcms-support-for-5g-live-event-media-delivery-project/)
-  + [Rohde & Schwarz part of UK sponsored consortium for 5G live event media delivery project](https://www.rohde-schwarz.com/dk/solutions/broadcast-and-media/newsletter/5g-vista_254434.html)
+* UK-based [5G-VISTA Project](https://web.archive.org/web/20211026050630/https://uk5g.org/discover/testbeds-and-trials/project-vista/)
+  + [Consortium of Broadcast & Telecom Partners Secure DCMS Support for 5G Live Event Media Delivery Project](https://www.digicatapult.org.uk/about/press-releases/post/consortium-of-broadcast-and-telecom-partners-secure-dcms-support-for-5g-live-event-media-delivery-project/)
+  + [Rohde & Schwarz part of UK sponsored consortium for 5G live event media delivery project](https://web.archive.org/web/20210422235012/https://www.rohde-schwarz.com/us/solutions/broadcast-and-media/newsletter/5g-vista_254434.html)
   + [5G VISTA: ENHANCING THE VIEW OF LIVE SPORT](https://www.ibc.org/trends/5g-vista-enhancing-the-view-of-live-sport/7319.article)
 
 * 5G-Broadcast Trials in China
@@ -46,8 +46,8 @@ https://www.svgeurope.org/blog/headlines/controversy-challenges-and-cunning-maki
 * 미국 FCC 47 CFR Part 73 (2020.06.16.) [Promoting Broadcast Internet Innovation Through ATSC 3.0](https://www.govinfo.gov/content/pkg/FR-2020-07-16/pdf/2020-13202.pdf)
 
 * 독일 5G-Broadcast 국책과제 '5G Media2Go' (2020.10.01.~2022.09.30.) 
-    + [Deutsche Funkturm supports 5G Media2Go](https://www.dfmg.de/en/sites-for-your-network/site-rental/id-5g-media2go.html)
-    + [Rohde & Schwarz 5G Media2Go](https://www.rohde-schwarz.com/us/about/news-press/all-news/rohde-schwarz-5g-media2go-press-release-detailpage_229356-946689.html)
+    + [Deutsche Funkturm supports 5G Media2Go](https://www.dfmg.de/en/sites-for-your-network/site-rental/5g-media2go.html)
+    + [Rohde & Schwarz 5G Media2Go](https://web.archive.org/web/20250117055939/https://www.rohde-schwarz.com/us/about/news-press/all-news/rohde-schwarz-5g-media2go-press-release-detailpage_229356-946689.html)
     + [Kathrein 5G MEDIA2GO - COOPERATION](https://www.kathrein-bca.com/en/5g-media2go-cooperation)
 
 * Denmark ATSC 3.0 Experiment (August 4, 2020)
@@ -77,14 +77,14 @@ https://www.svgeurope.org/blog/headlines/controversy-challenges-and-cunning-maki
 ## 2019
 
 * SKT Insight 
-   + (2019.01.08.) [미디어 기술도 이제는 한류! SKT 미국 방송 솔루션 시장 진출](https://www.sktinsight.com/111997)
-   + (2019.01.10.) [[CES2019] 미국의 카 라이프 혁신을 부탁해! SKTㆍ하만ㆍ싱클레어 MOU 체결](https://www.sktinsight.com/112047)
-   + (2019.06.04.) [미국 도로를 극장으로 변신시킬 SKT 5G 미디어 기술은?](https://www.sktinsight.com/116140)
+   + (2019.01.08.) [미디어 기술도 이제는 한류! SKT 미국 방송 솔루션 시장 진출](https://web.archive.org/web/20210413143502/https://www.sktinsight.com/111997)
+   + (2019.01.10.) [[CES2019] 미국의 카 라이프 혁신을 부탁해! SKTㆍ하만ㆍ싱클레어 MOU 체결](https://web.archive.org/web/20201029045946/https://www.sktinsight.com/112047)
+   + (2019.06.04.) [미국 도로를 극장으로 변신시킬 SKT 5G 미디어 기술은?](https://web.archive.org/web/20210422224823/https://www.sktinsight.com/116140)
 
 * 독일 LTE-Broadcast 국책과제 '[5G TODAY](https://5g-today.de/?lang=en)' (2017.07.01.~2020.02.28.) 
     + [Kathrein 5G Broadcasting](https://www.kathrein-bca.com/en/references/5g-broadcasting)
-    + [Bavarian 5G TODAY research project approaching successful completion](https://www.rohde-schwarz.com/us/about/news-press/all-news/bavarian-5g-today-research-project-approaching-successful-completion-press-release-detailpage_229356-706880.html)
-    + IRT, Rohde & Schwarz, Kathrein, [5G Today On the Road to 5G Broadcast](https://www.thescte.eu/resources/downloads/editorial-broadband-journal/august-2019/1496-p76-5g-today-on-the-road-to-5g-broadcast/file), Broadband Magazine, vol. 41, no. 3, August 2019.
+    + [Bavarian 5G TODAY research project approaching successful completion](https://web.archive.org/web/20191112092606/https://www.rohde-schwarz.com/us/about/news-press/all-news/bavarian-5g-today-research-project-approaching-successful-completion-press-release-detailpage_229356-706880.html)
+    + IRT, Rohde & Schwarz, Kathrein, [5G Today On the Road to 5G Broadcast](https://web.archive.org/web/20210120122226/https://www.thescte.eu/resources/downloads/editorial-broadband-journal/august-2019/1496-p76-5g-today-on-the-road-to-5g-broadcast/file), Broadband Magazine, vol. 41, no. 3, August 2019.
     + Dr. Jordi Gimenez, [IRT Kolloquium Delivering Media with 5G Technology: FeMBMS, 5G-Xcast and beyond](https://www.youtube.com/watch?v=WfeaBDZyevI)
     + Aneta Baier(IRT), [5G-TODAY: 5G Broadcast trial using FeMBMS](https://tech.ebu.ch/docs/events/asbu_wot2019/presentations/Day3-slot6-EBU-ASBU-WoT-5G_today-Aneta%20Baier-IRT-2019.pdf) at EBU/ASBU Week of Technology 2019.
 

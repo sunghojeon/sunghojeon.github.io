@@ -4,9 +4,8 @@ category: article
 title: 방송망 구축을 위한 ATSC 3.0 전송 기술 
 ---
 
-**[알림] 본 원고는 한국정보통신기술협회 ['TTA 저널 2016년 09월 167호'](http://www.tta.or.kr/data/reporthosulist_view.jsp?kind_num=1&hosu=167)에 출판되었습니다.**
+**[알림] 본 원고는 한국정보통신기술협회 ['TTA 저널 2016년 09월 167호'](https://web.archive.org/web/20161012220535/http://www.tta.or.kr/data/reporthosulist_view.jsp?kind_num=1&hosu=167)에 출판되었습니다.**
 
-[본문 다운로드](http://www.tta.or.kr/data/reportDown.jsp?news_num=4619)
 
 ## 1. 머리말
 
@@ -30,7 +29,7 @@ title: 방송망 구축을 위한 ATSC 3.0 전송 기술
 |          | ATSC3.0 전송 프레임 시작점 정의                    |
 | [A/322](http://atsc.org/atsc-30-standard/a3222016-physical-layer-protocol/)    | Physical Layer Protocol                         |
 |          | 입력된 BBP 스트림을 OFDM 방식으로 송신하는 Exciter 동작 규격 정의 |
-| [A/324](http://atsc.org/candidate-standard/a324-atsc-candidate-standard-scheduler-studio-transmitter-link/)    | Scheduler / Studio to Transmitter Link          |
+| [A/324](https://www.atsc.org/atsc-documents/3242018-scheduler-studio-transmitter-link/)    | Scheduler / Studio to Transmitter Link          |
 |          | 입력된 ALP 스트림을 BBP로 가공하고, 다수 개의 SFN 송신기를 제어하기 위한 Broadcast Gateway 동작 규격 정의                                             |
 | A/325    | Recommended Practice: Lab Performance Test Plan |
 |          | 수신 성능을 실험실 수준에서 평가하기 위한 측정 항목, 실험 절차 정의                                            |

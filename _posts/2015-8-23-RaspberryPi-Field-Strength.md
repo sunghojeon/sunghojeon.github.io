@@ -12,7 +12,7 @@ title: Raspberry Pi based RTL-SDR Input Level and In-Band Fluctuation Measuremen
 
 # Hardware
 
-* [Raspberry Pi Model B+](https://www.raspberrypi.org/products/model-b-plus/)
+* [Raspberry Pi Model B+](https://www.raspberrypi.com/products/raspberry-pi-1-model-b-plus/)
 * [Software Defined Radio Receiver USB Stick - RTL2832 w/R820T](https://www.adafruit.com/product/1497)
 * [MCX Jack to SMA RF Cable Adapter](https://www.adafruit.com/products/1532)
 

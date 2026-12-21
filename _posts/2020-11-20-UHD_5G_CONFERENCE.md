@@ -4,8 +4,6 @@ category: event
 title: 한국방송기술인연합회/방송기술교육원/KBS기술본부 'UHD 5G CONFERENCE' @ KBS TS-4 스튜디오
 ---
 
-**[홈페이지]** [http://edu.kobeta.com/education/index-list.php?idx=143&code=ggg&bgu=view](http://edu.kobeta.com/education/index-list.php?idx=143&code=ggg&bgu=view)
-
 **[프로그램]** 
 
 ![그림](/images/UHD-5G-Conference.JPG)
