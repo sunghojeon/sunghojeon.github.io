@@ -1,6 +1,6 @@
 ---
 layout: post
-category: paper
+category: news
 title: IEEE BMSB 2026 (João Pessoa) — ETRI·MBC·KBS 공동연구팀 최우수 논문상 수상
 ---
 
