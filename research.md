@@ -104,6 +104,22 @@ The complete list — author lists, volumes, and pages.
 
 - Sung-Ik Park, Bo-mi Lim, **Sungho Jeon**, and Sungjun Ahn, "[ATSC 3.0 Multi-Antenna Receiver's Mobile Performance in Seoul and the Metropolitan Area](https://doi.org/10.1109/BMSB53066.2021.9547128)," in *The 16th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2021), Chengdu, China, August 2021.
 
+### Korean Conference Proceedings
+
+#### 2020
+
+- 서영우, **전성호** (2020.7). [지상파 UHD 방송 부가서비스 동향 및 전망](https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE09414283). 『한국방송·미디어공학회 하계학술대회』, 온라인.
+
+### Articles
+
+#### 2026
+
+- **전성호** (2026.10). [IEEE BMSB 2026 참가 후기: 국가 데이터 인프라로 가는 방송](https://www.kibme.org/resources/journal/20261106102353380.pdf). 『방송과 미디어』, 31(4), 96-113.
+
+#### 2025
+
+- **전성호**, 임중곤 (2025.8). [ATSC 3.0 글로벌 확산과 DTV 방송 종료](http://journal.kobeta.com/%ea%b8%b0%ea%b3%a0-atsc-3-0-%ea%b8%80%eb%a1%9c%eb%b2%8c-%ed%99%95%ec%82%b0%ea%b3%bc-dtv-%eb%b0%a9%ec%86%a1-%ec%a2%85%eb%a3%8c/). 『방송과기술』, Vol. 356. (링크는 방송기술저널 2025.05.30. 게재본)
+
 ## Publications (Before 2020)
 
 ### International Journal Articles
@@ -181,14 +197,6 @@ The complete list — author lists, volumes, and pages.
 - Younghyun Jeon, **Sungho Jeon**, and Sanghoon Lee, "[Performance Gain Analysis of Dynamic Carrier Allocation using Order Statistics](https://doi.org/10.1093/ietcom/e89-b.11.3143)," *IEICE Transactions on Communications*, vol. E89-B, no. 11, pp. 3143-3147, November 2006.
 
 ### Articles
-
-#### 2026
-
-- **전성호** (2026.10). [IEEE BMSB 2026 참가 후기: 국가 데이터 인프라로 가는 방송](https://www.kibme.org/resources/journal/20261106102353380.pdf). 『방송과 미디어』, 31(4), 96-113.
-
-#### 2025
-
-- **전성호**, 임중곤 (2025.8). [ATSC 3.0 글로벌 확산과 DTV 방송 종료](http://journal.kobeta.com/%ea%b8%b0%ea%b3%a0-atsc-3-0-%ea%b8%80%eb%a1%9c%eb%b2%8c-%ed%99%95%ec%82%b0%ea%b3%bc-dtv-%eb%b0%a9%ec%86%a1-%ec%a2%85%eb%a3%8c/). 『방송과기술』, Vol. 356. (링크는 방송기술저널 2025.05.30. 게재본)
 
 #### 2015
 
@@ -334,10 +342,6 @@ The complete list — author lists, volumes, and pages.
 - 손혁민, 이상훈, 이형근, **전성호** (2007.4). [다중 반송파 기반 광대역 네트워크 상에서 마크로스코픽 다이버시티 이득 분석](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001051731). 『Telecommunications Review』, 17(2), 336-351.
 
 ### Korean Conference Proceedings
-
-#### 2020
-
-- 서영우, **전성호** (2020.7). [지상파 UHD 방송 부가서비스 동향 및 전망](https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE09414283). 『한국방송·미디어공학회 하계학술대회』, 온라인.
 
 #### 2018
 

@@ -6,10 +6,7 @@
 name: Sungho Jeon
 
 # Short bio or description (used for meta/RSS only; not shown in sidebar)
-description: |
-  R&D Engineer, Ph.D., SMIEEE,<br>
-  정보통신특급기술자,<br>
-  정보통신특급감리원
+description: "R&D Engineer, Ph.D., SMIEEE, 정보통신특급기술자, 정보통신특급감리원"
 
 # Korean name — shown in the sidebar only (kept out of <title>)
 name_ko: 전성호
@@ -32,7 +29,7 @@ footer-links:
   email: jshrobot@gmail.com
   facebook:
   flickr:
-  github: /sunghojeon
+  github: sunghojeon
   instagram:
   linkedin: 
   pinterest:
@@ -56,11 +53,11 @@ profile-links:
 disqus:
 
 # Enter your Google Analytics web tracking code (e.g. UA-2110908-2) to activate tracking
-google_analytics: UA-66648321-1
+google_analytics:
 
 # Your website URL (e.g. http://barryclark.github.io or http://www.barryclark.co)
 # Used for Sitemap.xml and your RSS feed
-url:
+url: "https://sunghojeon.github.io"
 
 # If you're hosting your site at a Project repository on GitHub pages
 # (http://yourusername.github.io/repository-name)

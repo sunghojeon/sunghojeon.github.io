@@ -24,6 +24,6 @@ title: (Session 4) 방송 미디어 클라우드 @ BroadcastTechCON 2024
 
    . 16:40-17:20  클라우드와 AI - 방송의 미래를 혁신하다 / SK텔레콤 이상민 매니저
 
-[홈페이지] https://www.kibme.org/academic/academicDetail?ae_idx=2371&ae_type=0
+[홈페이지](https://www.kibme.org/academic/academicDetail?ae_idx=2371&ae_type=0)
 
 ![그림](/images/BroadcastTechCON2024_Program.jpg)

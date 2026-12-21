@@ -1,6 +1,8 @@
 ---
 layout: post
 category: article
+redirect_from:
+  - /KOBA2017-DailyNews.md/
 title: ATSC3.0 기반 UHD 표준과 SFN 구축 방안
 ---
 

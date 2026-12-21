@@ -10,6 +10,7 @@ layout: default
 
   <div class="entry">
     {{ content }}
+    {% if page.slides %}<p><a href="{{ page.slides }}" target="_blank" rel="noopener">발표자료</a></p>{% endif %}
   </div>
 
   {% include disqus.html %}

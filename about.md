@@ -20,7 +20,7 @@ hide_page_title: true
     <div class="cv-entry">
       <div class="cv-role">Senior R&amp;D Engineer <span class="cv-rank">Deputy Director</span></div>
       <div class="cv-org"><a href="https://with.mbc.co.kr/">MBC</a> <span class="ko-gloss">문화방송</span> · Seoul, Republic of Korea</div>
-      <div class="cv-detail">Technology &amp; Information Business Team <span class="ko-gloss">혁신성장본부 BIZ혁신국 기술정보사업팀</span></div>
+      <div class="cv-detail">Technology &amp; Information Business Team <span class="ko-gloss">인프라본부 기술인프라국 기술정보사업팀</span></div>
     </div>
   </div>
   <div class="cv-row">

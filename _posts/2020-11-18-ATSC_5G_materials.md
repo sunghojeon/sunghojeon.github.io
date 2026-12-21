@@ -17,8 +17,7 @@ title: ATSC 3.0과 5G 연동, 나아가 5G-Broadcast
 
 * 김정창, 박성익, "[미래융합미디어 서비스를 위한 차세대 방송 통신 전송 기술 발전방향](http://www.kibme.org/resources/journal/20210216103106731.pdf)", 한국방송미디어공학회 방송과 미디어 제26권 1호, 2021년 2월.
 
-* Article by SVG Europe, [Controversy, challenges and cunning: Making 5G Broadcast for sport a reality with the Vista 5G Create project](
-https://www.svgeurope.org/blog/headlines/controversy-challenges-and-cunning-making-5g-broadcast-for-sport-a-reality-with-the-vista-5g-create-project/) 2021.02.11.
+* Article by SVG Europe, [Controversy, challenges and cunning: Making 5G Broadcast for sport a reality with the Vista 5G Create project](https://www.svgeurope.org/blog/headlines/controversy-challenges-and-cunning-making-5g-broadcast-for-sport-a-reality-with-the-vista-5g-create-project/) 2021.02.11.
 
 * [5G-MAG Explainer](https://web.archive.org/web/20251117002325/https://www.5g-mag.com/explainers)
   + [New Explainer! LTE-based 5G Broadcast](https://web.archive.org/web/20250425121135/https://www.5g-mag.com/post/new-explainer-lte-based-5g-broadcast), 2021.02.12. [pdf](https://drive.google.com/file/d/1dlrP3csb_NbIDoLZU-QGciqCyhpUlqBO/view)

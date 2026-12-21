@@ -237,7 +237,10 @@ th {
 }
 
 .profile-name {
+  font-family: $sans;
   font-size: 1.6rem;
+  font-weight: 600;
+  line-height: 1.3;
   margin: 0;
 }
 
