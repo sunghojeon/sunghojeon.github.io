@@ -401,6 +401,15 @@ The complete list — author lists, volumes, and pages.
 
 #### ITU-R SG6
 
+- ITU-R WP6A Contribution 13, "[Preliminary draft revision of Report ITU-R BT.2343-8 - Collection of field trials of UHDTV over DTT networks (Backward compatible ATSC 3.0 MIMO field trial)](https://www.itu.int/md/R23-WP6A-C-0013/en)," February 2024.
+    - Adopted in [Draft revision of Report ITU-R BT.2343-8 - Collection of field trials of UHDTV over DTTB networks](https://www.itu.int/md/R23-SG06-C-0030/en).
+
+- ITU-R WP6A Contribution 14, "[[Preliminary] draft revision of Report ITU-R BT.2526 - Field trials of terrestrial multimedia mobile broadcasting systems (Evaluation of 3GPP Rel-17 5G broadcasting system for mobile handheld applications)](https://www.itu.int/md/R23-WP6A-C-0014/en)," February 2024.
+    - Annexed to the [Report of the meeting of Working Party 6A](https://www.itu.int/md/R23-WP6A-C-0040/en) (Geneva, March 2024), Annex 11.
+
+- ITU-R WP6A Contribution 15, "[[Preliminary] draft revision of Report ITU-R BT.2526 - Field trials of terrestrial multimedia mobile broadcasting systems (Evaluation of ATSC 3.0 system for mobile handheld applications)](https://www.itu.int/md/R23-WP6A-C-0015/en)," February 2024.
+    - Annexed to the [Report of the meeting of Working Party 6A](https://www.itu.int/md/R23-WP6A-C-0040/en) (Geneva, March 2024), Annex 11.
+
 - ITU-R WP6A Contribution 354, "[Proposed revision of Report ITU-R BT.2343-2 - Collection of field trials of UHDTV over DTT networks](https://www.itu.int/md/R15-WP6A-C-0354/en)," April 2018.
     - Adopted in [Preliminary draft revision to Report ITU-R BT.2343-2 - Collection of field trials of UHDTV over DTT networks](https://www.itu.int/md/R15-WP6A-C-0387/en).
 
