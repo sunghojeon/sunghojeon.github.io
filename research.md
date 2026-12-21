@@ -24,7 +24,7 @@ A three-year window (2024-2026) of representative journals, conferences, and sta
 <li><span class="pub-year">2026</span> <span class="pub-badge pub-badge--conf">CONF · IEEE BMSB</span> <a href="https://doi.org/10.1109/BMSB69102.2026.11761075">ATSC 3.0 end-to-end latency for emergency alert delivery</a> <span class="pub-badge pub-badge--award">Best Paper Award</span></li>
 <li><span class="pub-year">2026</span> <span class="pub-badge pub-badge--conf">CONF · IEEE BMSB</span> <a href="https://doi.org/10.1109/BMSB69102.2026.11760750">Nationwide time sourcing over terrestrial broadcast networks — BPS Project</a></li>
 <li><span class="pub-year">2025</span> <span class="pub-badge pub-badge--journal">JOURNAL · IEEE TBC</span> <a href="https://doi.org/10.1109/TBC.2024.3482183">ATSC 3.0 vs. 5G Broadcast — comparative physical-layer assessment</a></li>
-<li><span class="pub-year">2025</span> <span class="pub-badge pub-badge--conf">CONF · IEEE BMSB</span> <a href="https://www.eeng.dcu.ie/~bmsb2025/program.html">ATSC 3.0 STLTP distribution over multicast-unsupported VPN</a></li>
+<li><span class="pub-year">2025</span> <span class="pub-badge pub-badge--conf">CONF · IEEE BMSB</span> <a href="https://doi.org/10.1109/BMSB65076.2025.11165666">ATSC 3.0 STLTP distribution over multicast-unsupported VPN</a></li>
 <li><span class="pub-year">2025</span> <span class="pub-badge pub-badge--standard">STANDARD · TTA</span> <a href="/TTAR-07-0048/">Drone-based DTV antenna pattern verification — TTAR-07.0048</a></li>
 <li><span class="pub-year">2025</span> <span class="pub-badge pub-badge--standard">STANDARD · KS</span> KS X 3156 terrestrial DTV transmission/reception standard — revision lead</li>
 <li><span class="pub-year">2024</span> <span class="pub-badge pub-badge--journal">JOURNAL · IEEE TBC</span> <a href="https://ieeexplore.ieee.org/document/10479571">Diversity receiver for ATSC 3.0-in-vehicle — metropolitan SFN</a></li>
@@ -70,11 +70,11 @@ The complete list — author lists, volumes, and pages.
 
 #### 2025
 
-- **Sungho Jeon**, Seongman Min, Moonsun Kang, Jae Hun You, Sunhyoung Kwon and Sung-Ik Park, "[ATSC 3.0 STLTP Distribution over Multicast-Unsupported VPN](https://www.eeng.dcu.ie/~bmsb2025/program.html)," in *The 20th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2025), Dublin, Ireland, June 2025. [[Slide](https://drive.google.com/file/d/1f_sEdeYaDRjJ31MLFfScdsL-Fcb8pIet/preview)]
+- **Sungho Jeon**, Seongman Min, Moonsun Kang, Jae Hun You, Sunhyoung Kwon and Sung-Ik Park, "[ATSC 3.0 STLTP Distribution over Multicast-Unsupported VPN](https://doi.org/10.1109/BMSB65076.2025.11165666)," in *The 20th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2025), Dublin, Ireland, June 2025. [[Slide](https://drive.google.com/file/d/1f_sEdeYaDRjJ31MLFfScdsL-Fcb8pIet/preview)]
 
-- Haechan Kwon, Sungjun Ahn, **Sungho Jeon**, Dongwook Kim, Jongsub Kim and Sung-Ik Park, "[Performance Comparison of Different Antenna Types for Diversity Reception in SFN Environments](https://www.eeng.dcu.ie/~bmsb2025/program.html)," in *The 20th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2025), Dublin, Ireland, June 2025.
+- Haechan Kwon, Sungjun Ahn, **Sungho Jeon**, Dongwook Kim, Jongsub Kim and Sung-Ik Park, "[Performance Comparison of Different Antenna Types for Diversity Reception in SFN Environments](https://doi.org/10.1109/BMSB65076.2025.11165524)," in *The 20th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2025), Dublin, Ireland, June 2025.
 
-- Bo-mi Lim, Hoiyoon Jung, Sungjun Ahn, Jae Hyun Seo, Namho Hur, Han-Hwi Kim, **Sungho Jeon** and Sung-Ik Park, "[Implementation and Field Verification of ATSC 3.0 Channel Bonding](https://www.eeng.dcu.ie/~bmsb2025/program.html)," in *The 20th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2025), Dublin, Ireland, June 2025.
+- Bo-mi Lim, Hoiyoon Jung, Sungjun Ahn, Jae Hyun Seo, Namho Hur, Han-Hwi Kim, **Sungho Jeon** and Sung-Ik Park, "[Implementation and Field Verification of ATSC 3.0 Channel Bonding](https://doi.org/10.1109/BMSB65076.2025.11165621)," in *The 20th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2025), Dublin, Ireland, June 2025.
 
 #### 2024
 
@@ -224,12 +224,12 @@ The complete list — author lists, volumes, and pages.
 
 - **Sungho Jeon**, Junghyun Kim, Jae-Shin Han, Sang-Hun Kim, Jeong-Deok Kim, and Jong-Soo Seo, "[Numerical Analysis on the Net Gross MISO-SFNG in DVB-T2 System](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=7177217)," in *The 10th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2015), Ghent, Belgium, June 2015. [[Slide](https://drive.google.com/file/d/1FCHj_LYBex2rlroWGsQtD9dg4d_gJQeV/preview)]
 - Zifeng Kui, Jae-Shin Han, Jeong-Min Choi, **Sungho Jeon**, Youngho Oh and Jong-Soo Seo, "[Improved Preamble Scheme Utilizing Hybrid Differential Modulation in Polarized DVB-T2 MISO System](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=7177210)," in *The 10th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2015), Ghent, Belgium, June 2015.
-- Jae-Shin Han, Jeong-Min Choi, **Sungho Jeon**, Robin Shrestha, and Jong-Soo Seo, "[Interference Suppression and Link Selection for Non-Regenerative Multiple Full Duplex Relaying](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=7177201)," in *The 10th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2015), Ghent, Belgium, June 2015.
+- Jae-Shin Han, Jeong-Min Choi, **Sungho Jeon**, Robin Shrestha, and Jong-Soo Seo, "[Interference Suppression and Link Selection for Amplify-and-Forward Multiple Full Duplex Relays](https://doi.org/10.1109/BMSB.2015.7177201)," in *The 10th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2015), Ghent, Belgium, June 2015.
 - Sansung Kim, Byungsun Kim, Sangjin Hahm, Injoon Cho, Sanghoon Kim, and **Sungho Jeon**, "The New Phase of Terrestrial UHD Service: Live 4K UHD Broadcasting via Terrestrial Channel," in *NAB Broadcast Engineer Conference 2015*, Las Vegas, NV, April 2015.
 
 #### 2014
 
-- Yuting Tao, Hak-Jin Kim, **Sungho Jeon**, and Jong-Soo Seo, "[Low complexity adaptive soft demapper based on decision criterion for rotated QAM/APSK](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=6873525)," in *The 9th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2014), Beijing, China, June 2014. <span class="pub-badge pub-badge--award">Best Student Paper Award</span>
+- Yuting Tao, Hak-Jin Kim, **Sungho Jeon**, and Jong-Soo Seo, "[Low-Complexity Switched Soft Demapper for Rotated Non-Uniform Constellation DVB-NGH Systems](https://doi.org/10.1109/BMSB.2014.6873525)," in *The 9th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2014), Beijing, China, June 2014. <span class="pub-badge pub-badge--award">Best Student Paper Award</span>
 - **Sungho Jeon**, Jae-Shin Han, Hak-Jin Kim, Yuting Tao, Sung Ik Park, Zungkon Yim, Heung Mook Kim, and Jong-Soo Seo, "[Multiple-Input Multiple-Output Cloud Transmission for High Data Rate Contents Delivery](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=6873521)," in *The 9th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2014), Beijing, China, June 2014. [[Slide](https://drive.google.com/file/d/10wmxCB1HqArFKBeCYu9bPgDEO7SYb5ne/preview)]
 
 #### 2013
@@ -279,7 +279,7 @@ The complete list — author lists, volumes, and pages.
 
 #### 2006
 
-- Sungjun Ham, **Sungho Jeon**, Younghyun Jeon, and Sanghoon Lee, "[Performance Analysis of Location-based Dynamic Carrier Allocation in OFDM Systems](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=4392433)," in *IEEE Global Telecommunications Conference* (GLOBECOM 2006), San Francisco, CA, USA, December 2006.
+- Sungjun Ham, **Sungho Jeon**, Younghyun Jeon, and Sanghoon Lee, "[Performance Analysis of Location-based Dynamic Carrier Allocation in OFDM Systems](https://doi.org/10.1109/GLOCOM.2006.774)," in *IEEE Global Telecommunications Conference* (GLOBECOM 2006), San Francisco, CA, USA, December 2006.
 - Hyungkeuk Lee, **Sungho Jeon**, and Sanghoon Lee, "[Cross-Layer Optimization for Downlink Wavelet Image Transmission](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=4150855)," in *IEEE Global Telecommunications Conference* (GLOBECOM 2006), San Francisco, CA, USA, December 2006.
 - **Sungho Jeon**, and Sanghoon Lee, "[A Hierarchical Network Synchronization Technique for Asynchronous Broadband Networks](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=4454590)," in *The Joint International Conference on Optical Internet and Next Generation Network* (COIN-NGNCON 2006), Jeju, Republic of Korea, July 2006.
 
@@ -327,7 +327,7 @@ The complete list — author lists, volumes, and pages.
 
 #### 2007
 
-- **전성호**, 이형극, 손혁민, 이상훈 (2007.4). [다중 반송파 기반 광대역 네트워크 상에서 마크로스코픽 다이버시티 이득 분석](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001051731). 『Telecommunications Review』, 17(2).
+- 손혁민, 이상훈, 이형근, **전성호** (2007.4). [다중 반송파 기반 광대역 네트워크 상에서 마크로스코픽 다이버시티 이득 분석](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001051731). 『Telecommunications Review』, 17(2), 336-351.
 
 ### Korean Conference Proceedings
 
@@ -351,7 +351,7 @@ The complete list — author lists, volumes, and pages.
 
 - 이재권, 김정현, **전성호**, 임중곤 (2014.6). [DMB 시스템을 위한 채널 임펄스 응답 분석시스템 개발](http://www.dbpia.co.kr/Journal/ArticleDetail/NODE06086013). 『한국방송공학회 하계학술대회』, 제주대학교. (좌장추천우수논문)
 
-- 김정현, **전성호**, 이재권, 임중곤 (2014.6). [디지털방송 직접수신정보 안내시스템](http://www.dbpia.co.kr/Journal/ArticleDetail/NODE06085998). 『한국방송공학회 하계학술대회』, 제주대학교.
+- 김정현, **전성호**, 이재권, 임중곤 (2014.6). [지상파방송 직접수신정보 안내시스템](http://www.dbpia.co.kr/Journal/ArticleDetail/NODE06085998). 『한국방송공학회 하계학술대회』, 제주대학교.
 
 #### 2013
 
