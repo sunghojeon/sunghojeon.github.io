@@ -48,25 +48,25 @@ hide_page_title: true
     <div class="cv-period"><span class="cv-period-start">March 2011</span><span class="cv-period-end">February 2016</span></div>
     <div class="cv-entry">
       <div class="cv-role">Ph.D. in Electrical and Electronic Engineering</div>
-      <div class="cv-org"><a href="http://www.yonsei.ac.kr/">Yonsei University</a> · Seoul, Republic of Korea</div>
+      <div class="cv-org"><a href="https://www.yonsei.ac.kr/en_sc/index.do">Yonsei University</a> · Seoul, Republic of Korea</div>
       <div class="cv-detail"><a href="https://web.archive.org/web/20170421012400/http://web.yonsei.ac.kr/dtlab/Alumni765.htm">Digital Transmission Laboratory</a></div>
-      <div class="cv-detail">Thesis: <a href="http://library.yonsei.ac.kr/search/detail/CAT000001779729">Analysis of Net SISO-SFN and MISO-SFN Gains in Single Frequency Broadcast Network</a></div>
+      <div class="cv-detail">Thesis: <a href="https://dcollection.yonsei.ac.kr/srch/srchDetail/000000422581">Analysis of Net SISO-SFN and MISO-SFN Gains in Single Frequency Broadcast Network</a></div>
     </div>
   </div>
   <div class="cv-row">
     <div class="cv-period"><span class="cv-period-start">September 2005</span><span class="cv-period-end">February 2007</span></div>
     <div class="cv-entry">
       <div class="cv-role">M.S. in Electrical and Electronic Engineering <span class="cv-rank">Graduated Early</span></div>
-      <div class="cv-org"><a href="http://www.yonsei.ac.kr/">Yonsei University</a> · Seoul, Republic of Korea</div>
+      <div class="cv-org"><a href="https://www.yonsei.ac.kr/en_sc/index.do">Yonsei University</a> · Seoul, Republic of Korea</div>
       <div class="cv-detail">Wireless Network Laboratory</div>
-      <div class="cv-detail">Thesis: <a href="http://library.yonsei.ac.kr/search/detail/CAT000000189586">Cross layer optimization based on unequal power allocation for closed-loop downlink MIMO systems</a></div>
+      <div class="cv-detail">Thesis: <a href="https://dcollection.yonsei.ac.kr/srch/srchDetail/000000302806">Cross layer optimization based on unequal power allocation for closed-loop downlink MIMO systems</a></div>
     </div>
   </div>
   <div class="cv-row">
     <div class="cv-period"><span class="cv-period-start">March 2002</span><span class="cv-period-end">August 2005</span></div>
     <div class="cv-entry">
       <div class="cv-role">B.S. in Electrical and Electronic Engineering <span class="cv-rank">High Honors · Graduated Early</span></div>
-      <div class="cv-org"><a href="http://www.yonsei.ac.kr/">Yonsei University</a> · Seoul, Republic of Korea</div>
+      <div class="cv-org"><a href="https://www.yonsei.ac.kr/en_sc/index.do">Yonsei University</a> · Seoul, Republic of Korea</div>
     </div>
   </div>
 </div>
@@ -106,7 +106,7 @@ hide_page_title: true
   </div>
   <div class="gt-row gt-grp"><div class="gt-label">IEEE · ABU</div><div class="gt-track"></div></div>
   <div class="gt-row">
-    <div class="gt-label"><strong>Co-Project Manager</strong> · <a href="https://www.abu.org.my/2019/05/04/study-topics-projects/">ABU T/NGTB</a><span class="gt-sub">Next Generation Terrestrial Broadcasting, Distribution Topic Area · 2022 – 2025 · reports <a href="https://www.abu.org.my/wp-content/uploads/2012/04/7-Topic-Chairmans-Report-Transmission.pdf">2022</a> · <a href="https://www.abu.org.my/wp-content/uploads/2024/11/T-24-7-Distribution.pdf">2024</a></span></div>
+    <div class="gt-label"><strong>Co-Project Manager</strong> · <a href="https://web.archive.org/web/20251226143253/https://www.abu.org.my/2019/05/04/study-topics-projects/">ABU T/NGTB</a><span class="gt-sub">Next Generation Terrestrial Broadcasting, Distribution Topic Area · 2022 – 2025 · reports <a href="https://www.abu.org.my/wp-content/uploads/2012/04/7-Topic-Chairmans-Report-Transmission.pdf">2022</a> · <a href="https://www.abu.org.my/wp-content/uploads/2024/11/T-24-7-Distribution.pdf">2024</a></span></div>
     <div class="gt-track"><span class="gt-bar" style="left:64.29%;width:calc(92.86% - 64.29%)" title="Co-Project Manager, ABU T/NGTB · Jan 2022 – Dec 2025"></span><a class="gt-dot" style="left:70.74%" title="Transmission topic report · Nov 2022" href="https://www.abu.org.my/wp-content/uploads/2012/04/7-Topic-Chairmans-Report-Transmission.pdf" aria-label="Transmission topic report · Nov 2022"></a><a class="gt-dot" style="left:83.91%" title="Distribution topic report · Sep 2024" href="https://www.abu.org.my/wp-content/uploads/2024/11/T-24-7-Distribution.pdf" aria-label="Distribution topic report · Sep 2024"></a></div>
   </div>
   <div class="gt-row">
@@ -131,7 +131,7 @@ hide_page_title: true
   <div class="sv-row"><div class="sv-main"><strong><a href="https://ieee-collabratec.ieee.org/app/p/SunghoJeon11818">Senior Member</a></strong> · <a href="https://ieeexplore.ieee.org/author/37292893500">IEEE</a><span class="sv-sub">Member 2007 · Student Member 2005</span></div><div class="sv-when">since 2020</div></div>
   <div class="sv-row"><div class="sv-main"><strong>TPC Co-Chair</strong> · IEEE BMSB<span class="sv-sub"><a href="https://easychair.org/cfp/BMSB2019">2019</a> · <a href="https://bmsb2020.isep.fr/organization.html">2020</a> · <a href="https://bts.ieee.org/images/files/BMSB/CFP-BMSB2021_v2.19.pdf">2021</a> · 2022 · <a href="https://web.archive.org/web/20231204020849/https://www.bmsb2023.com/committee.html">2023</a></span></div><div class="sv-when">2019 – 2023</div></div>
   <div class="sv-row"><div class="sv-main"><strong>Session Co-Chair</strong> · IEEE BMSB<span class="sv-sub"><a href="https://web.archive.org/web/20151220133937/http://www.wica.intec.ugent.be/bmsb2015/wednesday-june-17#session4">2015</a> · <a href="https://easychair.org/smart-program/BMSB2019/2019-06-07.html">2019</a> · <a href="https://doi.org/10.1109/BMSB58369.2023.10211102">2023</a> · <a href="https://doi.org/10.1109/BMSB69102.2026.11760784">2026</a></span></div><div class="sv-when">2015 – 2026</div></div>
-  <div class="sv-row"><div class="sv-main"><strong>Review Editor</strong> · <a href="https://loop.frontiersin.org/people/977903/overview"><em>Frontiers in Space Technology</em></a><span class="sv-sub">Aerial and Space Networks</span></div><div class="sv-when">since 2020</div></div>
+  <div class="sv-row"><div class="sv-main"><strong>Review Editor</strong> · <a href="https://loop.frontiersin.org/people/977903/overview"><em>Frontiers in Space Technologies</em></a><span class="sv-sub">Aerial and Space Networks</span></div><div class="sv-when">since 2020</div></div>
   <div class="sv-row"><div class="sv-main"><strong>Reviewer</strong> · IEEE journals<span class="sv-sub"><em>Trans. Broadcasting</em> · <em>Communications Letters</em> · <em>Trans. Vehicular Technology</em> · <em>Trans. Wireless Communications</em> · <em>Antennas and Wireless Propagation Letters</em></span></div><div class="sv-when">since 2009</div></div>
   <div class="sv-row"><div class="sv-main"><strong>Reviewer</strong> · IEEE VTC<span class="sv-sub"><a href="https://ieeexplore.ieee.org/document/5594483">2010-Fall</a> · <a href="http://www.ieeevtc.org/vtc2013spring/final-programme.pdf">2013-Spring</a> · <a href="https://www.ieeevtc.org/vtc2015spring/final-program.pdf">2015-Spring</a></span></div><div class="sv-when">2010 – 2015</div></div>
   <div class="sv-row"><div class="sv-main"><strong>Member</strong> · <a href="https://www.kibme.org/research/transmissionTech">Broadcast Transmission Technology Research Group</a>, KIBME<span class="sv-sub">한국방송미디어공학회 방송전송기술연구회</span></div><div class="sv-when">since 2007</div></div>

@@ -4,7 +4,7 @@ category: article
 title: ATSC3.0 방송장비 동향 / KOBA2019 출품장비를 중심으로
 ---
 
-**[알림] 본 원고는 한국방송기술인연합회 ['방송과 기술' 2019년 6월호](http://tech.kobeta.com/%eb%b0%a9%ec%86%a1%ea%b3%bc%ea%b8%b0%ec%88%a0-2017%eb%85%84-5%ec%9b%94%ed%98%b8vol-257-%ec%95%88%eb%82%b4-2/)에 출판되었습니다.**
+**[알림] 본 원고는 한국방송기술인연합회 ['방송과 기술' 2019년 6월호](http://tech.kobeta.com/%eb%b0%a9%ec%86%a1%ea%b3%bc%ea%b8%b0%ec%88%a0-2019%eb%85%84-6%ec%9b%94%ed%98%b8vol-282/)에 출판되었습니다.**
 
 [원고보기](http://tech.kobeta.com/wp-content/uploads/2019/07/28205.pdf)
 
