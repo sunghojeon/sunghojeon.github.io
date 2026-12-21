@@ -10,12 +10,12 @@ title: Timeline
 <section class="page-intro">
   <h1 class="page-title">Timeline</h1>
   <p class="page-subtitle">Talks, papers, standards, and announcements &mdash; newest first.</p>
-  <p class="tl-legend"><span><i class="tl-mark tl-mark--article"></i>Published articles</span><span><i class="tl-mark"></i>Talks, events, and news</span></p>
+  <p class="tl-legend"><span><i class="tl-mark tl-mark--filled"></i>Articles and talks</span><span><i class="tl-mark"></i>Events, standards, and news</span></p>
 </section>
 
 <ol class="timeline">
 {% for post in site.posts %}
-  <li class="tl-item{% if post.category == 'article' %} tl-item--article{% endif %}">
+  <li class="tl-item{% if post.category == 'article' or post.category == 'talk' or post.category == 'paper' %} tl-item--filled{% endif %}">
     <a class="tl-title" href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a>{% if post.category %} <span class="tl-cat">{{ post.category }}</span>{% endif %}
     <div class="tl-date">{{ post.date | date: "%B %-d, %Y" }}</div>
     {% if post.excerpt %}<p class="tl-desc">{{ post.excerpt | strip_html | strip_newlines | truncate: 120 }}</p>{% endif %}

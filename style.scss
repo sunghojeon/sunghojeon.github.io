@@ -658,7 +658,7 @@ a.pub-badge--award:focus {
   border-radius: 50%;
 }
 
-.tl-item--article::before {
+.tl-item--filled::before {
   background: $accent;
   border-color: $accent;
 }
@@ -685,7 +685,7 @@ a.pub-badge--award:focus {
   border-radius: 50%;
 }
 
-.tl-mark--article {
+.tl-mark--filled {
   background: $accent;
   border-color: $accent;
 }
