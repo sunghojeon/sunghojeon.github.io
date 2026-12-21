@@ -663,6 +663,10 @@ a.pub-badge--award:focus {
   border-color: $accent;
 }
 
+.tl-item--ring::before {
+  border: 3px solid $accent;
+}
+
 .tl-legend {
   margin: 0.7rem 0 0;
   font-size: 0.82rem;
@@ -688,6 +692,10 @@ a.pub-badge--award:focus {
 .tl-mark--filled {
   background: $accent;
   border-color: $accent;
+}
+
+.tl-mark--ring {
+  border: 3px solid $accent;
 }
 
 .tl-title {
