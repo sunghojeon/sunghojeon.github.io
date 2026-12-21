@@ -186,13 +186,17 @@ The complete list — author lists, volumes, and pages.
 
 - **전성호** (2026.10). [IEEE BMSB 2026 참가 후기: 국가 데이터 인프라로 가는 방송](https://www.kibme.org/resources/journal/20261106102353380.pdf). 『방송과 미디어』, 31(4), 96-113.
 
+#### 2025
+
+- **전성호**, 임중곤 (2025.8). [ATSC 3.0 글로벌 확산과 DTV 방송 종료](http://journal.kobeta.com/%ea%b8%b0%ea%b3%a0-atsc-3-0-%ea%b8%80%eb%a1%9c%eb%b2%8c-%ed%99%95%ec%82%b0%ea%b3%bc-dtv-%eb%b0%a9%ec%86%a1-%ec%a2%85%eb%a3%8c/). 『방송과기술』, Vol. 356. (링크는 방송기술저널 2025.05.30. 게재본)
+
 #### 2015
 
-- Injoon Cho, Byungsun Kim, Sangjin Hahm, Sanghun Kim, and **Sungho Jeon**, "[Terrestrial 4K UHD Live Broadcasting of Sports Events](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&ved=0CCMQFjABahUKEwiO152M8-THAhVh4qYKHaNKBHQ&url=http%3A%2F%2Fdata.abu.org.my%2Ftechnical%2Ftdwebsite%2Ftr%2F261%2520Q1%25202015.pdf&usg=AFQjCNEnlQaKtbLLVTo9_XcZo9vtf5luvQ&sig2=ksfmTKEYZq53LCMK3ZCesg&cad=rja)," *ABU Technical Review*, vol. 261, no. 1, pp. 2-8, January-March 2015. (The Second Commended Article Prize)
+- Injoon Cho, Byungsun Kim, Sangjin Hahm, Sanghun Kim, and **Sungho Jeon**, "[Terrestrial 4K UHD Live Broadcasting of Sports Events](https://web.archive.org/web/20161123162402/http://data.abu.org.my/technical/tdwebsite/tr/261%20Q1%202015.pdf)," *ABU Technical Review*, vol. 261, no. 1, pp. 2-8, January-March 2015. (The Second Commended Article Prize)
 
 #### 2013
 
-- Zungkon Yim, **Sungho Jeon**, Sanghun Kim, Sangjin Hahm, and Byungsun Kim, "[Experimental Broadcasting of 4K UHDTV via Terrestrial Network in Korea](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&ved=0CCIQFjABahUKEwj5l5LC8-THAhVFFqYKHTRvBcw&url=http%3A%2F%2Fdata.abu.org.my%2Ftechnical%2Ftdwebsite%2Ftr%2F255%2520Q3%25202013.pdf&usg=AFQjCNE0abkd6cF1OBmYQdIUs9-eI7DHsw&sig2=ZvLu7-FU1TT_JoKTgiiWnA)," *ABU Technical Review*, no. 255, pp. 3-8, July-September 2013. (The First Commended Article Prize)
+- Zungkon Yim, **Sungho Jeon**, Sanghun Kim, Sangjin Hahm, and Byungsun Kim, "[Experimental Broadcasting of 4K UHDTV via Terrestrial Network in Korea](https://web.archive.org/web/20161124005406/http://data.abu.org.my/technical/tdwebsite/tr/255%20Q3%202013.pdf)," *ABU Technical Review*, no. 255, pp. 3-8, July-September 2013. (The First Commended Article Prize)
 - Sangjin Hahm, Zungkon Yim, Byungsun Kim, **Sungho Jeon**, and Injoon Cho, "[Application of HEVC and DVB-T2 to Terrestrial 4K UHDTV Broadcast Over-the-Air Trials](https://digital-library.theiet.org/doi/10.1049/ibc.2013.0006)," *The Best of IET and IBC*, vol. 5, pp. 17-23, 2013.
 
 ### Conference Proceedings
