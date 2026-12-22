@@ -2,7 +2,7 @@
 layout: post
 category: talk
 title: "MBC RTK(eGPS), 전시를 넘어 글로벌 결실로 @ NAB Show 2026 테마관 운영성과 발표"
-slides: "https://drive.google.com/drive/folders/1X6XBzKdW9xUJVtJ0l0yQeni7ldPWFYiJ"
+slides: "https://drive.google.com/file/d/1Pjed7dhLMGwsrALGg7jHtCixvazXYKk_/preview"
 info:
   행사: "NAB Show 2026 한국 방송기술 공동홍보관(테마관) 운영성과 발표"
   발표일: "2026년 6월 5일(금)"

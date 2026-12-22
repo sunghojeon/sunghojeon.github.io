@@ -24,11 +24,9 @@ title: Presentations
 </div>
 
 <div class="talk-grid" id="talk-grid">
-{% for t in talks %}
-  <a class="talk-card"
-     href="{{ t.drive_url }}"
-     target="_blank" rel="noopener"
-     data-year="{{ t.year }}" data-title="{{ t.title | downcase | escape }}">
+{% for t in talks %}{% assign talk_post = nil %}{% for p in site.posts %}{% if p.slides == t.drive_url or p.info['발표자료'] contains t.drive_url %}{% assign talk_post = p %}{% break %}{% endif %}{% endfor %}
+  <div class="talk-card" data-year="{{ t.year }}" data-title="{{ t.title | downcase | escape }}">
+    <a class="talk-main" href="{{ t.drive_url }}" target="_blank" rel="noopener">
     <div class="talk-thumb">
       <img loading="lazy" src="{{ site.baseurl }}/images/talks/{{ t.id }}.webp" alt="{{ t.title | escape }}" />
       <span class="talk-slides">{{ t.slides }}p</span>
@@ -40,7 +38,9 @@ title: Presentations
       </span>
       <span class="talk-title">{{ t.title }}</span>
     </div>
-  </a>
+    </a>
+    {% if talk_post %}<a class="talk-post" href="{{ site.baseurl }}{{ talk_post.url }}" aria-label="글 보기: {{ talk_post.title | escape }}">글 보기 &rarr;</a>{% endif %}
+  </div>
 {% endfor %}
 </div>
 <p class="talk-empty" id="talk-empty" hidden>No presentations match your filter.</p>

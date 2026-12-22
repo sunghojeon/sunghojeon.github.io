@@ -1251,10 +1251,25 @@ a.tl-title:focus {
 }
 
 .talk-card:hover,
-.talk-card:focus {
+.talk-card:focus-within {
   border-color: $inkMuted;
   box-shadow: 0 8px 22px rgba(20, 20, 20, 0.13);
   transform: translateY(-2px);
+}
+
+.talk-main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  border-bottom: none;
+}
+
+.talk-post {
+  align-self: flex-start;
+  margin: 0 14px 14px;
+  font-family: $sans;
+  font-size: 0.8rem;
+  font-weight: 600;
 }
 
 .talk-thumb {
