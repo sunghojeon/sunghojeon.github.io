@@ -2,6 +2,7 @@
 layout: post
 category: talk
 title: "ATSC 3.0 Based Regular Terrestrial Broadcasting Launch in Korea: 4K-UHD and UHD-Mobile @ ABU DBS 2018"
+slides: "https://drive.google.com/file/d/1ZTvj6Lf4IXTZLuJrf2RwW6UXGY7mNw7C/preview"
 info:
   행사: "ABU Digital Broadcasting Symposium (DBS) 2018"
   세션: "[Session 7: Future Technologies for Production and Delivery](https://www.abu.org.my/wp-content/uploads/2022/02/DBS-2018-Handbook_00-64lowres.pdf)"
