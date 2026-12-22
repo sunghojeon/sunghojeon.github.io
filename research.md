@@ -304,7 +304,7 @@ The complete list — author lists, volumes, and pages.
 
 #### 2018
 
-- 신유상, 이재권, **전성호**, 박승근, 김재만, 오대겸, 정행운 (2018.4). [2018 평창 동계올림픽 ATSC 3.0 표준기반 4K-UHD/모바일 HD 방송 추진 결과](http://www.dbpia.co.kr/Journal/ArticleDetail/NODE07434494). 『방송과 미디어』 <특집: 2018 평창 동계올림픽 방송>, 23(2), 33-42.
+- 신유상, 이재권, **전성호**, 박승근, 김재만, 오대겸, 정행운 (2018.4). [2018 평창 동계올림픽 ATSC 3.0 표준기반 4K-UHD/모바일 HD 방송 추진 결과](https://www.kibme.org/resources/journal/20180801144114882.pdf). 『방송과 미디어』 <특집: 2018 평창 동계올림픽 방송>, 23(2), 33-42.
 
 #### 2016
 
@@ -312,19 +312,19 @@ The complete list — author lists, volumes, and pages.
 
 #### 2015
 
-- 조인준, 함상진, 김산성, 김병선, 김상훈, **전성호** (2015.1). [지상파 4K UHD 스포츠 라이브 중계방송](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001958846). 『방송공학회논문지』, 20(1), 26-39.
+- 조인준, 함상진, 김산성, 김병선, 김상훈, **전성호** (2015.1). [지상파 4K UHD 스포츠 라이브 중계방송](https://www.kibme.org/resources/journal/20180731173301936.pdf). 『방송공학회논문지』, 20(1), 26-39.
 
 #### 2014
 
 - 임중곤, 함상진, 김상훈, 김윤형, **전성호**, 김병선 (2014.9). [국내 지상파 UHDTV 표준화와 서비스 추진 동향](https://scienceon.kisti.re.kr/srch/selectPORSrchArticle.do?cn=JAKO201430754388415). 『전자파기술』, 25(5), 3-12.
 
-- **전성호**, 김상훈, 조인준, 김정덕, 김병선, 서종수 (2014.4). [4K UHDTV 송수신 장비 개발 및 실험방송 현황](https://koreascience.kr/article/JAKO201414937714477.page). 『방송공학회지』, 19(2), 27-35.
+- **전성호**, 김상훈, 조인준, 김정덕, 김병선, 서종수 (2014.4). [4K UHDTV 송수신 장비 개발 및 실험방송 현황](https://www.kibme.org/resources/journal/20180803110923423.pdf). 『방송공학회지』, 19(2), 27-35.
 
 #### 2013
 
-- 한재신, **전성호**, 최정민, 서종수 (2013.11). [에너지 효율적 차세대 방송망 구축을 위한 증폭기 특성과 신호 모델](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001822752). 『방송공학회논문지』, 18(6), 884-894.
+- 한재신, **전성호**, 최정민, 서종수 (2013.11). [에너지 효율적 차세대 방송망 구축을 위한 증폭기 특성과 신호 모델](https://doi.org/10.5909/JBE.2013.18.6.884). 『방송공학회논문지』, 18(6), 884-894.
 
-- 이재권, **전성호**, 김정현, 서영우, 경일수 (2013.5). [향상된 지상파 DTV 채널 프로파일 측정기술](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001773385). 『방송공학회논문지』, 18(3), 435-444.
+- 이재권, **전성호**, 김정현, 서영우, 경일수 (2013.5). [향상된 지상파 DTV 채널 프로파일 측정기술](https://doi.org/10.5909/JBE.2013.18.3.435). 『방송공학회논문지』, 18(3), 435-444.
 
 - 임중곤, 김병선, 함상진, **전성호** (2013.4). [지상파 4K UHDTV 제1차 실험방송 결과와 향후 추진 계획](https://koreascience.kr/article/JAKO201319655746930.page). 『방송공학회지』, 18(2), 7-26.
 
@@ -332,11 +332,11 @@ The complete list — author lists, volumes, and pages.
 
 #### 2010
 
-- **전성호**, 임중곤, 경일수, 김만식 (2010.11). [DVB-T2 16K LDPC 부호가 적용된 MIMO-OFDM 시스템에서의 성분 맞교환 기술 이득](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001498806). 『방송공학회논문지』, 15(6), 749-756.
+- **전성호**, 임중곤, 경일수, 김만식 (2010.11). [DVB-T2 16K LDPC 부호가 적용된 MIMO-OFDM 시스템에서의 성분 맞교환 기술 이득](https://doi.org/10.5909/JBE.2010.15.6.749). 『방송공학회논문지』, 15(6), 749-756.
 
 #### 2009
 
-- 황순업, 김영기, **전성호**, 강우석, 서종수 (2009.7). [채널 부호화된 OFDM 시스템을 위한 공간 변조를 이용한 새로운 전송 기법](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001367082). 『한국통신학회논문지』, 34(7), 515-522.
+- 황순업, 김영기, **전성호**, 강우석, 서종수 (2009.7). [채널 부호화된 OFDM 시스템을 위한 공간 변조를 이용한 새로운 전송 기법](https://journal.kics.or.kr/digital-library/33115). 『한국통신학회논문지』, 34(7), 515-522.
 
 #### 2007
 
