@@ -3,6 +3,7 @@ layout: post
 category: news
 title: "ETRI·MBC·KBS 공동연구팀, 최우수 논문상 수상 @ IEEE BMSB 2026"
 slides: "https://drive.google.com/file/d/1KYNJYx1FKDoI528iMg57-XRkMwc5wEFH/preview"
+homepage: "https://bmsb2026.com/index.php/conference/"
 info:
   학회: "The 21st IEEE International Symposium on Broadband Multimedia Systems and Broadcasting (IEEE BMSB 2026)"
   일시: "2026년 7월 8일(수)–10일(금)"

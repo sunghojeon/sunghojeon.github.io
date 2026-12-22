@@ -3,6 +3,7 @@ layout: post
 category: talk
 title: "지상파 ATSC 3.0 본방송 주요 성과 및 국내외 동향 @ KOBA 2024 미디어 컨퍼런스"
 slides: "https://drive.google.com/file/d/1koga9TFwWn2vBlH8hwmUt9b2lNoqTUos/preview"
+homepage: "http://www.kobeta.com/koba-2024/"
 info:
   행사: "KOBA 2024 미디어 컨퍼런스"
   세션: "방송 표준"
@@ -19,3 +20,7 @@ info:
 이번 강의에서는 2024년 5월 현재를 기준으로, 정부 정책방안의 세부 과제들을 항목별로 점검하며, 글로벌 ATSC 3.0의 보급 확산 동향을 통해 한국 지상파 UHD 방송의 미래 방향성에 대해 논의하고자 한다.
 
 ![KOBA 2024 미디어 컨퍼런스 프로그램](/images/KOBA2024_Conference2.jpg)
+
+## 관련 기사
+
+- 방송기술저널 (2024.05.22.) [[종합] KOBA 2024 월드미디어포럼 5월 21일 열려…‘NextGen TV Worldwide’](http://journal.kobeta.com/%ec%a2%85%ed%95%a9-koba-2024-%ec%9b%94%eb%93%9c%eb%af%b8%eb%94%94%ec%96%b4%ed%8f%ac%eb%9f%bc-5%ec%9b%94-21%ec%9d%bc-%ec%97%b4%eb%a0%a4nextgen-tv-worldwide/) — 5월 21일 월드미디어포럼 질의 내용

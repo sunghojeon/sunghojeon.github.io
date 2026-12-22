@@ -80,3 +80,12 @@ KBS, MBC, SBS는 수도권 1단계 UHD 방송망 구축을 완료하였고, 5월
 이러한 노력의 결실로, 세계 최초 UHD 본방송을 우리나라 시청자들이 불편함 없이 누릴 수 있기를 기대하며, 지속적인 SFN 방송망 확장을 통해서 시청자 친화적인 UHD 시청 환경 조성되고, 이를 통해 ‘직접 수신율’이 획기적으로 개선되기를 기원해본다.
 
 ※ 본 원고는 국책과제 “지상파 UHD 송수신 환경 분석 및 망구축 기반기술 개발” 지원으로 작성되었음.
+
+## 관련 기사
+
+- KBS뉴스 YouTube (2017.02.28.) [KBS, 세계 첫 지상파 UHD 오늘 시험 방송](https://www.youtube.com/watch?v=S6OpQLGjYYU)
+- 방송기술저널 (2017.05.17.) [국제방송기술컨퍼런스 성황리에 열려](http://journal.kobeta.com/%ea%b5%ad%ec%a0%9c%eb%b0%a9%ec%86%a1%ea%b8%b0%ec%88%a0%ec%bb%a8%ed%8d%bc%eb%9f%b0%ec%8a%a4-%ec%84%b1%ed%99%a9%eb%a6%ac%ec%97%90-%ec%97%b4%eb%a0%a4/)
+
+## 이 원고를 인용한 자료
+
+- 방송통신위원회·정보통신정책연구원 (2020.12.) [지상파 UHD 활성화를 위한 정책방안 연구 (방통융합정책연구 KCC-2020-06)](https://www.kmcc.go.kr/user.do?mode=view&page=A02160000&boardId=1022&boardSeq=60821)

@@ -24,3 +24,7 @@ NAB Show 2026 한국관에서 MBC RTK(eGPS)를 시연하고, 글로벌 파트너
 
 - ATSC 3.0 방송망 기반 PNT(Broadcast RTK·eGPS) 기술의 북미·남미 시장 접점을 전시 단계에서 실질적 사업화 논의 단계로 진전
 - 과학기술정보통신부와 RAPA의 지원을 기반으로 K-방송기술의 글로벌 결실로 연계, 2027년 지속 참가 추진
+
+## 관련 기사
+
+- ATSC (2025.09.24.) [President's Memo: Putting Technology to Work](https://www.atsc.org/news/presidents-memo-putting-technology-to-work/) — MBC eGPS를 성공 사례로 소개

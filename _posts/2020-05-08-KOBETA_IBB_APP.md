@@ -23,3 +23,7 @@ KBS에서는 코로나19 확산 억제를 위해 정확한 정보를 신속하�
 ## 관련 글
 
 - 월간 방송과기술 [[인터뷰] KBS UHD 양방향 IBB 부가서비스, 현황과 전망](http://tech.kobeta.com/%EC%9D%B8%ED%84%B0%EB%B7%B0-kbs-uhd-%EC%96%91%EB%B0%A9%ED%96%A5-ibb-%EB%B6%80%EA%B0%80%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%98%84%ED%99%A9%EA%B3%BC-%EC%A0%84%EB%A7%9D/)
+
+## 이 원고를 인용한 자료
+
+- 월간 방송과기술 (2021.04.06.) [세컨드 스크린 서비스 현황과 활성화 방안](http://tech.kobeta.com/%ec%84%b8%ec%bb%a8%eb%93%9c-%ec%8a%a4%ed%81%ac%eb%a6%b0-%ec%84%9c%eb%b9%84%ec%8a%a4-%ed%98%84%ed%99%a9%ea%b3%bc-%ed%99%9c%ec%84%b1%ed%99%94-%eb%b0%a9%ec%95%88/)

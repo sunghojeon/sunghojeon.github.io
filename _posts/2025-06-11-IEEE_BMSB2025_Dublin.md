@@ -3,6 +3,7 @@ layout: post
 category: talk
 title: "ATSC 3.0 STLTP Distribution over Multicast-Unsupported VPN @ IEEE BMSB 2025"
 slides: "https://drive.google.com/file/d/1f_sEdeYaDRjJ31MLFfScdsL-Fcb8pIet/preview"
+homepage: "https://www.eeng.dcu.ie/~bmsb2025/program.html"
 info:
   학회: "The 20th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting (IEEE BMSB 2025)"
   세션: "Session 1A: Next Generation TV"

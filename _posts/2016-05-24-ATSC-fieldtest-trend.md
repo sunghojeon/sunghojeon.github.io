@@ -57,3 +57,7 @@ info:
 
 [그림 2] 필드테스트 전체 측정점 총 34군데 상세 위치 및 측정 순서
 {: .caption}
+
+## 관련 기사
+
+- 방송기술저널 (2016.01.18.) [ATSC 3.0 VS DVB-T2…KBS, UHD 비교 실험 방송 성공](http://journal.kobeta.com/atsc-3-0-vs-dvb-t2kbs-uhd-%eb%b9%84%ea%b5%90-%ec%8b%a4%ed%97%98-%eb%b0%a9%ec%86%a1-%ec%84%b1%ea%b3%b5/)

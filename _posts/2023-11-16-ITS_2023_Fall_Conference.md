@@ -24,6 +24,10 @@ info:
 
 ![한국ITS학회 2023년도 추계학술대회](https://www.kits.or.kr/upload/board_photo/20231020015727_5c07c880_0.jpg)
 
+## 관련 기사
+
+- KBS뉴스 (2022.05.26.) [KBS, 이동 중 차량 대상 UHD 모바일 방송 시험 성공](https://news.kbs.co.kr/news/pc/view/view.do?ncd=5471994)
+
 ## 참고자료
 
 - [한국ITS학회 2023년 추계학술대회 세션별 프로그램 (PDF)](https://web.archive.org/web/20231206112859/https://kits.or.kr/file/2023/2023_%EC%B6%94%EA%B3%84%ED%95%99%EC%88%A0%EB%8C%80%ED%9A%8C%EC%84%B8%EC%85%98%EB%B3%84%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8.pdf)

@@ -2,8 +2,9 @@
 layout: post
 category: article
 title: "방송망 구축을 위한 ATSC 3.0 전송 기술 @ TTA 저널 2016년 9월호"
+manuscript: "https://committee.tta.or.kr/data/reportDown.jsp?news_num=4619"
 info:
-  매체: "한국정보통신기술협회 [『TTA 저널』 2016년 9월호(167호)](https://web.archive.org/web/20161012220535/http://www.tta.or.kr/data/reporthosulist_view.jsp?kind_num=1&hosu=167)"
+  매체: "한국정보통신기술협회 『TTA 저널』 2016년 9월호(167호) 26–33쪽"
 ---
 
 2017년 본방송 시스템 구축에 필요한 내용을 중심으로 ATSC 3.0 전송 표준 기술을 정리한 글이다.

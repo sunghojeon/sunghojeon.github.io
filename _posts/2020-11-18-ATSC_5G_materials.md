@@ -23,6 +23,7 @@ ATSC 3.0과 5G의 연동, 3GPP 5G-Broadcast 기술에 관한 자료를 수시로
   - [CBN, Ericsson and UNISOC successfully test 700MHz capability for 5G rollout](https://www.ericsson.com/en/news/2021/3/700mhz-for-5g-in-china)
   - ITU-R WP6A Contribution 146 by China (People's Republic of) [Information - Initial field experimental results for 5G new radio (NR) multicast and broadcast system (MBS)](https://www.itu.int/md/R19-WP6A-C-0146/en)
 - [NDR and Media Broadcast trial 5G Broadcast in Hamburg](https://www.broadbandtvnews.com/2021/10/26/ndr-and-media-broadcast-trial-5g-broadcast-in-hamburg/)
+- 방송기술저널 (2021.11.23.) [국내 최초 5G Broadcast 전파 발사 기념식 열려](http://journal.kobeta.com/%ea%b5%ad%eb%82%b4-%ec%b5%9c%ec%b4%88-5g-broadcast-%ec%a0%84%ed%8c%8c-%eb%b0%9c%ec%82%ac-%ea%b8%b0%eb%85%90%ec%8b%9d-%ec%97%b4%eb%a0%a4/)
 
 ## 2020
 

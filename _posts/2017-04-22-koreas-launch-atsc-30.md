@@ -20,4 +20,5 @@ NAB Show 2017의 한국 ATSC 3.0 세션에서 지상파 UHD 방송 구축 현황
 
 ## 관련 기사
 
+- 미래창조과학부 보도자료 (2017.04.24.) [NAB 2017, 한국 UHD 방송기술 및 장비에 관심 집중!](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156197577)
 - TVNewsCheck (2017.04.28., ATSC 누리집 전재) [ATSC 3.0 Achieves Mainstream Status At NAB](https://www.atsc.org/news/nab-show-rewind-atsc-3-0-achieves-mainstream-status/)

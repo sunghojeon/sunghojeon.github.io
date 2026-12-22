@@ -2,6 +2,7 @@
 layout: post
 category: talk
 title: "차세대 방송 아키텍처와 Broadcast RTK @ 2026년 한국방송·미디어공학회 하계학술대회 RAPA·TTA 특별세션"
+homepage: "https://www.kibme.org/academic/academicDetail?ae_idx=2387&ae_type=0"
 info:
   행사: "2026년 한국방송·미디어공학회(KIBME) 하계학술대회"
   세션: "RAPA 특별세션(특별세션 17), TTA 특별세션(특별세션 21)"

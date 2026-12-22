@@ -12,6 +12,7 @@ title: "KBS UHD 혁신서비스(모바일·다채널·양방향) 시범방송 �
 
 ## 관련 자료
 
+- 방송기술저널 (2021.07.19.) [[종합] KBS, UHD 다채널.이동형 시범 방송 시작](http://journal.kobeta.com/%ec%a2%85%ed%95%a9-kbs-uhd-%eb%8b%a4%ec%b1%84%eb%84%90-%ec%9d%b4%eb%8f%99%ed%98%95-%ec%8b%9c%eb%b2%94-%eb%b0%a9%ec%86%a1-%ec%8b%9c%ec%9e%91/)
 - 정책브리핑 보도자료 (2021.07.20.) [방통위-과기정통부, KBS 다채널·이동형 시범방송 추진](https://www.korea.kr/news/pressReleaseView.do?newsId=156462337&pWise=main&pWiseMain=C2)
 - KBS 공식 YouTube [또 하나의 UHD 혁신 서비스 KBS가 시작합니다.](https://youtu.be/LjKoT3lZuHY)
 - 방송기술저널 (2021.07.16.) [[기고] KBS UHD 모바일 다채널 시범방송 계획](http://journal.kobeta.com/%ea%b8%b0%ea%b3%a0-kbs-uhd-%eb%aa%a8%eb%b0%94%ec%9d%bc-%eb%8b%a4%ec%b1%84%eb%84%90-%ec%8b%9c%eb%b2%94%eb%b0%a9%ec%86%a1-%ea%b3%84%ed%9a%8d/) — KBS 기술기획부 조원현 차장, 『월간 방송과기술』 7월호

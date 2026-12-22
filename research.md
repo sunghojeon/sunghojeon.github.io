@@ -49,7 +49,7 @@ The complete list — author lists, volumes, and pages.
 
 #### 2023
 
-- Seok-Ki Ahn, Sungjun Ahn, Jeongchang Kim, Hyeongseok Kim, Sunhyoung Kwon, **Sungho Jeon**, Mats Ek, Sesh Simha, Anindya Saha, Prashant Maru, Parag Naik, Mark Aitken, Pablo Angueira, Yiyan Wu, and Sung-Ik Park, "[Evaluation of ATSC 3.0 and 3GPP Rel-17 5G Broadcasting Systems for Mobile Handheld Applications](https://doi.org/10.1109/TBC.2022.3222988)," *IEEE Transactions on Broadcasting*, vol. 69, no. 2, pp. 338-356, June 2023.
+- Seok-Ki Ahn, Sungjun Ahn, Jeongchang Kim, Hyeongseok Kim, Sunhyoung Kwon, **Sungho Jeon**, Mats Ek, Sesh Simha, Anindya Saha, Prashant Maru, Parag Naik, Mark Aitken, Pablo Angueira, Yiyan Wu, and Sung-Ik Park, "[Evaluation of ATSC 3.0 and 3GPP Rel-17 5G Broadcasting Systems for Mobile Handheld Applications](https://doi.org/10.1109/TBC.2022.3222988)," *IEEE Transactions on Broadcasting*, vol. 69, no. 2, pp. 338-356, June 2023. [TV Tech](https://www.tvtechnology.com/features/what-is-5g-broadcast) · [IEEE Spectrum](https://spectrum.ieee.org/5g-tv)
 
 #### 2022
 
@@ -201,11 +201,11 @@ The complete list — author lists, volumes, and pages.
 
 #### 2015
 
-- Injoon Cho, Byungsun Kim, Sangjin Hahm, Sanghun Kim, and **Sungho Jeon**, "[Terrestrial 4K UHD Live Broadcasting of Sports Events](https://web.archive.org/web/20161123162402/http://data.abu.org.my/technical/tdwebsite/tr/261%20Q1%202015.pdf)," *ABU Technical Review*, no. 261, pp. 2-8, January-March 2015. (The Second Commended Article Prize)
+- Injoon Cho, Byungsun Kim, Sangjin Hahm, Sanghun Kim, and **Sungho Jeon**, "[Terrestrial 4K UHD Live Broadcasting of Sports Events](https://abu-prod-wp-media.s3.ap-southeast-1.amazonaws.com/uploads/2026/08/TR_261_2015_Q1.pdf)," *ABU Technical Review*, no. 261, pp. 2-8, January-March 2015. ([The Second Commended Article Prize](https://abu-prod-wp-media.s3.ap-southeast-1.amazonaws.com/uploads/2026/08/TR_264_2015_Q4.pdf#page=22))
 
 #### 2013
 
-- Zungkon Yim, **Sungho Jeon**, Sanghun Kim, Sangjin Hahm, and Byungsun Kim, "[Experimental Broadcasting of 4K UHDTV via Terrestrial Network in Korea](https://web.archive.org/web/20161124005406/http://data.abu.org.my/technical/tdwebsite/tr/255%20Q3%202013.pdf)," *ABU Technical Review*, no. 255, pp. 3-8, July-September 2013. (The First Commended Article Prize)
+- Zungkon Yim, **Sungho Jeon**, Sanghun Kim, Sangjin Hahm, and Byungsun Kim, "[Experimental Broadcasting of 4K UHDTV via Terrestrial Network in Korea](https://abu-prod-wp-media.s3.ap-southeast-1.amazonaws.com/uploads/2026/08/TR_255_2013_Q3.pdf)," *ABU Technical Review*, no. 255, pp. 3-8, July-September 2013. ([The First Commended Article Prize](https://abu-prod-wp-media.s3.ap-southeast-1.amazonaws.com/uploads/2026/08/TR_256_2013_Q4.pdf#page=27))
 - Sangjin Hahm, Zungkon Yim, Byungsun Kim, **Sungho Jeon**, and Injoon Cho, "[Application of HEVC and DVB-T2 to Terrestrial 4K UHDTV Broadcast Over-the-Air Trials](https://digital-library.theiet.org/doi/10.1049/ibc.2013.0006)," *The Best of IET and IBC*, vol. 5, pp. 17-23, 2013.
 
 ### Conference Proceedings
@@ -218,14 +218,14 @@ The complete list — author lists, volumes, and pages.
 
 - **Sungho Jeon**, Jaekwon Lee, Sunhyoung Kwon, Bo-Mi Lim, Sungjun Ahn, Yoo-Sang Shin, Jae-Young Lee and Sung-Ik Park, "[Field Trial Results for ATSC 3.0 TxID Transmission and Detection in Single Frequency Network of Seoul](https://doi.org/10.1109/BMSB.2018.8436849)," in *The 13th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2018), Valencia, Spain, June 2018. [[Slide](https://drive.google.com/file/d/1meky8EZI-1NqlZO9EKJwCl3nVJGW6wWg/preview)]
 
-- Sung-Ik Park, Jae-Young Lee, Sunhyoung Kwon, Bo-Mi Lim, Sungjun Ahn, Heung Mook Kim, **Sungho Jeon**, Jaekwon Lee, Michael Simon, Mark Aitken, Kevin Gage, Yiyan Wu, Liang Zhang, Wei Li and Jeongchang Kim, "[ATSC 3.0 Physical Layer Modulation and Coding Performance Analysis](https://doi.org/10.1109/BMSB.2018.8436876)," in *The 13th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2018), Valencia, Spain, June 2018. <span class="pub-badge pub-badge--award">Best Paper Award</span>
+- Sung-Ik Park, Jae-Young Lee, Sunhyoung Kwon, Bo-Mi Lim, Sungjun Ahn, Heung Mook Kim, **Sungho Jeon**, Jaekwon Lee, Michael Simon, Mark Aitken, Kevin Gage, Yiyan Wu, Liang Zhang, Wei Li and Jeongchang Kim, "[ATSC 3.0 Physical Layer Modulation and Coding Performance Analysis](https://doi.org/10.1109/BMSB.2018.8436876)," in *The 13th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2018), Valencia, Spain, June 2018. <a class="pub-badge pub-badge--award" href="https://www.edaily.co.kr/News/Read?newsId=02368166619241720&amp;mediaCodeNo=257">Best Paper Award</a>
 
 - Jae-Young Lee, Sung-Ik Park, Sunhyoung Kwon, Bo-Mi Lim, Sungjun Ahn, Namho Hur, Heung Mook Kim, **Sungho Jeon** and David Gomez-Barquero, "[Field Testing of LDM and SHVC Broadcast in ATSC 3.0](https://doi.org/10.1109/BMSB.2018.8436801)," in *The 13th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2018), Valencia, Spain, June 2018.
 
 #### 2017
 
 - **Sungho Jeon**, Junghyun Kim, Yoo-Sang Shin, Sanghoon Kim, Sangjin Hahm, Young-Woo Suh, Sung-Ik Park, Jae-young Lee, and Jong-Soo Seo, "[Preliminary Field Trial Results for DVB-T2 Indoor Reception in Seoul: A Single Transmitter Case](https://doi.org/10.1109/BMSB.2017.7986186)," in *The 12th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2017), Cagliari, Italy, June 2017. [[Slide](https://drive.google.com/file/d/1RYa1Y-q9diA9jDBdKgNqNaePN4cJ0LLL/preview)]
-- Jae-young Lee, Sung Ik Park, Sunhyoung Kwon, Bo-mi Lim, Heung Mook Kim, Namho Hur, Anthony Pesin, Jean-Claude Chevet, Joan Llach, Alan Stein, **Sungho Jeon**, and Yiyan Wu, "[Scalable HEVC over Layered Division Multiplexing for the Next Generation Terrestrial Broadcasting](https://doi.org/10.1109/BMSB.2017.7986176)," in *The 12th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2017), Cagliari, Italy, June 2017. <span class="pub-badge pub-badge--award">Best Paper Award</span>
+- Jae-young Lee, Sung Ik Park, Sunhyoung Kwon, Bo-mi Lim, Heung Mook Kim, Namho Hur, Anthony Pesin, Jean-Claude Chevet, Joan Llach, Alan Stein, **Sungho Jeon**, and Yiyan Wu, "[Scalable HEVC over Layered Division Multiplexing for the Next Generation Terrestrial Broadcasting](https://doi.org/10.1109/BMSB.2017.7986176)," in *The 12th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2017), Cagliari, Italy, June 2017. <a class="pub-badge pub-badge--award" href="http://journal.kobeta.com/etri-ieee-%EB%B0%A9%EC%86%A1%EA%B8%B0%EC%88%A0-%EC%B5%9C%EC%9A%B0%EC%88%98%EB%85%BC%EB%AC%B8%EC%83%81-%EC%88%98%EC%83%81/">Best Paper Award</a>
 
 #### 2016
 
