@@ -1,21 +1,14 @@
 ---
 layout: post
 category: talk
-title: ATSC 3.0 based Regular Terrestrial Broadcasting Launch in Korea. 4K-UHD and UHD-Mobile @ ABU DBS 2018
+title: "ATSC 3.0 Based Regular Terrestrial Broadcasting Launch in Korea: 4K-UHD and UHD-Mobile @ ABU DBS 2018"
+info:
+  행사: "ABU Digital Broadcasting Symposium (DBS) 2018"
+  세션: "Session 7: Future Technologies for Production and Delivery"
+  일시: "2018년 3월 7일(수) 14:00–15:30"
+  장소: "Taming Sari 3, The Royale Chulan Kuala Lumpur, Malaysia"
 ---
 
-## [Session 7: Future Technologies for Production and Delivery](http://dbs.abu.org.my/)
+ATSC 3.0 기반 지상파 본방송을 시작한 한국의 4K-UHD와 UHD-Mobile 서비스를 소개했다.
 
-### Session Date and Time 
-Wednesday 7th March, 2018
-
-14:00 — 15:30
-
-### Location 
-Taming Sari 3 
-
-The Royale Chulan Kuala Lumpur @ Malaysia
-
-[발표자료](https://www.slideshare.net/SunghoJeon/atsc-30-based-regular-terrestrial-broadcasting-launch-in-korea-4kuhd-and-uhdmobile-abu-dbs-2018)
-
-![그림 1](/images/ABUDBS2018.jpg)
+![ABU DBS 2018 Session 7 프로그램](/images/ABUDBS2018.jpg)

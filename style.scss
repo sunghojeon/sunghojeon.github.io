@@ -422,6 +422,7 @@ th {
 
 .post-title {
   margin-top: 0;
+  overflow-wrap: anywhere;
 }
 
 .post-meta {
@@ -754,6 +755,7 @@ a.tl-title:focus {
 
 .tl-slides {
   display: inline-block;
+  margin-right: 14px;
   margin-top: 5px;
   font-family: $sans;
   font-size: 0.8rem;
@@ -938,8 +940,57 @@ a.tl-title:focus {
   }
 }
 
+/* Post info panel — event, date, venue and links above every post */
+.post-info {
+  max-width: 920px;
+  margin: 0 0 2rem;
+  padding: 14px 20px;
+  background: $paperMuted;
+  border-left: 3px solid $accent;
+  font-size: 0.92rem;
+}
+
+.post-info > div {
+  display: grid;
+  grid-template-columns: 6.5em minmax(0, 1fr);
+  gap: 14px;
+  padding: 4px 0;
+}
+
+.post-info dt {
+  font-family: $sans;
+  font-weight: 600;
+  color: $inkMuted;
+}
+
+.post-info dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.post-info-links a {
+  margin-right: 16px;
+}
+
+@include mobile {
+  .post-info {
+    padding: 12px 14px;
+  }
+
+  .post-info > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+}
+
 .entry {
   max-width: 920px;
+}
+
+.entry .caption {
+  margin-top: 0.5em;
+  font-size: 0.88rem;
+  color: $inkMuted;
 }
 
 .entry > * + * {
@@ -965,6 +1016,18 @@ a.tl-title:focus {
 
 .entry li {
   line-height: 1.65;
+}
+
+.post .entry ul {
+  list-style: disc;
+}
+
+.post .entry ul ul {
+  list-style: circle;
+}
+
+.post .entry ol {
+  list-style: decimal;
 }
 
 .entry li::marker {

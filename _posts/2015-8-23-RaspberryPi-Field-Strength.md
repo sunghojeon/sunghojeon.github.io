@@ -1,24 +1,23 @@
 ---
 layout: post
 category: article
-title: Raspberry Pi based RTL-SDR Input Level and In-Band Fluctuation Measurement Tool
+title: "Raspberry Pi based RTL-SDR Input Level and In-Band Fluctuation Measurement Tool"
 ---
 
-# Overview
+시간율 측정을 위해 고가의 장비를 장시간 운용하는 부담과, 공간율 측정을 위해 여러 위치에 장비를 설치하는 비용을 줄이려고 Raspberry Pi로 만든 저비용 측정 도구다.
 
-* 고가의 장비를 시간율 측정을 위해서 장시간 운용하는 데서 오는 부담과 공간율 측정을 위해서 다수 위치에 설치해야 하는 비용적 부담을 해결하기 위해서, Raspberry Pi를 활용하여 Low-Cost Measurement Tool을 개발하는 데 그 목적이 있음.  
-* 임의의 주파수 대역의 신호를 수신하여 Input Level을 측정
-* In-Band Fluctuation을 판단하는 지표로써 ITU-R BT.0000에서의 정의하고 있는 Standard Deviation 값 측정
+## Overview
 
-# Hardware
+- 임의의 주파수 대역의 신호를 수신하여 Input Level을 측정
+- In-Band Fluctuation을 판단하는 지표로, ITU-R BT.0000에서 정의하고 있는 Standard Deviation 값 측정
 
-* [Raspberry Pi Model B+](https://www.raspberrypi.com/products/raspberry-pi-1-model-b-plus/)
-* [Software Defined Radio Receiver USB Stick - RTL2832 w/R820T](https://www.adafruit.com/product/1497)
-* [MCX Jack to SMA RF Cable Adapter](https://www.adafruit.com/products/1532)
+## Hardware
 
-# Installation 
+- [Raspberry Pi Model B+](https://www.raspberrypi.com/products/raspberry-pi-1-model-b-plus/)
+- [Software Defined Radio Receiver USB Stick - RTL2832 w/R820T](https://www.adafruit.com/product/1497)
+- [MCX Jack to SMA RF Cable Adapter](https://www.adafruit.com/products/1532)
 
-# Implementation
+## Implementation
 
 ```python
 #--- Sungho JEON --- 2014/12/23  2015/03/16    2015/04/23
@@ -66,7 +65,7 @@ def record_samples_to_ThingSpeak(input1): #측정 데이터를 서버에 업로�
     print "Uploading to ThingSpeak ..."
 
     # use your API key generated in the thingspeak channels for the value of 'key'
-    params = urllib.urlencode({'field1': input1, 'field2': sdr.center_freq, 'field3': gpsd.fix.latitude, 'field4': gpsd.fix.longitude, 'field5': gpsd.fix.altitude, 'key':'0D1VWX5IXVK7OKB0'})
+    params = urllib.urlencode({'field1': input1, 'field2': sdr.center_freq, 'field3': gpsd.fix.latitude, 'field4': gpsd.fix.longitude, 'field5': gpsd.fix.altitude, 'key':'YOUR_THINGSPEAK_API_KEY'})
 
     # temp is the data you will be sending to the thingspeak channel for plotting the graph.
     # You can add more than one channel and plot more graphs
@@ -182,9 +181,8 @@ if __name__ == '__main__':
          KeyboardInterrupt
     finally:
          main(*args)
-
-# Usage 
+```
 
 ## Monitoring
 
-* [Public channel at ThingSpeak](http://thingspeak.com/channels/35203)
+- [Public channel at ThingSpeak](http://thingspeak.com/channels/35203)

@@ -1,30 +1,34 @@
 ---
 layout: post
 category: news
-title: IEEE BMSB 2026 (João Pessoa) — ETRI·MBC·KBS 공동연구팀 최우수 논문상 수상
+title: "ETRI·MBC·KBS 공동연구팀, 최우수 논문상 수상 @ IEEE BMSB 2026"
+slides: "https://drive.google.com/file/d/1KYNJYx1FKDoI528iMg57-XRkMwc5wEFH/preview"
+info:
+  학회: "The 21st IEEE International Symposium on Broadband Multimedia Systems and Broadcasting (IEEE BMSB 2026)"
+  일시: "2026년 7월 8일(수)–10일(금)"
+  장소: "João Pessoa, Brazil"
+  시상식: "7월 9일(목) 밤 Banquet Dinner — Technical Program Report 및 Awards Ceremony"
+  역할: "제1저자 발표, 공저 발표 2편, Session 12 좌장"
 ---
 
-2026년 7월 8일부터 10일까지(현지시간) 브라질 주앙페소아(João Pessoa)에서 열린 IEEE BMSB 2026에 참가하여, 제1저자 논문 발표와 공저 논문 발표, 그리고 Session 12의 좌장을 맡았다. 함께 참여한 ETRI·MBC·KBS 공동연구팀의 ATSC 3.0 종단 간 지연 논문은 이번 학회에서 최우수 논문상(Best Paper Award)을 수상하였다.
+브라질 주앙페소아에서 열린 IEEE BMSB 2026에서 공동연구팀의 ATSC 3.0 종단 간 지연 논문이 최우수 논문상(Best Paper Award)을 받았다.
 
-**□ 개요**
+이번 학회에서는 제1저자 논문 발표와 공저 논문 발표, 그리고 Session 12의 좌장을 맡았다.
 
-- 학회명 : The 21st IEEE International Symposium on Broadband Multimedia Systems and Broadcasting (IEEE BMSB 2026)
-- 일시/장소 : 2026년 7월 8일(수) ~ 10일(금), João Pessoa, Brazil
-- 시상식 : 7월 9일(목) 밤 Banquet Dinner — Technical Program Report 및 Awards Ceremony
+## 최우수 논문상: ATSC 3.0 종단 간 지연
 
-**□ 최우수 논문상 수상 — ATSC 3.0 종단 간 지연**
-
-- 논문 : *ATSC 3.0 End-to-End Latency: Analysis, Measurement, and Optimization for Emergency Alert Delivery* (Paper 7)
-- 저자 : Sung-Ik Park, **Sungho Jeon**, Seongman Min, Bomi Lim, Sunhyoung Kwon, Sungjun Ahn
-- 세션 : Session 15 — Advanced PHY Techniques, MIMO Transmission, and Coverage Planning for TV 3.0 and ATSC 3.0 (7월 9일 16:00~17:00, Topazio Room)
+- 논문: *ATSC 3.0 End-to-End Latency: Analysis, Measurement, and Optimization for Emergency Alert Delivery* (Paper 7)
+- 저자: Sung-Ik Park, **Sungho Jeon**, Seongman Min, Bomi Lim, Sunhyoung Kwon, Sungjun Ahn
+- 세션: Session 15 — Advanced PHY Techniques, MIMO Transmission, and Coverage Planning for TV 3.0 and ATSC 3.0 (7월 9일 16:00~17:00, Topazio Room)
 
 국내 ATSC 3.0 본방송 환경에서 발생하는 약 2.5초 수준의 종단 간 지연을 영상 처리, 전송·다중화, 방송 게이트웨이, SFN 동기화, 수신기 버퍼링 등 기술 요소별로 정량 분석하였다. 이를 통해 지진·쓰나미 등 초를 다투는 재난경보 전송의 경우 기존 표준을 변경하지 않고도 운용 설정 최적화만으로 종단 간 지연을 약 0.25초 수준까지 줄일 수 있음을 제시하였다.
 
 ![IEEE BMSB 2026 최우수 논문상 수상](/images/BMSB2026_JoaoPessoa_Award.jpg)
 
-<small>사진 = 방송기술저널</small>
+사진 = 방송기술저널
+{: .caption}
 
-**□ 언론 보도 — 방송기술저널**
+## 관련 기사
 
 방송기술저널(백선하 기자, 2026년 7월 10일)은 이번 수상을 「[ETRI·MBC·KBS 공동연구팀, IEEE BMSB 최우수 논문상 수상](http://journal.kobeta.com/etri%C2%B7mbc%C2%B7kbs-%EC%97%B0%EA%B5%AC%ED%8C%80-ieee-bmsb-%EC%B5%9C%EC%9A%B0%EC%88%98-%EB%85%BC%EB%AC%B8%EC%83%81-%EC%88%98%EC%83%81/)」으로 보도하였다. 기사의 요지는 다음과 같다.
 
@@ -33,11 +37,11 @@ title: IEEE BMSB 2026 (João Pessoa) — ETRI·MBC·KBS 공동연구팀 최우�
 - 공동연구팀은 이번 성과를 바탕으로 MBC가 추진 중인 방송망 기반 고정밀 위치보정정보(RTK) 전송 기술과 연계하여, ATSC 3.0 데이터캐스팅(Datacasting) 저지연 전송 최적화 연구를 지속적으로 심화·발전시켜 나갈 계획이다.
 - IEEE BMSB는 IEEE Broadcast Technology Society(BTS)가 매년 개최하는 학술대회로, 방송·광대역 통신·가전·네트워킹 기술의 융합과 관련된 최신 기술 트렌드를 공유하는 대표적인 장이다.
 
-**□ 제1저자 구두 발표 — Hybrid ATSC 3.0/LTE RTK**
+## 제1저자 구두 발표: Hybrid ATSC 3.0/LTE RTK
 
-- 논문 : *Coverage Overlap & Outage Bounding in Hybrid ATSC3.0/LTE RTK Delivery — A Four-Region Field Digest* (Paper 107)
-- 저자 : **Sungho Jeon**, Hong-Gi Shin, Doo-Kyung Park, Dong-Kwan Lee, Seung-Ho Lee (MBC), Sung-Ik Park (ETRI)
-- 세션 : Session 17 — Advanced Physical Layer Performance and Interference Studies for ATSC 3.0 and TV 3.0 (7월 10일 10:30~12:10, Topazio Room)
+- 논문: *Coverage Overlap & Outage Bounding in Hybrid ATSC3.0/LTE RTK Delivery — A Four-Region Field Digest* (Paper 107)
+- 저자: **Sungho Jeon**, Hong-Gi Shin, Doo-Kyung Park, Dong-Kwan Lee, Seung-Ho Lee (MBC), Sung-Ik Park (ETRI)
+- 세션: Session 17 — Advanced Physical Layer Performance and Interference Studies for ATSC 3.0 and TV 3.0 (7월 10일 10:30~12:10, Topazio Room)
 
 핵심 주장은 "Hybrid ATSC/LTE RTK는 단순 이중화가 아니라 양방향 tail-risk 헤지"라는 것이다. 2개 대륙 4개 지역(한국, Washington DC, Denver, Salt Lake City)에서 137,480 샘플, 38.19시간을 수집하여 다음을 확인하였다.
 
@@ -47,22 +51,18 @@ title: IEEE BMSB 2026 (João Pessoa) — ETRI·MBC·KBS 공동연구팀 최우�
 - 잔존 outage의 67~91%는 커버리지 공백이 아니라 RTCM integrity/timeout 처리에서 비롯되어, 추가 인프라 없이 펌웨어 개선만으로도 개선 여지가 크다.
 - 방송 커버리지에 비례한 셀룰러 오프로딩이 이루어져, Washington DC에서는 셀룰러 트래픽의 89.9%를 방송으로 대체하였다.
 
-**□ 공저 발표 — BPS 기반 전국 시각 동기**
+## 공저 발표: BPS 기반 전국 시각 동기
 
-- 논문 : *Nationwide Time Sourcing Based on Terrestrial Broadcast Networks: BPS Project* (Paper 27)
-- 저자 : Sungjun Ahn, **Sungho Jeon**, Jaekwon Lee, Sunhyoung Kwon, Sung-Ik Park
-- 세션 : Session 4 — BPS, Antenna Array and Heterogeneous SFN (7월 8일 14:00~15:40, Topazio Room)
+- 논문: *Nationwide Time Sourcing Based on Terrestrial Broadcast Networks: BPS Project* (Paper 27)
+- 저자: Sungjun Ahn, **Sungho Jeon**, Jaekwon Lee, Sunhyoung Kwon, Sung-Ik Park
+- 세션: Session 4 — BPS, Antenna Array and Heterogeneous SFN (7월 8일 14:00~15:40, Topazio Room)
 
-**□ 좌장 — Session 12: ITCN, GSL and 6G Broadcasting**
+## 좌장: Session 12: ITCN, GSL and 6G Broadcasting
 
-- 일시/장소 : 7월 9일(목) 10:30~12:10, Rubi Room
-- 좌장 : Josemar Cruz, **Sungho Jeon**
-- 발표 논문 5편 : ATSC 3.0 ITCN 데이터 시그널링(Paper 26), ITCN full-duplex 루프백 신호 제거 하드웨어 프로토타입(Paper 44), SFN 지역 콘텐츠 삽입(LCI) 프로토타입 및 동일채널 간섭 시험(Paper 96), ATSC 3.0 저복잡도·학습 기반 자기간섭 제거(Paper 112), 6G Multicast/Broadcast와 NTN 기회(Paper 147)
+- 일시/장소: 7월 9일(목) 10:30~12:10, Rubi Room
+- 좌장: Josemar Cruz, **Sungho Jeon**
+- 발표 논문 5편: ATSC 3.0 ITCN 데이터 시그널링(Paper 26), ITCN full-duplex 루프백 신호 제거 하드웨어 프로토타입(Paper 44), SFN 지역 콘텐츠 삽입(LCI) 프로토타입 및 동일채널 간섭 시험(Paper 96), ATSC 3.0 저복잡도·학습 기반 자기간섭 제거(Paper 112), 6G Multicast/Broadcast와 NTN 기회(Paper 147)
 
-**□ 발표자료**
-
-- [IEEE BMSB 2026 발표자료 — *Coverage Overlap & Outage Bounding in Hybrid ATSC3.0/LTE RTK Delivery — A Four-Region Field Digest*](https://drive.google.com/file/d/1KYNJYx1FKDoI528iMg57-XRkMwc5wEFH/preview)
-
-**□ 참가 후기 — 『방송과 미디어』 제31권 4호**
+## 참가 후기
 
 - 키노트 9편, 논문집 137편의 분류와 기술 동향, 패널토론, 한국 참가진의 성과를 정리한 참가 후기 「IEEE BMSB 2026 참가 후기: 국가 데이터 인프라로 가는 방송」이 한국방송·미디어공학회 학회지 『방송과 미디어』 제31권 4호(2026년 10월, 특별 리포트, 96–113쪽)에 실렸다. → [원고보기 (PDF)](https://www.kibme.org/resources/journal/20261106102353380.pdf) · [게재 소식]({{ site.baseurl }}/KIBME-Magazine-BMSB2026-Report/)
