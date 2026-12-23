@@ -1,0 +1,1325 @@
+# Research 페이지(/research/)의 논문·표준 목록. 해마다 종류(journal → conference → standard → article) 순, 같은 종류 안에서는 최신 월이 위다.
+# type : journal | conference | standard | article  (보기 단추의 분류)
+# label: 배지 글자 (Journal, Conference, TTA Standard, TTA Report, KS, ITU-R, DVB, W3C, Article)
+# authors·venue·outcome 은 마크다운(굵게 **, 기울임 *, 링크)을 쓸 수 있다. title 은 글자만.
+# 한글 항목은 lang: ko. id 는 페이지 위쪽 주제별 성과에서 연결할 때만 쓴다.
+
+
+# ---------- 2026 ----------
+
+- year: 2026
+  type: conference
+  label: "Conference"
+  id: hybrid-rtk
+  title: "Coverage Overlap and Outage Bounding in Hybrid ATSC 3.0/LTE RTK Delivery: A Four-Region Field Digest"
+  url: "https://doi.org/10.1109/BMSB69102.2026.11760771"
+  authors: "**Sungho Jeon**, Hong-Gi Shin, Doo-Kyung Park, Dong-Kwan Lee, Seung-Ho Lee, and Sung-Ik Park"
+  venue: "*The 21st IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2026), João Pessoa, Brazil, July 2026."
+  links:
+    - { text: "Slide", url: "https://drive.google.com/file/d/1KYNJYx1FKDoI528iMg57-XRkMwc5wEFH/preview" }
+
+- year: 2026
+  type: conference
+  label: "Conference"
+  id: emergency-alert-latency
+  title: "ATSC 3.0 End-to-End Latency: Analysis, Measurement, and Optimization for Emergency Alert Delivery"
+  url: "https://doi.org/10.1109/BMSB69102.2026.11761075"
+  authors: "Sung-Ik Park, **Sungho Jeon**, Seongman Min, Bomi Lim, Sunhyoung Kwon, and Sungjun Ahn"
+  venue: "*The 21st IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2026), João Pessoa, Brazil, July 2026."
+  award: "Best Paper Award"
+  award_url: "http://journal.kobeta.com/etri%C2%B7mbc%C2%B7kbs-%EC%97%B0%EA%B5%AC%ED%8C%80-ieee-bmsb-%EC%B5%9C%EC%9A%B0%EC%88%98-%EB%85%BC%EB%AC%B8%EC%83%81-%EC%88%98%EC%83%81/"
+
+- year: 2026
+  type: conference
+  label: "Conference"
+  title: "Nationwide Time Sourcing Based on Terrestrial Broadcast Networks: BPS Project"
+  url: "https://doi.org/10.1109/BMSB69102.2026.11760750"
+  authors: "Sungjun Ahn, **Sungho Jeon**, Jaekwon Lee, Sunhyoung Kwon, and Sung-Ik Park"
+  venue: "*The 21st IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2026), João Pessoa, Brazil, July 2026."
+
+- year: 2026
+  type: standard
+  label: "TTA Standard"
+  id: ttak-ko-07-0175
+  lang: ko
+  title: "드론을 이용한 지상파 방송국 안테나 방사패턴 측정방법 - DTV"
+  title_en: "Measurement Method of Terrestrial Broadcasting Station Antenna Radiation Pattern Using a Drone - DTV"
+  url: "https://www.tta.or.kr/tta/ttaSearchView?standardNo=TTAK.KO-07.0175&key=12"
+  venue: "TTA Standard **TTAK.KO-07.0175**, December 2026. 제정 (2026-12)."
+  role: "표준 초안 에디터"
+
+- year: 2026
+  type: standard
+  label: "KS"
+  lang: ko
+  title: "KS X 3158-1 / 3158-3 지상파 디지털멀티미디어방송(DMB) 송수신 정합 / 재난 경보 서비스"
+  venue: "개정 검토위원 (2026 – )"
+
+- year: 2026
+  type: article
+  label: "Article"
+  lang: ko
+  title: "IEEE BMSB 2026 참가 후기: 국가 데이터 인프라로 가는 방송"
+  url: "https://www.kibme.org/resources/journal/20261106102353380.pdf"
+  authors: "**전성호**"
+  venue: "2026.10. 『방송과 미디어』, 31(4), 96-113."
+
+
+# ---------- 2025 ----------
+
+- year: 2025
+  type: journal
+  label: "Journal"
+  lang: ko
+  title: "2025년 6월 현재, 개성중계소 직접 수신을 통해 확인한 북한의 지상파 디지털 방송 현황"
+  url: "https://www.kibme.org/resources/journal/20250730160119510.pdf"
+  authors: "**전성호**, 이병호, 서재현"
+  venue: "2025.7. 『방송공학회논문지』, 30(4), 646-659."
+
+- year: 2025
+  type: journal
+  label: "Journal"
+  id: comparison-tbc-2025
+  title: "Comparative Assessment of Physical Layer Performance: ATSC 3.0 vs. 5G Broadcast in Laboratory and Field Tests"
+  url: "https://doi.org/10.1109/TBC.2024.3482183"
+  authors: "Sunhyoung Kwon, Seok-Ki Ahn, Sungjun Ahn, **Sungho Jeon**, Sesh Simha, Mark Aitken, Anindya Saha, Prashant M. Maru, Parag Naik, and Sung-Ik Park"
+  venue: "*IEEE Transactions on Broadcasting*, vol. 71, no. 1, pp. 2-10, March 2025."
+
+- year: 2025
+  type: conference
+  label: "Conference"
+  title: "ATSC 3.0 STLTP Distribution over Multicast-Unsupported VPN"
+  url: "https://doi.org/10.1109/BMSB65076.2025.11165666"
+  authors: "**Sungho Jeon**, Seongman Min, Moonsun Kang, Jae Hun You, Sunhyoung Kwon and Sung-Ik Park"
+  venue: "*The 20th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2025), Dublin, Ireland, June 2025."
+  links:
+    - { text: "Slide", url: "https://drive.google.com/file/d/1f_sEdeYaDRjJ31MLFfScdsL-Fcb8pIet/preview" }
+
+- year: 2025
+  type: conference
+  label: "Conference"
+  id: diversity-antenna-types
+  title: "Performance Comparison of Different Antenna Types for Diversity Reception in SFN Environments"
+  url: "https://doi.org/10.1109/BMSB65076.2025.11165524"
+  authors: "Haechan Kwon, Sungjun Ahn, **Sungho Jeon**, Dongwook Kim, Jongsub Kim and Sung-Ik Park"
+  venue: "*The 20th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2025), Dublin, Ireland, June 2025."
+
+- year: 2025
+  type: conference
+  label: "Conference"
+  title: "Implementation and Field Verification of ATSC 3.0 Channel Bonding"
+  url: "https://doi.org/10.1109/BMSB65076.2025.11165621"
+  authors: "Bo-mi Lim, Hoiyoon Jung, Sungjun Ahn, Jae Hyun Seo, Namho Hur, Han-Hwi Kim, **Sungho Jeon** and Sung-Ik Park"
+  venue: "*The 20th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2025), Dublin, Ireland, June 2025."
+
+- year: 2025
+  type: standard
+  label: "TTA Report"
+  id: ttar-07-0048
+  lang: ko
+  title: "드론을 이용한 지상파 DTV 방송국 안테나 패턴 현장 검증"
+  title_en: "Field Verification of Terrestrial DTV Broadcast Station Antenna Patterns Using Drones"
+  url: "/TTAR-07-0048/"
+  venue: "TTA Technical Report **TTAR-07.0048**, October 2025."
+  role: "TTA WG80210 간사 — RRA·ETRI 협력"
+  links:
+    - { text: "TTA", url: "https://www.tta.or.kr/tta/ttaSearchView?standardNo=TTAR-07.0048&key=12" }
+
+- year: 2025
+  type: standard
+  label: "KS"
+  lang: ko
+  title: "KS X 3156 지상파 디지털 TV 방송 송수신 정합표준"
+  title_en: "Terrestrial DTV transmission/reception standard"
+  venue: "개정안 제안자 · 개정 연구반장 (Revision lead, 2025 – )"
+
+- year: 2025
+  type: article
+  label: "Article"
+  lang: ko
+  title: "ATSC 3.0 글로벌 확산과 DTV 방송 종료"
+  url: "http://journal.kobeta.com/%ea%b8%b0%ea%b3%a0-atsc-3-0-%ea%b8%80%eb%a1%9c%eb%b2%8c-%ed%99%95%ec%82%b0%ea%b3%bc-dtv-%eb%b0%a9%ec%86%a1-%ec%a2%85%eb%a3%8c/"
+  authors: "**전성호**, 임중곤"
+  venue: "2025.8. 『방송과기술』, Vol. 356. (링크는 방송기술저널 2025.05.30. 게재본)"
+
+
+# ---------- 2024 ----------
+
+- year: 2024
+  type: journal
+  label: "Journal"
+  id: in-vehicle-reception
+  title: "Diversity Receiver for ATSC 3.0-in-Vehicle: Design and Field Evaluation in Metropolitan SFN"
+  url: "https://ieeexplore.ieee.org/document/10479571"
+  authors: "Sungjun Ahn, Bo-Mi Lim, Sunhyoung Kwon, **Sungho Jeon**, Xianbin Wang, and Sung-Ik Park"
+  venue: "*IEEE Transactions on Broadcasting*, vol. 70, no. 2, pp. 367-381, June 2024."
+
+- year: 2024
+  type: conference
+  label: "Conference"
+  title: "Performance Evaluation of Time and Frequency Interleavers in ATSC 3.0 Through Laboratory and Field Tests"
+  url: "https://doi.org/10.1109/BMSB62888.2024.10608219"
+  authors: "Sunhyoung Kwon, Seok-Ki Ahn, **Sungho Jeon**, Sesh Simha, Mark Aitken, and Sung-Ik Park"
+  venue: "*The 19th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2024), Toronto, ON, Canada, June 2024."
+
+- year: 2024
+  type: conference
+  label: "Conference"
+  id: comparison-lab-field
+  title: "Physical layer performance comparison results of ATSC 3.0 and 5G Broadcast through laboratory and field tests"
+  url: "https://doi.org/10.1109/BMSB62888.2024.10608311"
+  authors: "Sunhyoung Kwon, Seok-Ki Ahn, **Sungho Jeon**, Sesh Simha, Mark Aitken, and Sung-Ik Park"
+  venue: "*The 19th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2024), Toronto, ON, Canada, June 2024."
+
+- year: 2024
+  type: conference
+  label: "Conference"
+  id: comparison-cellular
+  title: "Performance Evaluation of 5G Broadcast and ATSC 3.0 for Cellular Broadcasting Scenarios"
+  url: "https://doi.org/10.1109/BMSB62888.2024.10608271"
+  authors: "Sung-Ik Park, Seok-Ki Ahn, Soyoung Han, **Sungho Jeon**, Sesh Simha, and Mark Aitken"
+  venue: "*The 19th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2024), Toronto, ON, Canada, June 2024."
+
+- year: 2024
+  type: standard
+  label: "TTA Report"
+  id: ttar-07-0043
+  lang: ko
+  title: "ATSC 3.0 및 5G Broadcast 융합 전송 기술 개발 현황"
+  title_en: "Status of ATSC 3.0 and 5G Broadcast Transmission Convergence Technology"
+  url: "https://www.tta.or.kr/tta/ttaSearchView?standardNo=TTAR-07.0043%2FR1&key=12"
+  venue: "TTA Technical Report **TTAR-07.0043/R1**, November 2024. 제정 (2023-10), R1 개정 (2024-11)."
+  role: "과제 제안자"
+
+- year: 2024
+  type: standard
+  label: "ITU-R"
+  title: "Field verification of ATSC 3.0 & 1.0 integrated MATV system in single frequency networks"
+  url: "https://www.itu.int/md/R23-WP6A-C-0080/en"
+  venue: "ITU-R WP6A Contribution 80, \"Preliminary draft revision to Report ITU-R BT.2343-9 - Collection of field trials of UHDTV over DTTB networks,\" October 2024."
+  outcome: "Annexed to the [Report of the meeting of Working Party 6A](https://www.itu.int/md/R23-WP6A-C-0107/en) (Geneva, November 2024), Annex 2."
+
+- year: 2024
+  type: standard
+  label: "ITU-R"
+  id: wp6a-81
+  title: "Mobile reception using multi-antenna diversity receiver on vehicle: ATSC 3.0 single-frequency networks in the Seoul metropolitan area"
+  url: "https://www.itu.int/md/R23-WP6A-C-0081/en"
+  venue: "ITU-R WP6A Contribution 81, \"Revision of Report ITU-R BT.2526 - Field trials of terrestrial multimedia mobile broadcasting systems,\" October 2024."
+  outcome: "Adopted in [Draft revision of Report ITU-R BT.2526-0 - Field trials of terrestrial multimedia mobile broadcasting systems](https://www.itu.int/md/R23-SG06-C-0070/en); now Annex 12 of [Report ITU-R BT.2526-3](https://www.itu.int/pub/R-REP-BT.2526) (October 2026)."
+
+- year: 2024
+  type: standard
+  label: "ITU-R"
+  title: "Advanced transmission and reception methods"
+  url: "https://www.itu.int/md/R23-WP6A-C-0086/en"
+  venue: "ITU-R WP6A Contribution 86, \"Proposed revision of Report ITU-R BT.2485-2 - Advanced network planning and transmission methods for enhancements of digital terrestrial television broadcasting,\" October 2024."
+  outcome: "Adopted in [Draft revision of Report ITU-R BT.2485-2 - Advanced network planning and transmission methods for enhancements of digital terrestrial television broadcasting](https://www.itu.int/md/R23-SG06-C-0068/en)."
+
+- year: 2024
+  type: standard
+  label: "ITU-R"
+  title: "Backward compatible ATSC 3.0 MIMO field trial"
+  url: "https://www.itu.int/md/R23-WP6A-C-0013/en"
+  venue: "ITU-R WP6A Contribution 13, \"Preliminary draft revision of Report ITU-R BT.2343-8 - Collection of field trials of UHDTV over DTT networks,\" February 2024."
+  outcome: "Adopted in [Draft revision of Report ITU-R BT.2343-8 - Collection of field trials of UHDTV over DTTB networks](https://www.itu.int/md/R23-SG06-C-0030/en)."
+
+- year: 2024
+  type: standard
+  label: "ITU-R"
+  id: wp6a-14
+  title: "Evaluation of 3GPP Rel-17 5G broadcasting system for mobile handheld applications"
+  url: "https://www.itu.int/md/R23-WP6A-C-0014/en"
+  venue: "ITU-R WP6A Contribution 14, \"[Preliminary] draft revision of Report ITU-R BT.2526 - Field trials of terrestrial multimedia mobile broadcasting systems,\" February 2024."
+  outcome: "Annexed to the [Report of the meeting of Working Party 6A](https://www.itu.int/md/R23-WP6A-C-0040/en) (Geneva, March 2024), Annex 11; now Annex 9 of [Report ITU-R BT.2526-3](https://www.itu.int/pub/R-REP-BT.2526) (October 2026)."
+
+- year: 2024
+  type: standard
+  label: "ITU-R"
+  id: wp6a-15
+  title: "Evaluation of ATSC 3.0 system for mobile handheld applications"
+  url: "https://www.itu.int/md/R23-WP6A-C-0015/en"
+  venue: "ITU-R WP6A Contribution 15, \"[Preliminary] draft revision of Report ITU-R BT.2526 - Field trials of terrestrial multimedia mobile broadcasting systems,\" February 2024."
+  outcome: "Annexed to the [Report of the meeting of Working Party 6A](https://www.itu.int/md/R23-WP6A-C-0040/en) (Geneva, March 2024), Annex 11; now Annex 10 of [Report ITU-R BT.2526-3](https://www.itu.int/pub/R-REP-BT.2526) (October 2026)."
+
+
+# ---------- 2023 ----------
+
+- year: 2023
+  type: journal
+  label: "Journal"
+  id: comparison-handheld
+  title: "Evaluation of ATSC 3.0 and 3GPP Rel-17 5G Broadcasting Systems for Mobile Handheld Applications"
+  url: "https://doi.org/10.1109/TBC.2022.3222988"
+  authors: "Seok-Ki Ahn, Sungjun Ahn, Jeongchang Kim, Hyeongseok Kim, Sunhyoung Kwon, **Sungho Jeon**, Mats Ek, Sesh Simha, Anindya Saha, Prashant Maru, Parag Naik, Mark Aitken, Pablo Angueira, Yiyan Wu, and Sung-Ik Park"
+  venue: "*IEEE Transactions on Broadcasting*, vol. 69, no. 2, pp. 338-356, June 2023."
+  links:
+    - { text: "TV Tech", url: "https://www.tvtechnology.com/features/what-is-5g-broadcast" }
+    - { text: "IEEE Spectrum", url: "https://spectrum.ieee.org/5g-tv" }
+
+- year: 2023
+  type: conference
+  label: "Conference"
+  id: sfn-anomaly-detection
+  title: "Simple Anomaly Detection Technique from Long-term Time-series Data by ATSC 3.0 Single Frequency Broadcast Network Monitoring System"
+  url: "https://doi.org/10.1109/BMSB58369.2023.10211288"
+  authors: "**Sungho Jeon**, Seongman Min, Dawoon Chung, Kangsoo Kim, Jahoon Ku, Sunhyoung Kwon and Sung-Ik Park"
+  venue: "*The 18th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2023), Beijing, China, June 2023."
+  links:
+    - { text: "Slide", url: "https://drive.google.com/file/d/1GbqJO0yzgRm6oos9VSFFRkebe-R1auQB/preview" }
+
+- year: 2023
+  type: conference
+  label: "Conference"
+  title: "Adaptive Modification of Fading Channel Models for Terrestrial SFN Environments"
+  url: "https://doi.org/10.1109/BMSB58369.2023.10211545"
+  authors: "Sungjun Ahn, Seok-Ki Ahn, Sung-Ik Park, Jeongchang Kim, **Sungho Jeon**, Mats Ek, Sesh Simha, Mark Aitken, Anindya Saha, Prashant Maru, Parag Naik and Joonhyuk Kang"
+  venue: "*The 18th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2023), Beijing, China, June 2023."
+  award: "Best Paper Award"
+  award_url: "http://journal.kobeta.com/%ec%95%88%ec%84%b1%ec%a4%80-kaist-%eb%b0%95%ec%82%ac%ea%b3%bc%ec%a0%95-ieee-bmsb-2023-%ed%95%99%ec%88%a0%eb%8c%80%ed%9a%8c%ec%84%9c-%ec%88%98%ec%83%81/"
+
+- year: 2023
+  type: standard
+  label: "TTA Standard"
+  id: ttak-ko-07-0154
+  lang: ko
+  title: "지상파 UHD 시스템 모니터링 가이드라인"
+  title_en: "Monitoring Guidelines for Terrestrial UHD Systems"
+  url: "https://www.tta.or.kr/tta/ttaSearchView?standardNo=TTAK.KO-07.0154%2FR1&key=12"
+  venue: "TTA Standard **TTAK.KO-07.0154/R1**, December 2023. 제정 (2021-12), R1 개정 (2023-12)."
+
+
+# ---------- 2022 ----------
+
+- year: 2022
+  type: journal
+  label: "Journal"
+  title: "Characterization and Modeling of UHF Wireless Channel in Terrestrial SFN Environments: Urban Fading Profiles"
+  url: "https://doi.org/10.1109/TBC.2022.3210382"
+  authors: "Sungjun Ahn, Jeongchang Kim, Seok-Ki Ahn, Sunhyoung Kwon, **Sungho Jeon**, David Gomez-Barquero, Pablo Angueira, Dazhi He, Cristiano Akamine, Mats Ek, Sesh Simha, Mark Aitken, Zhihong Hunter Hong, Yiyan Wu, and Sung-Ik Park"
+  venue: "*IEEE Transactions on Broadcasting*, vol. 68, no. 4, pp. 803-818, December 2022."
+  links:
+    - { text: "MATLAB Library", url: "https://github.com/ETRI-KMOU/FadingChannelSimulator" }
+
+- year: 2022
+  type: conference
+  label: "Conference"
+  id: sfn-monitoring
+  title: "Nationwide Integrated 24/7 Monitoring System for ATSC 3.0 Single Frequency Broadcast Networks"
+  url: "https://doi.org/10.1109/BMSB55706.2022.9828672"
+  authors: "**Sungho Jeon**, Seongman Min, Dawoon Chung, Doowon Kim, Sung-Ik Park, and Byung-Ho Lee"
+  venue: "*The 17th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2022), Bilbao, Spain, June 2022."
+  links:
+    - { text: "Slide", url: "https://drive.google.com/file/d/1is2X5ztxcJW6MNDyeeNhta74O2uszRHa/preview" }
+
+- year: 2022
+  type: conference
+  label: "Conference"
+  title: "Core-Layer Performance Comparison of ATSC 3.0 LDM-MIMO System in Mobile Environment"
+  url: "https://doi.org/10.1109/BMSB55706.2022.9828776"
+  authors: "Hoiyoon Jung, Sung-Ik Park, Bo-mi Lim, Haechan Kwon, Namho Hur, **Sungho Jeon**, Hyeongseok Kim and Jeongchang Kim"
+  venue: "*The 17th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2022), Bilbao, Spain, June 2022."
+
+- year: 2022
+  type: conference
+  label: "Conference"
+  title: "Empirical Modeling of UHF Wireless Channel in HPHT SFNs: Based on Seoul Metropolitan Case"
+  url: "https://doi.org/10.1109/BMSB55706.2022.9828617"
+  authors: "Sungjun Ahn, Jeongchang Kim, Seok-Ki Ahn, Sunhyoung Kwon, **Sungho Jeon**, David Gomez-Barquero, Pablo Angueira, Dazhi He, Cristiano Akamine, Mats Ek, Sesh Simha, Mark Aitken, Zhihong Hunter Hong, Yiyan Wu and Sung-Ik Park"
+  venue: "*The 17th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2022), Bilbao, Spain, June 2022."
+
+- year: 2022
+  type: standard
+  label: "TTA Standard"
+  lang: ko
+  title: "지상파 UHD 무선설비 시험방법 가이드라인"
+  title_en: "Measurement Guidelines for Transmitting Equipment on ATSC 3.0 Digital Broadcasting Signals"
+  url: "https://www.tta.or.kr/tta/ttaSearchView?standardNo=TTAK.KO-07.0157&key=12"
+  venue: "TTA Standard **TTAK.KO-07.0157**, December 2022."
+
+- year: 2022
+  type: standard
+  label: "ITU-R"
+  title: "ATSC 3.0 performance evaluation, LDM/TDM comparison, SFN trial and 8K-UHD MIMO test"
+  url: "https://www.itu.int/md/R19-WP6A-C-0326/en"
+  venue: "ITU-R WP6A Contribution 326, \"Preliminary draft revision to Report ITU-R BT.2343-8 - Collection of field trials of UHDTV over DTT networks,\" September 2022. Incorporates Contributions 327, 328 and 329."
+  outcome: "Annexed to the [Report of the meeting of Working Party 6A](https://www.itu.int/md/R19-WP6A-C-0358/en) (Geneva, September 2022), Annex 6."
+
+
+# ---------- 2021 ----------
+
+- year: 2021
+  type: journal
+  label: "Journal"
+  title: "Feasibility Verification of ATSC 3.0 MIMO System for 8K-UHD Terrestrial Broadcasting"
+  url: "https://doi.org/10.1109/TBC.2021.3081928"
+  authors: "Hoiyoon Jung, Sung-Ik Park, Bo-mi Lim, Haechan Kwon, Namho Hur, **Sungho Jeon**, Hyeongseok Kim, and Jeongchang Kim"
+  venue: "*IEEE Transactions on Broadcasting*, vol. 67, no. 4, pp. 909-916, December 2021."
+
+- year: 2021
+  type: conference
+  label: "Conference"
+  title: "Impact of Cross-Polarization Discrimination for ATSC 3.0 MIMO System"
+  url: "https://doi.org/10.1109/BMSB53066.2021.9547145"
+  authors: "Hoiyoon Jung, Sung-Ik Park, Bo-mi Lim, Haechan Kwon, Namho Hur, **Sungho Jeon**, Hyeongseok Kim, and Jeongchang Kim"
+  venue: "*The 16th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2021), Chengdu, China, August 2021."
+  award: "Best Paper Award"
+  award_url: "https://news.unn.net/news/articleView.html?idxno=513673"
+
+- year: 2021
+  type: conference
+  label: "Conference"
+  id: multi-antenna-seoul
+  title: "ATSC 3.0 Multi-Antenna Receiver's Mobile Performance in Seoul and the Metropolitan Area"
+  url: "https://doi.org/10.1109/BMSB53066.2021.9547128"
+  authors: "Sung-Ik Park, Bo-mi Lim, **Sungho Jeon**, and Sungjun Ahn"
+  venue: "*The 16th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2021), Chengdu, China, August 2021."
+
+
+# ---------- 2020 ----------
+
+- year: 2020
+  type: conference
+  label: "Conference"
+  lang: ko
+  title: "지상파 UHD 방송 부가서비스 동향 및 전망"
+  url: "https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE09414283"
+  authors: "서영우, **전성호**"
+  venue: "2020.7. 『한국방송·미디어공학회 하계학술대회』, 온라인."
+
+- year: 2020
+  type: standard
+  label: "TTA Report"
+  lang: ko
+  title: "지상파 UHD 송신기 식별부호(TxID) 및 방송 스트림 식별자(BSID) 할당 가이드라인"
+  title_en: "Guideline for Transmitter Identification (TxID) and Broadcast Stream Identifier (BSID) Assignment of Terrestrial UHD Systems"
+  url: "https://www.tta.or.kr/tta/ttaSearchView?standardNo=TTAR-07.0026%2FR1&key=12"
+  venue: "TTA Technical Report **TTAR-07.0026/R1**, May 2020. 제정 (2018-11), R1 개정 (2020-05)."
+
+
+# ---------- 2019 ----------
+
+- year: 2019
+  type: journal
+  label: "Journal"
+  lang: ko
+  title: "ATSC 3.0 기반 UHD, 이동HD, 디지털라디오 통합전송 연구"
+  url: "http://www.kibme.org/resources/journal/20190814141533317.pdf"
+  authors: "서창호, 임윤혁, **전성호**, 서재현, 최성진"
+  venue: "2019.7. 『방송공학회논문지』, 24(4), 643-659."
+
+- year: 2019
+  type: journal
+  label: "Journal"
+  title: "Efficient ATSC 3.0 TxID Signal Detection for Single Frequency Networks"
+  url: "https://doi.org/10.1109/TBC.2018.2874548"
+  authors: "Jaekwon Lee, **Sungho Jeon**, Sung-Ik Park, and Dong Ku Kim"
+  venue: "*IEEE Transactions on Broadcasting*, vol. 65, no. 2, pp. 326-332, June 2019."
+
+- year: 2019
+  type: journal
+  label: "Journal"
+  title: "Performance Analysis of All Modulation and Code Combinations in ATSC 3.0 Physical Layer Protocol"
+  url: "https://doi.org/10.1109/TBC.2018.2871372"
+  authors: "Sung-Ik Park, Jae-young Lee, Sunhyoung Kwon, Bo-mi Lim, Sungjun Ahn, Heung Mook Kim, **Sungho Jeon**, Jaekwon Lee, Michael Simon, Mark Aitken, Kevin Gage, Yiyan Wu, Liang Zhang, Wei Li, and Jeongchang Kim"
+  venue: "*IEEE Transactions on Broadcasting*, vol. 65, no. 2, pp. 197-210, June 2019."
+
+- year: 2019
+  type: conference
+  label: "Conference"
+  title: "Methodology for Analyzing ATSC 3.0 Single Frequency Network Overlapped Area Based on Spatial Interpolation"
+  url: "https://doi.org/10.1109/BMSB47279.2019.8971902"
+  authors: "**Sungho Jeon**, Younseok Choi, Yoo-Sang Shin, Jin Sol Nam, Jaekwon Lee, Jahoon Ku, Bo-Mi Lim, Sungjun Ahn, Jae-Young Lee, and Sung-Ik Park"
+  venue: "*The 14th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2019), Jeju, Republic of Korea, June 2019."
+  links:
+    - { text: "IEEE BTS TV", url: "https://www.youtube.com/watch?v=vDEweqymXZg" }
+
+
+# ---------- 2018 ----------
+
+- year: 2018
+  type: journal
+  label: "Journal"
+  title: "Efficient Transmission of Multiple Broadcasting Services Using LDM and SHVC"
+  url: "http://ieeexplore.ieee.org/document/8063347/"
+  authors: "Jae-young Lee, Sung Ik Park, Sunhyoung Kwon, Bo-mi Lim, Heung Mook Kim, Namho Hur, Anthony Pesin, Jean-Claude Chevet, Joan Llach, Alan Stein, **Sungho Jeon**, and Yiyan Wu"
+  venue: "*IEEE Transactions on Broadcasting*, vol. 64, no. 2, pp. 177-187, June 2018."
+
+- year: 2018
+  type: conference
+  label: "Conference"
+  title: "Field Trial Results for ATSC 3.0 TxID Transmission and Detection in Single Frequency Network of Seoul"
+  url: "https://doi.org/10.1109/BMSB.2018.8436849"
+  authors: "**Sungho Jeon**, Jaekwon Lee, Sunhyoung Kwon, Bo-Mi Lim, Sungjun Ahn, Yoo-Sang Shin, Jae-Young Lee and Sung-Ik Park"
+  venue: "*The 13th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2018), Valencia, Spain, June 2018."
+  links:
+    - { text: "Slide", url: "https://drive.google.com/file/d/1meky8EZI-1NqlZO9EKJwCl3nVJGW6wWg/preview" }
+
+- year: 2018
+  type: conference
+  label: "Conference"
+  title: "ATSC 3.0 Physical Layer Modulation and Coding Performance Analysis"
+  url: "https://doi.org/10.1109/BMSB.2018.8436876"
+  authors: "Sung-Ik Park, Jae-Young Lee, Sunhyoung Kwon, Bo-Mi Lim, Sungjun Ahn, Heung Mook Kim, **Sungho Jeon**, Jaekwon Lee, Michael Simon, Mark Aitken, Kevin Gage, Yiyan Wu, Liang Zhang, Wei Li and Jeongchang Kim"
+  venue: "*The 13th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2018), Valencia, Spain, June 2018."
+  award: "Best Paper Award"
+  award_url: "https://www.edaily.co.kr/News/Read?newsId=02368166619241720&amp;mediaCodeNo=257"
+
+- year: 2018
+  type: conference
+  label: "Conference"
+  title: "Field Testing of LDM and SHVC Broadcast in ATSC 3.0"
+  url: "https://doi.org/10.1109/BMSB.2018.8436801"
+  authors: "Jae-Young Lee, Sung-Ik Park, Sunhyoung Kwon, Bo-Mi Lim, Sungjun Ahn, Namho Hur, Heung Mook Kim, **Sungho Jeon** and David Gomez-Barquero"
+  venue: "*The 13th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2018), Valencia, Spain, June 2018."
+
+- year: 2018
+  type: conference
+  label: "Conference"
+  lang: ko
+  title: "UHD 제작 및 송수신 시연을 위한 테스트베드 구축"
+  url: "https://www.koreascience.kr/article/CFKO201815540966558.page"
+  authors: "서영우, **전성호**, 서창호"
+  venue: "2018.6. 『한국방송·미디어공학회 하계학술대회』, 제주한라대학교 금호세계교육관."
+
+- year: 2018
+  type: standard
+  label: "ITU-R"
+  title: "Proposed revision of Report ITU-R BT.2343-2 - Collection of field trials of UHDTV over DTT networks"
+  url: "https://www.itu.int/md/R15-WP6A-C-0354/en"
+  venue: "ITU-R WP6A Contribution 354, April 2018."
+  outcome: "Adopted in [Preliminary draft revision to Report ITU-R BT.2343-2 - Collection of field trials of UHDTV over DTT networks](https://www.itu.int/md/R15-WP6A-C-0387/en)."
+
+- year: 2018
+  type: article
+  label: "Article"
+  lang: ko
+  title: "2018 평창 동계올림픽 ATSC 3.0 표준기반 4K-UHD/모바일 HD 방송 추진 결과"
+  url: "https://www.kibme.org/resources/journal/20180801144114882.pdf"
+  authors: "신유상, 이재권, **전성호**, 박승근, 김재만, 오대겸, 정행운"
+  venue: "2018.4. 『방송과 미디어』 <특집: 2018 평창 동계올림픽 방송>, 23(2), 33-42."
+
+
+# ---------- 2017 ----------
+
+- year: 2017
+  type: conference
+  label: "Conference"
+  lang: ko
+  title: "ATSC 3.0 기반 모바일HD 물리계층 필드테스트 결과: 제주테크노파크 100W 실험국과 제주시내 이동측정을 위주로"
+  url: "https://www.koreascience.kr/article/CFKO201736257093930.page"
+  authors: "**전성호**, 임보미, 박성익, 이재권, 장진영, 이권익"
+  venue: "2017.11. 『한국방송·미디어공학회 추계학술대회』, 서울과학기술대학교 100주년기념관."
+  links:
+    - { text: "Slide", url: "https://drive.google.com/file/d/1wQrCt75uot-hwOTu1PqqCtBUNaVCioqy/preview" }
+
+- year: 2017
+  type: conference
+  label: "Conference"
+  title: "Preliminary Field Trial Results for DVB-T2 Indoor Reception in Seoul: A Single Transmitter Case"
+  url: "https://doi.org/10.1109/BMSB.2017.7986186"
+  authors: "**Sungho Jeon**, Junghyun Kim, Yoo-Sang Shin, Sanghoon Kim, Sangjin Hahm, Young-Woo Suh, Sung-Ik Park, Jae-young Lee, and Jong-Soo Seo"
+  venue: "*The 12th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2017), Cagliari, Italy, June 2017."
+  links:
+    - { text: "Slide", url: "https://drive.google.com/file/d/1RYa1Y-q9diA9jDBdKgNqNaePN4cJ0LLL/preview" }
+
+- year: 2017
+  type: conference
+  label: "Conference"
+  title: "Scalable HEVC over Layered Division Multiplexing for the Next Generation Terrestrial Broadcasting"
+  url: "https://doi.org/10.1109/BMSB.2017.7986176"
+  authors: "Jae-young Lee, Sung Ik Park, Sunhyoung Kwon, Bo-mi Lim, Heung Mook Kim, Namho Hur, Anthony Pesin, Jean-Claude Chevet, Joan Llach, Alan Stein, **Sungho Jeon**, and Yiyan Wu"
+  venue: "*The 12th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2017), Cagliari, Italy, June 2017."
+  award: "Best Paper Award"
+  award_url: "http://journal.kobeta.com/etri-ieee-%EB%B0%A9%EC%86%A1%EA%B8%B0%EC%88%A0-%EC%B5%9C%EC%9A%B0%EC%88%98%EB%85%BC%EB%AC%B8%EC%83%81-%EC%88%98%EC%83%81/"
+
+- year: 2017
+  type: conference
+  label: "Conference"
+  lang: ko
+  title: "ATSC 3.0 기반 지상파 UHD 본방송을 위한 물리계층 필드테스트 결과"
+  url: "https://www.koreascience.kr/article/CFKO201736257096830.page"
+  authors: "**전성호**, 이재권, 신유상, 최우식, 이헌주, 장진영, 오주봉, 이재호, 강대갑"
+  venue: "2017.6. 『한국방송·미디어공학회 하계학술대회』, 제주한라대학교 금호세계교육관."
+
+
+# ---------- 2016 ----------
+
+- year: 2016
+  type: journal
+  label: "Journal"
+  title: "Low Complexity Switched Soft Demapper for Rotated QAM Constellations"
+  url: "https://doi.org/10.1109/TBC.2016.2570007"
+  authors: "Yuting Tao, Hak-Jin Kim, **Sungho Jeon**, and Jong-Soo Seo"
+  venue: "*IEEE Transactions on Broadcasting*, vol. 62, no. 3, pp. 532-539, September 2016."
+
+- year: 2016
+  type: journal
+  label: "Journal"
+  lang: ko
+  title: "HEVC over DVB-T2 기반 지상파 4K-UHDTV 방송을 위한 양시청 기준값 실험실 테스트 결과"
+  url: "https://doi.org/10.5909/JBE.2016.21.4.506"
+  authors: "**전성호**, 김상훈, 함상진, 임중곤, 서영우"
+  venue: "2016.7. 『방송공학회논문지』 <특집논문:IWAIT 2016>, 21(4), 506-514."
+
+- year: 2016
+  type: journal
+  label: "Journal"
+  title: "A Pre-Correction Algorithm for Broadcasting Transmitter"
+  url: "https://doi.org/10.1109/TBC.2016.2540521"
+  authors: "Jaekwon Lee, **Sungho Jeon**, and Dong Ku Kim"
+  venue: "*IEEE Transactions on Broadcasting*, vol. 62, no. 2, pp. 487-495, June 2016."
+
+- year: 2016
+  type: journal
+  label: "Journal"
+  title: "Distributed differential quasi-orthogonal space-time block coded system for multiple-relay networks"
+  url: "http://link.springer.com/article/10.1007/s11277-015-3074-y"
+  authors: "Soonki Jo, Jae-Shin Han, **Sungho Jeon**, [Jeong-Min Choi](https://kr.linkedin.com/pub/jeong-min-choi/8a/a59/93/en), and Jong-Soo Seo"
+  venue: "*Wireless Personal Communications*, vol. 87, no. 4, pp. 1401-1414, April 2016."
+
+- year: 2016
+  type: conference
+  label: "Conference"
+  title: "Field Trial Results of 4K-UHD over DVB-T2 Single Frequency Network in Republic of Korea"
+  url: "https://doi.org/10.1109/BMSB.2016.7522002"
+  authors: "**Sungho Jeon**, Sanghun Kim, Jeong-Deok Kim, Zungkon Yim, and Jong-Soo Seo"
+  venue: "*The 11th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2016), Nara, Japan, June 2016."
+
+- year: 2016
+  type: conference
+  label: "Conference"
+  title: "Laboratory Measurement to Provide Threshold of Visibility for Terrestrial 4K-UHDTV Broadcasting Based on HEVC over DVB-T2 in AWGN Channel"
+  url: "https://drive.google.com/file/d/1f-jq18UrWVSGP-B2DMEvDezb5XKbXKCK/view"
+  authors: "**Sungho Jeon**, Junghyun Kim, Jaekwon Lee, Sanghun Kim, Jeong-Deok Kim, Young-Woo Suh, and Zungkon Yim"
+  venue: "*The 19th International Workshop on Advanced Image Technology* (IWAIT 2016), Busan, Republic of Korea, January 2016."
+
+- year: 2016
+  type: conference
+  label: "Conference"
+  title: "Implementation of Integrated Multi-Media Measurement and Monitoring System"
+  url: "https://drive.google.com/file/d/14tFfoTUY1HBuxjxE1qQ9EPERqDkszIwG/view"
+  authors: "Young-Woo Suh, Junghyun Kim, **Sungho Jeon**, Zungkon Yim, and Sung-Choon Park"
+  venue: "*The 19th International Workshop on Advanced Image Technology* (IWAIT 2016), Busan, Republic of Korea, January 2016."
+
+
+# ---------- 2015 ----------
+
+- year: 2015
+  type: journal
+  label: "Journal"
+  title: "Advanced preamble transmit diversity of polarized DVB-T2 MISO system using hybrid differential modulation"
+  url: "https://doi.org/10.1109/TBC.2015.2465142"
+  authors: "Zifeng Kui, Jae-Shin Han, [Jeong-Min Choi](https://kr.linkedin.com/pub/jeong-min-choi/8a/a59/93/en), **Sungho Jeon**, Joosung Park, Youngho Oh, and Jong-Soo Seo"
+  venue: "*IEEE Transactions on Broadcasting*, vol. 61, no. 4, pp. 723-728, December 2015."
+
+- year: 2015
+  type: journal
+  label: "Journal"
+  title: "MIMO Cloud Transmission Based on BICM-ID for High Data Rate Local Contents Delivery"
+  url: "https://doi.org/10.1109/TBC.2015.2461092"
+  authors: "**Sungho Jeon**, Jae-Shin Han, [Robin Shrestha](https://kr.linkedin.com/pub/robin-shrestha/37/409/757), Sung Ik Park, Ha-Kyun Mok, Heung Mook Kim, and Jong-Soo Seo"
+  venue: "*IEEE Transactions on Broadcasting*, vol. 61, no. 4, pp. 580-589, December 2015."
+
+- year: 2015
+  type: journal
+  label: "Journal"
+  title: "A study on the performance of channel-mismatched equalizations in D-TR-STBC-SC relaying network"
+  url: "https://doi.org/10.1587/transcom.E98.B.2079"
+  authors: "[Jeong-Min Choi](https://kr.linkedin.com/pub/jeong-min-choi/8a/a59/93/en), [Robin Shrestha](https://kr.linkedin.com/pub/robin-shrestha/37/409/757), **Sungho Jeon**, and Jong-Soo Seo"
+  venue: "*IEICE Transactions on Communications*, vol. E98-B, no. 10, pp. 2079-2096, October 2015."
+
+- year: 2015
+  type: journal
+  label: "Journal"
+  title: "Formulating the Net Gain of MISO-SFN in the Presence of Self-Interferences"
+  url: "http://www.radioeng.cz/fulltexts/2015/15_02_0643_0649.pdf"
+  authors: "**Sungho Jeon**, Junghyun Kim, Ha-Kyun Mok, and Jong-Soo Seo"
+  venue: "*Radioengineering*, vol. 24, no. 2, pp. 643-649, June 2015."
+
+- year: 2015
+  type: journal
+  label: "Journal"
+  title: "Formulating the Net Gain of SISO-SFN in the Presence of Erasure Effect"
+  url: "https://doi.org/10.1109/TBC.2015.2400812"
+  authors: "**Sungho Jeon**, Junghyun Kim, Jae-Shin Han, and Jong-Soo Seo"
+  venue: "*IEEE Transactions on Broadcasting*, vol. 61, no. 2, pp. 323-326, June 2015."
+
+- year: 2015
+  type: journal
+  label: "Journal"
+  title: "Cooperative Space-Time Block Coded Full-Duplex Relaying over Frequency-Selective Channel"
+  url: "https://doi.org/10.1049/iet-com.2014.0960"
+  authors: "**Sungho Jeon**, Jae-Shin Han, [Jeong-Min Choi](https://kr.linkedin.com/pub/jeong-min-choi/8a/a59/93/en), and Jong-Soo Seo"
+  venue: "*IET Communications*, vol. 9, no. 7, pp. 960–968, May 2015."
+
+- year: 2015
+  type: journal
+  label: "Journal"
+  lang: ko
+  title: "지상파 4K UHD 스포츠 라이브 중계방송"
+  url: "https://www.kibme.org/resources/journal/20180731173301936.pdf"
+  authors: "조인준, 함상진, 김산성, 김병선, 김상훈, **전성호**"
+  venue: "2015.1. 『방송공학회논문지』, 20(1), 26-39."
+
+- year: 2015
+  type: conference
+  label: "Conference"
+  title: "Numerical Analysis on the Net Gross MISO-SFNG in DVB-T2 System"
+  url: "https://doi.org/10.1109/BMSB.2015.7177217"
+  authors: "**Sungho Jeon**, Junghyun Kim, Jae-Shin Han, Sang-Hun Kim, Jeong-Deok Kim, and Jong-Soo Seo"
+  venue: "*The 10th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2015), Ghent, Belgium, June 2015."
+  links:
+    - { text: "Slide", url: "https://drive.google.com/file/d/1FCHj_LYBex2rlroWGsQtD9dg4d_gJQeV/preview" }
+
+- year: 2015
+  type: conference
+  label: "Conference"
+  title: "Improved Preamble Scheme Utilizing Hybrid Differential Modulation in Polarized DVB-T2 MISO System"
+  url: "https://doi.org/10.1109/BMSB.2015.7177210"
+  authors: "Zifeng Kui, Jae-Shin Han, Jeong-Min Choi, **Sungho Jeon**, Youngho Oh and Jong-Soo Seo"
+  venue: "*The 10th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2015), Ghent, Belgium, June 2015."
+
+- year: 2015
+  type: conference
+  label: "Conference"
+  title: "Interference Suppression and Link Selection for Amplify-and-Forward Multiple Full Duplex Relays"
+  url: "https://doi.org/10.1109/BMSB.2015.7177201"
+  authors: "Jae-Shin Han, Jeong-Min Choi, **Sungho Jeon**, Robin Shrestha, and Jong-Soo Seo"
+  venue: "*The 10th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2015), Ghent, Belgium, June 2015."
+
+- year: 2015
+  type: conference
+  label: "Conference"
+  title: "The New Phase of Terrestrial UHD Service: Live 4K UHD Broadcasting via Terrestrial Channel"
+  authors: "Sansung Kim, Byungsun Kim, Sangjin Hahm, Injoon Cho, Sanghoon Kim, and **Sungho Jeon**"
+  venue: "*NAB Broadcast Engineering Conference 2015*, Las Vegas, NV, April 2015."
+
+- year: 2015
+  type: standard
+  label: "ITU-R"
+  title: "Proposed text for the preliminary draft new Report ITU-R BT.[UHDTV-DTT TRIALS] - Status of field trials of UHDTV over DVB-T2 networks in Korea"
+  url: "http://www.itu.int/md/R12-WP6A-C-0532/en"
+  venue: "ITU-R WP6A Contribution 532, February 2015."
+  outcome: "Adopted in [Draft new Report ITU-R BT.[UHDTV-DTT TRIALS] - Collection of field trials of UHDTV over DTT networks](http://www.itu.int/md/R12-SG06-C-0356)."
+
+- year: 2015
+  type: article
+  label: "Article"
+  title: "Terrestrial 4K UHD Live Broadcasting of Sports Events"
+  url: "https://abu-prod-wp-media.s3.ap-southeast-1.amazonaws.com/uploads/2026/08/TR_261_2015_Q1.pdf"
+  authors: "Injoon Cho, Byungsun Kim, Sangjin Hahm, Sanghun Kim, and **Sungho Jeon**"
+  venue: "*ABU Technical Review*, no. 261, pp. 2-8, January-March 2015."
+  award: "Second Commended Article Prize"
+  award_url: "https://abu-prod-wp-media.s3.ap-southeast-1.amazonaws.com/uploads/2026/08/TR_264_2015_Q4.pdf#page=22"
+
+
+# ---------- 2014 ----------
+
+- year: 2014
+  type: journal
+  label: "Journal"
+  title: "Design of Training Sequences and Channel Estimation for Amplify-and-Forward Two-Path Relaying Networks"
+  url: "https://link.springer.com/article/10.1186/1687-1499-2014-113"
+  authors: "Jeong-Min Choi, Jae-Shin Han, **Sungho Jeon**, and Jong-Soo Seo"
+  venue: "*EURASIP Journal on Wireless Communications and Networking*, vol. 2014, Article ID 113, July 2014."
+
+- year: 2014
+  type: journal
+  label: "Journal"
+  title: "Cooperative networks with amplify-and-forward multiple-full-duplex relays"
+  url: "https://doi.org/10.1109/TWC.2014.030314.131068"
+  authors: "Jae-Shin Han, Jong-Seob Baek, **Sungho Jeon**, and Jong-Soo Seo"
+  venue: "*IEEE Transactions on Wireless Communications*, vol. 13, no. 4, pp. 2137-2149, April 2014."
+
+- year: 2014
+  type: journal
+  label: "Journal"
+  title: "Definition and Properties of the Erasure Effect in Single-Frequency Network with Two Synchronized Transmitters"
+  url: "https://doi.org/10.1109/LAWP.2014.2309699"
+  authors: "**Sungho Jeon**, Jaekwon Lee, Jeong-Min Choi, and Jong-Soo Seo"
+  venue: "*IEEE Antennas and Wireless Propagation Letters*, vol. 13, pp. 439-442, March 2014."
+
+- year: 2014
+  type: journal
+  label: "Journal"
+  title: "Analysis of the Network Gains of SISO and MISO Single Frequency Network Broadcast Systems"
+  url: "https://doi.org/10.1587/transcom.E97.B.182"
+  authors: "**Sungho Jeon**, Jong-Seob Baek, Junghyun Kim, and Jong-Soo Seo"
+  venue: "*IEICE Transactions on Communications*, vol. E97-B, no. 1, pp. 182-189, January 2014."
+
+- year: 2014
+  type: conference
+  label: "Conference"
+  title: "Low-Complexity Switched Soft Demapper for Rotated Non-Uniform Constellation DVB-NGH Systems"
+  url: "https://doi.org/10.1109/BMSB.2014.6873525"
+  authors: "Yuting Tao, Hak-Jin Kim, **Sungho Jeon**, and Jong-Soo Seo"
+  venue: "*The 9th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2014), Beijing, China, June 2014."
+  award: "Best Student Paper Award"
+
+- year: 2014
+  type: conference
+  label: "Conference"
+  title: "Multiple-Input Multiple-Output Cloud Transmission for High Data Rate Local Contents Delivery"
+  url: "https://doi.org/10.1109/BMSB.2014.6873521"
+  authors: "**Sungho Jeon**, Jae-Shin Han, Hak-Jin Kim, Yuting Tao, Sung Ik Park, Zungkon Yim, Heung Mook Kim, and Jong-Soo Seo"
+  venue: "*The 9th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2014), Beijing, China, June 2014."
+  links:
+    - { text: "Slide", url: "https://drive.google.com/file/d/10wmxCB1HqArFKBeCYu9bPgDEO7SYb5ne/preview" }
+
+- year: 2014
+  type: conference
+  label: "Conference"
+  lang: ko
+  title: "MMSE-DFE와 Sparse-DFE의 등화기 계수 가중치 결합을 이용한 ToV SNR 시간율 향상 기법"
+  url: "http://www.dbpia.co.kr/Journal/ArticleDetail/NODE06086048"
+  authors: "**전성호**, 이재권, 김정현, 임중곤"
+  venue: "2014.6. 『한국방송공학회 하계학술대회』, 제주대학교."
+
+- year: 2014
+  type: conference
+  label: "Conference"
+  lang: ko
+  title: "DMB 시스템을 위한 채널 임펄스 응답 분석시스템 개발"
+  url: "http://www.dbpia.co.kr/Journal/ArticleDetail/NODE06086013"
+  authors: "이재권, 김정현, **전성호**, 임중곤"
+  venue: "2014.6. 『한국방송공학회 하계학술대회』, 제주대학교."
+  award: "좌장추천우수논문"
+
+- year: 2014
+  type: conference
+  label: "Conference"
+  lang: ko
+  title: "지상파방송 직접수신정보 안내시스템"
+  url: "http://www.dbpia.co.kr/Journal/ArticleDetail/NODE06085998"
+  authors: "김정현, **전성호**, 이재권, 임중곤"
+  venue: "2014.6. 『한국방송공학회 하계학술대회』, 제주대학교."
+
+- year: 2014
+  type: article
+  label: "Article"
+  lang: ko
+  title: "국내 지상파 UHDTV 표준화와 서비스 추진 동향"
+  url: "https://scienceon.kisti.re.kr/srch/selectPORSrchArticle.do?cn=JAKO201430754388415"
+  authors: "임중곤, 함상진, 김상훈, 김윤형, **전성호**, 김병선"
+  venue: "2014.9. 『전자파기술』, 25(5), 3-12."
+
+- year: 2014
+  type: article
+  label: "Article"
+  lang: ko
+  title: "4K UHDTV 송수신 장비 개발 및 실험방송 현황"
+  url: "https://www.kibme.org/resources/journal/20180803110923423.pdf"
+  authors: "**전성호**, 김상훈, 조인준, 김정덕, 김병선, 서종수"
+  venue: "2014.4. 『방송공학회지』, 19(2), 27-35."
+
+
+# ---------- 2013 ----------
+
+- year: 2013
+  type: journal
+  label: "Journal"
+  lang: ko
+  title: "에너지 효율적 차세대 방송망 구축을 위한 증폭기 특성과 신호 모델"
+  url: "https://doi.org/10.5909/JBE.2013.18.6.884"
+  authors: "한재신, **전성호**, 최정민, 서종수"
+  venue: "2013.11. 『방송공학회논문지』, 18(6), 884-894."
+
+- year: 2013
+  type: journal
+  label: "Journal"
+  title: "Adaptive HPA Linearization Technique for Practical ATSC DTV System"
+  url: "https://doi.org/10.1109/TBC.2013.2256681"
+  authors: "Jaekwon Lee, **Sungho Jeon**, Junghyun Kim, and Young-Woo Suh"
+  venue: "*IEEE Transactions on Broadcasting*, vol. 59, no. 2, pp. 376-381, June 2013."
+
+- year: 2013
+  type: journal
+  label: "Journal"
+  lang: ko
+  title: "향상된 지상파 DTV 채널 프로파일 측정기술"
+  url: "https://doi.org/10.5909/JBE.2013.18.3.435"
+  authors: "이재권, **전성호**, 김정현, 서영우, 경일수"
+  venue: "2013.5. 『방송공학회논문지』, 18(3), 435-444."
+
+- year: 2013
+  type: conference
+  label: "Conference"
+  title: "Application of HEVC and DVB-T2 to Terrestrial 4K UHDTV Broadcast Over-the-Air Trials"
+  url: "https://doi.org/10.1049/ibc.2013.0006"
+  authors: "Sangjin Hahm, Zungkon Yim, Byungsun Kim, **Sungho Jeon**, and Injoon Cho"
+  venue: "*The 2013 International Broadcasting Convention* (IBC 2013) Conference, Amsterdam, Netherlands, September 2013."
+  award: "Best Paper Award"
+
+- year: 2013
+  type: conference
+  label: "Conference"
+  title: "An Efficient Mobile Coverage Measurement System for ATSC DTV Network"
+  url: "https://doi.org/10.1109/BMSB.2013.6621776"
+  authors: "Young-Woo Suh, Young-Seok Jeong, **Sungho Jeon**, Il-Soo Kyung, and Hae-Sul Yang"
+  venue: "*The 8th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2013), West London, United Kingdom, June 2013."
+
+- year: 2013
+  type: conference
+  label: "Conference"
+  title: "Full-Duplex Multiple Relays: A High Data Rate Cooperative Communications over Rayleigh Fading Channels"
+  url: "https://doi.org/10.1109/BMSB.2013.6621744"
+  authors: "Jae-Shin Han, Jong-Seob Baek, **Sungho Jeon**, and Jong-Soo Seo"
+  venue: "*The 8th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2013), West London, United Kingdom, June 2013."
+
+- year: 2013
+  type: conference
+  label: "Conference"
+  title: "Performance of maximal ratio combining digital on-channel repeater for terrestrial DMB/DAB"
+  url: "https://doi.org/10.1109/BMSB.2013.6621748"
+  authors: "**Sungho Jeon**, Zungkon Yim, Hyeun-Pil Jin, Jeong-Min Choi, and Jong-Soo Seo"
+  venue: "*The 8th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2013), West London, United Kingdom, June 2013."
+  links:
+    - { text: "Slide", url: "https://drive.google.com/file/d/1Ef8-cme66TR-UkKzqs7h0AvqZxvMBB3e/preview" }
+
+- year: 2013
+  type: conference
+  label: "Conference"
+  lang: ko
+  title: "고화질 하이브리드 DMB 실험 방송"
+  url: "https://koreascience.kr/article/CFKO201331748034686.page"
+  authors: "김현순, 이상주, 김상훈, **전성호**, 경일수, 정신일"
+  venue: "2013.6. 『한국방송공학회 학술발표대회 논문집』, 127-129."
+
+- year: 2013
+  type: conference
+  label: "Conference"
+  lang: ko
+  title: "인스토어 쇼핑에 필요한 모바일 애플리케이션 정보구조 디자인 제안"
+  url: "http://www.riss.kr/link?id=A99689660"
+  authors: "장영훈, **전성호**, 정정아, 박정아"
+  venue: "2013.1. 『한국HCI학회 학술대회』, 380-384."
+
+- year: 2013
+  type: article
+  label: "Article"
+  title: "Experimental Broadcasting of 4K UHDTV via Terrestrial Network in Korea"
+  url: "https://abu-prod-wp-media.s3.ap-southeast-1.amazonaws.com/uploads/2026/08/TR_255_2013_Q3.pdf"
+  authors: "Zungkon Yim, **Sungho Jeon**, Sanghun Kim, Sangjin Hahm, and Byungsun Kim"
+  venue: "*ABU Technical Review*, no. 255, pp. 3-8, July-September 2013."
+  award: "First Commended Article Prize"
+  award_url: "https://abu-prod-wp-media.s3.ap-southeast-1.amazonaws.com/uploads/2026/08/TR_256_2013_Q4.pdf#page=27"
+
+- year: 2013
+  type: article
+  label: "Article"
+  lang: ko
+  title: "지상파 4K UHDTV 제1차 실험방송 결과와 향후 추진 계획"
+  url: "https://koreascience.kr/article/JAKO201319655746930.page"
+  authors: "임중곤, 김병선, 함상진, **전성호**"
+  venue: "2013.4. 『방송공학회지』, 18(2), 7-26."
+
+- year: 2013
+  type: article
+  label: "Article"
+  lang: ko
+  title: "DMB와 웹의 만남, WebDMB 서비스"
+  url: "https://koreascience.kr/article/JAKO201308138128736.page"
+  authors: "김현순, **전성호**, 이상주, 경일수, 정신일"
+  venue: "2013.1. 『방송공학회지』, 18(1), 67-73."
+
+- year: 2013
+  type: article
+  label: "Article"
+  title: "Application of HEVC and DVB-T2 to Terrestrial 4K UHDTV Broadcast Over-the-Air Trials"
+  url: "https://digital-library.theiet.org/doi/10.1049/ibc.2013.0006"
+  authors: "Sangjin Hahm, Zungkon Yim, Byungsun Kim, **Sungho Jeon**, and Injoon Cho"
+  venue: "*The Best of IET and IBC*, vol. 5, pp. 17-23, 2013."
+
+
+# ---------- 2012 ----------
+
+- year: 2012
+  type: journal
+  label: "Journal"
+  title: "Path Loss Model for Coupling Loop Interference with Multiple Reflections over Single Frequency Network"
+  url: "http://www.tandfonline.com/doi/abs/10.4103/0256-4602.105006#.VdpywvTSnJF"
+  authors: "**Sungho Jeon**, Zungkon Yim, and Jong-Soo Seo"
+  venue: "*IETE Technical Review*, vol. 29, no. 6, pp. 499-505, November-December 2012."
+
+- year: 2012
+  type: journal
+  label: "Journal"
+  title: "Error Floor Analysis of Signal Space Diversity Schemes under Erasure Effect in Single Frequency Network"
+  url: "https://doi.org/10.1109/TBC.2012.2191694"
+  authors: "**Sungho Jeon**, Jin-Yong Choi, Zungkon Yim, and Jong-Soo Seo"
+  venue: "*IEEE Transactions on Broadcasting*, vol. 58, no. 3, pp. 508-513, September 2012."
+
+- year: 2012
+  type: journal
+  label: "Journal"
+  title: "Adaptive Digital Predistortion with Iterative Noise Cancelation for Power Amplifier Linearization"
+  url: "https://doi.org/10.1587/transcom.E95.B.943"
+  authors: "**Sungho Jeon**, Junghyun Kim, Jaekwon Lee, Young-Woo Suh, and Jong-Soo Seo"
+  venue: "*IEICE Transactions on Communications*, vol. E95-B, no. 3, pp. 943-949, March 2012."
+
+- year: 2012
+  type: conference
+  label: "Conference"
+  lang: ko
+  title: "KBS관악산UHDTV실험국 지상파 4K-UHDTV 실험방송 전송시스템"
+  url: "https://koreascience.kr/article/CFKO201231748033654.page"
+  authors: "**전성호**, 이재권, 임중곤, 전성상, 경일수"
+  venue: "2012.11. 『한국방송공학회 학술발표대회 논문집』, 77-80."
+  links:
+    - { text: "Slide", url: "https://drive.google.com/file/d/1ux3RICy6gA-Hgf9fvgRjq6IcZmT5ysWj/preview" }
+
+- year: 2012
+  type: conference
+  label: "Conference"
+  title: "Pre- and Post-FFT MISO Processing for Digital On-Channel Repeater with Receive Antenna Arrays"
+  url: "https://doi.org/10.1109/BMSB.2012.6264271"
+  authors: "**Sungho Jeon**, Jeongmin Choi, Jaehyun Bae, Zungkon Yim, Beomgoo Lee, Man-Sik Kim, and Jong-Soo Seo"
+  venue: "*The 7th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2012), Seoul, Republic of Korea, June 2012."
+
+- year: 2012
+  type: conference
+  label: "Conference"
+  title: "Web-based Smart DMB Platform; Hybrid Platform for Mobile Broadcasting and Telecommunication"
+  url: "https://doi.org/10.1109/BMSB.2012.6264229"
+  authors: "Hyunsoon Kim, Sanghun Kim, **Sungho Jeon**, Ilsoo Kyung, and Shinil Chung"
+  venue: "*The 7th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2012), Seoul, Republic of Korea, June 2012."
+
+- year: 2012
+  type: conference
+  label: "Conference"
+  title: "An Implementation on Hybrid Service of Terrestrial Mobile Broadcasting with Web Technology"
+  url: "http://www.nab.org/xert/scitech/2012/TVtechcheck/TV050712.asp"
+  authors: "Shinil Chung, **Sungho Jeon**, Jeongdeok Kim, Sanghoon Kim, and Ilsoo Kyung"
+  venue: "*The 2012 NAB Broadcast Engineering Conference* (NAB 2012), Las Vegas, NV, April 2012."
+
+- year: 2012
+  type: conference
+  label: "Conference"
+  title: "A Time-Domain Channel Equalizer using Sample Matrix Inversion for T-DMB E-DOCR Systems"
+  url: "https://ieeexplore.ieee.org/document/6174890"
+  authors: "Jaehyeon Bae, **Sungho Jeon**, Jeongmin Choi, and Jong-Soo Seo"
+  venue: "*International Conference on Advanced Communication Technology* (ICACT 2012), Pyeongchang, Republic of Korea, February 2012."
+
+- year: 2012
+  type: conference
+  label: "Conference"
+  title: "Coupling Loop Multipath Channel Model with Reflection Over OFDM-based Single Frequency Network"
+  url: "https://doi.org/10.1109/ICCE.2012.6161969"
+  authors: "**Sungho Jeon**, Ho Jin Ryu, Zungkon Yim, Sung-Gyu Park, and Jong-Soo Seo"
+  venue: "*IEEE International Conference on Consumer Electronics* (ICCE 2012), Las Vegas, NV, January 2012."
+
+
+# ---------- 2011 ----------
+
+- year: 2011
+  type: journal
+  label: "Journal"
+  title: "Normalization Factor of Hierarchically Modulated Symbols for Advanced T-DMB System"
+  url: "https://doi.org/10.1109/TBC.2011.2139030"
+  authors: "Zungkon Yim and **Sungho Jeon**"
+  venue: "*IEEE Transactions on Broadcasting*, vol. 57, no. 3, pp. 713-717, September 2011."
+
+- year: 2011
+  type: conference
+  label: "Conference"
+  title: "Open-Loop Unitary Precoding for Parallel Interference Cancellation in MIMO Systems"
+  url: "https://doi.org/10.1109/BMSB.2011.5954917"
+  authors: "**Sungho Jeon**, Jeongmin Choi, Ilsoo Kyung, and Jong-Soo Seo"
+  venue: "*IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2011), Nürnberg, Germany, June 2011."
+
+- year: 2011
+  type: conference
+  label: "Conference"
+  title: "A Novel Dual-Polarized Transceiver in Layered SFBC-OFDM Broadcasting Systems"
+  url: "https://doi.org/10.1109/BMSB.2011.5954906"
+  authors: "Jeongmin Choi, Jin-Yong Choi, Seung-Hwan Choi, **Sungho Jeon**, and Jong-Soo Seo"
+  venue: "*IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2011), Nürnberg, Germany, June 2011."
+
+- year: 2011
+  type: standard
+  label: "W3C"
+  title: "Statement of interest in participating in the Workshop"
+  authors: "Sanghun Kim, **Sungho Jeon**, Ilsoo Kyung, Geunsoo Park"
+  venue: "The Third W3C Web and TV Workshop, Hollywood, California, USA, September 2011."
+
+
+# ---------- 2010 ----------
+
+- year: 2010
+  type: journal
+  label: "Journal"
+  lang: ko
+  title: "DVB-T2 16K LDPC 부호가 적용된 MIMO-OFDM 시스템에서의 성분 맞교환 기술 이득"
+  url: "https://doi.org/10.5909/JBE.2010.15.6.749"
+  authors: "**전성호**, 임중곤, 경일수, 김만식"
+  venue: "2010.11. 『방송공학회논문지』, 15(6), 749-756."
+
+- year: 2010
+  type: journal
+  label: "Journal"
+  title: "On the Distribution of MISO Channel Capacity in the Interference-limited System"
+  url: "https://doi.org/10.1587/transcom.E93.B.377"
+  authors: "**Sungho Jeon**, Soon Up Hwang, Ilsoo Kyung, and Jong-soo Seo"
+  venue: "*IEICE Transactions on Communications*, vol. E93-B, no. 2, pp. 377-380, February 2010."
+
+- year: 2010
+  type: conference
+  label: "Conference"
+  lang: ko
+  title: "DVB-T2 16K LDPC 부호가 적용된 MIMO-OFDM 시스템에서의 성분 맞교환 기술 이득"
+  url: "https://koreascience.kr/article/CFKO201033254124220.page"
+  authors: "**전성호**, 임중곤, 경일수, 김만식"
+  venue: "2010.7. 『한국방송공학회 학술발표대회 논문집』, 164-167."
+  award: "좌장추천우수논문"
+
+- year: 2010
+  type: conference
+  label: "Conference"
+  title: "An Improved LUT based DPD Technique for Nonlinear HPA in ATSC DTV System"
+  url: "https://doi.org/10.1109/ISBMSB.2010.5463094"
+  authors: "Jaekwon Lee, **Sungho Jeon**, Junghyun Kim, Ho Jin Ryu, Young-Woo Suh, Ha-Kyun Mok and Man-Sik Kim"
+  venue: "*2010 IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2010), Shanghai, China, March 2010."
+
+- year: 2010
+  type: conference
+  label: "Conference"
+  title: "An Adaptive Digital Predistorter with Iterative Noise Cancelation"
+  url: "https://doi.org/10.1109/ISBMSB.2010.5463125"
+  authors: "**Sungho Jeon**, Junghyun Kim, Jaekwon Lee, Ho Jin Ryu, Young-Woo Suh, Ha-Kyun Mok and Man-Sik Kim"
+  venue: "*2010 IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2010), Shanghai, China, March 2010."
+
+- year: 2010
+  type: conference
+  label: "Conference"
+  title: "Component-Interleaved Alamouti Coding with Rotated Constellations for Signal Space Diversity"
+  url: "https://ieeexplore.ieee.org/document/5463128"
+  authors: "**Sungho Jeon**, Jaekwon Lee, Ilsoo Kyung and Man-Sik Kim"
+  venue: "*2010 IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2010), Shanghai, China, March 2010."
+
+- year: 2010
+  type: conference
+  label: "Conference"
+  title: "A Layered Spatial Modulation Technique for MIMO-OFDM Systems"
+  url: "https://doi.org/10.1109/ISBMSB.2010.5463156"
+  authors: "Soon Up Hwang, **Sungho Jeon**, Jin-yong Choi, and Jongsoo Seo"
+  venue: "*2010 IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2010), Shanghai, China, March 2010."
+
+- year: 2010
+  type: standard
+  label: "DVB"
+  title: "Open-Loop Unitary Precoding with Cross-polarized Antennas for High-order Modulation"
+  authors: "**Sungho Jeon**, Zungkon Yim, Ilsoo Kyung, and Man-Sik Kim"
+  venue: "DVB-NGH069, February 2010."
+
+- year: 2010
+  type: standard
+  label: "DVB"
+  title: "Component-Swapping over Transmit Antennas as a Spatial Interleaver"
+  authors: "**Sungho Jeon**, Zungkon Yim, Ilsoo Kyung, and Man-Sik Kim"
+  venue: "DVB-NGH068, February 2010."
+
+
+# ---------- 2009 ----------
+
+- year: 2009
+  type: journal
+  label: "Journal"
+  lang: ko
+  title: "채널 부호화된 OFDM 시스템을 위한 공간 변조를 이용한 새로운 전송 기법"
+  url: "https://journal.kics.or.kr/digital-library/33115"
+  authors: "황순업, 김영기, **전성호**, 강우석, 서종수"
+  venue: "2009.7. 『한국통신학회논문지』, 34(7), 515-522."
+
+- year: 2009
+  type: journal
+  label: "Journal"
+  title: "Soft-Output ML Detector for Spatial Modulation OFDM Systems"
+  url: "https://doi.org/10.1587/elex.6.1426"
+  authors: "Soon Up Hwang, **Sungho Jeon**, Sangjin Lee, and Jong-soo Seo"
+  venue: "*IEICE Electronics Express*, vol. 6, no. 19, pp. 1426-1431, 2009."
+
+- year: 2009
+  type: conference
+  label: "Conference"
+  lang: ko
+  title: "신호공간 다이버시티 기법이 적용된 시스템에서 최대비 합성 수신의 이득 분석"
+  url: "https://koreascience.kr/article/CFKO200924438479777.page"
+  authors: "**전성호**, 경일수, 김만식"
+  venue: "2009.11. 『한국방송공학회 학술발표대회 논문집』, 35-38."
+
+- year: 2009
+  type: conference
+  label: "Conference"
+  title: "On the Condition of Adaptive Digital Predistorter with Real-Time Update"
+  url: "https://doi.org/10.1109/ISCIT.2009.5341227"
+  authors: "**Sungho Jeon**, Junghyun Kim, Jaekwon Lee, Young-Woo Suh, Ho Jin Ryu, Ha-Kyun Mok and Man-Sik Kim"
+  venue: "*The 9th International Symposium on Communications and Information Technology* (ISCIT 2009), Songdo, Incheon, Republic of Korea, September 2009."
+
+- year: 2009
+  type: conference
+  label: "Conference"
+  title: "On the Distribution of MISO Channel Capacity in the Noise and Interference-limited Systems"
+  url: "https://doi.org/10.1109/VETECF.2009.5378959"
+  authors: "**Sungho Jeon**, Soon Up Hwang, Ilsoo Kyung and Jong-Soo Seo"
+  venue: "*The 70th IEEE Semiannual Vehicular Technology Conference* (IEEE VTC 2009-Fall), Anchorage, Alaska, USA, September 2009."
+
+- year: 2009
+  type: conference
+  label: "Conference"
+  title: "Component-Interleaved Receive MRC with Rotated Constellation for Signal Space Diversity"
+  url: "https://doi.org/10.1109/VETECF.2009.5379002"
+  authors: "**Sungho Jeon**, Ilsoo Kyung and Man-Sik Kim"
+  venue: "*The 70th IEEE Semiannual Vehicular Technology Conference* (IEEE VTC 2009-Fall), Anchorage, Alaska, USA, September 2009."
+
+- year: 2009
+  type: conference
+  label: "Conference"
+  title: "Spatial Diversity Technique Combined with Rotated Constellation for MIMO-OFDM Systems"
+  url: "https://doi.org/10.1109/PIMRC.2009.5450227"
+  authors: "Seokjoon Hong, Jin-yong Choi, Soon Up Hwang, **Sungho Jeon**, and Jong-Soo Seo"
+  venue: "*The 20th IEEE International Symposium on Personal, Indoor and Mobile Radio Communications* (IEEE PIMRC 2009), Tokyo, Japan, September 2009."
+
+- year: 2009
+  type: conference
+  label: "Conference"
+  lang: ko
+  title: "채널 피드백이 있는 환경에서 신호 공간 다이버시티 획득 가능한 전송 기법"
+  url: "http://www.dbpia.co.kr/Journal/ArticleDetail/NODE02088675"
+  authors: "조순기, 황순업, **전성호**, 서종수"
+  venue: "2009.6. 『한국통신학회 학술대회논문집』, 1019-1020."
+
+- year: 2009
+  type: conference
+  label: "Conference"
+  title: "Performance Evaluation of MIMO-OFDM with Signal Space Diversity Over Frequency Selective Channels"
+  url: "https://doi.org/10.1109/ISBMSB.2009.5133821"
+  authors: "Soon Up Hwang, Jin-Yong Choi, **Sungho Jeon**, Ho Jin Ryu, and Jong-Soo Seo"
+  venue: "*IEEE International Symposium on Broadband Multimedia Systems and Broadcasting* (IEEE BMSB 2009), Bilbao, Spain, May 2009."
+
+- year: 2009
+  type: conference
+  label: "Conference"
+  title: "Interleaved Spatial Diversity Transmission with Coordinate Interleaver for MIMO-OFDM Systems"
+  url: "https://doi.org/10.1109/VETECS.2009.5073614"
+  authors: "SeokJoon Hong, Jin-Yong Choi, Soon Up Hwang, **Sungho Jeon**, and Jong-Soo Seo"
+  venue: "*IEEE 69th Vehicular Technology Conference 2009* (VTC Spring 2009), Barcelona, Spain, April 2009."
+
+- year: 2009
+  type: conference
+  label: "Conference"
+  title: "Coordinate Interleaved Hybrid Transmission For MIMO-OFDM Systems"
+  url: "https://doi.org/10.1109/VETECS.2009.5073472"
+  authors: "Wooseok Kang, Soon Up Hwang, Jin-Yong Choi, **Sungho Jeon**, and Jong-Soo Seo"
+  venue: "*IEEE 69th Vehicular Technology Conference 2009* (VTC Spring 2009), Barcelona, Spain, April 2009."
+
+
+# ---------- 2008 ----------
+
+- year: 2008
+  type: journal
+  label: "Journal"
+  title: "A Cross-Layer Approach for Maximizing Visual Entropy Using Closed-Loop Downlink MIMO"
+  url: "https://doi.org/10.1155/2008/864606"
+  authors: "Hyungkeuk Lee, **Sungho Jeon**, and Sanghoon Lee"
+  venue: "*EURASIP Journal on Advances in Signal Processing*, vol. 2008, Article ID 864606, 14 pages, 2008."
+
+- year: 2008
+  type: conference
+  label: "Conference"
+  title: "Cooperative Local Area Contents Transmission within Single Frequency Broadcast Networks"
+  url: "https://github.com/sunghojeon/sunghojeon.github.io/blob/master/docs/research/Jeon%20et%20al.%20-%202008%20-%20Cooperative%20Local%20Area%20Contents%20Transmission%20within%20Single%20Frequency%20Broadcast%20Networks.pdf"
+  authors: "**Sungho Jeon**, Ho Jin Ryu, Ilsoo Kyung, and Man-Sik Kim"
+  venue: "*The 58th Annual IEEE Broadcast Symposium* (IEEE ABS 2008), Alexandria, VA, USA, October 2008."
+
+
+# ---------- 2007 ----------
+
+- year: 2007
+  type: journal
+  label: "Journal"
+  lang: ko
+  title: "다중 반송파 기반 광대역 네트워크 상에서 마크로스코픽 다이버시티 이득 분석"
+  url: "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001051731"
+  authors: "손혁민, 이상훈, 이형근, **전성호**"
+  venue: "2007.4. 『Telecommunications Review』, 17(2), 336-351."
+
+- year: 2007
+  type: journal
+  label: "Journal"
+  title: "A Relay-Assisted Handover Technique with Network Coding over Multihop Cellular Networks"
+  url: "https://doi.org/10.1109/LCOMM.2007.061340"
+  authors: "**Sungho Jeon** and Sanghoon Lee"
+  venue: "*IEEE Communications Letters*, vol. 11, no. 3, pp. 252-254, March 2007."
+
+- year: 2007
+  type: conference
+  label: "Conference"
+  title: "Performance Analysis of Location-based Loading Control for Downlink FH-OFDMA Systems"
+  url: "https://doi.org/10.1109/ISWCS.2007.4392433"
+  authors: "**Sungho Jeon**, Younghyun Jeon, and Sanghoon Lee"
+  venue: "*The 4th IEEE International Symposium on Wireless Communication Systems 2007* (ISWCS 2007), Trondheim, Norway, October 2007."
+
+
+# ---------- 2006 ----------
+
+- year: 2006
+  type: journal
+  label: "Journal"
+  title: "A Radio Synchronization Technique for Asynchronous Broadband Networks"
+  url: "https://doi.org/10.1093/ietcom/e89-b.12.3433"
+  authors: "**Sungho Jeon** and Sanghoon Lee"
+  venue: "*IEICE Transactions on Communications*, vol. E89-B, no. 12, pp. 3433-3437, December 2006."
+
+- year: 2006
+  type: journal
+  label: "Journal"
+  title: "Performance Gain Analysis of Dynamic Carrier Allocation using Order Statistics"
+  url: "https://doi.org/10.1093/ietcom/e89-b.11.3143"
+  authors: "Younghyun Jeon, **Sungho Jeon**, and Sanghoon Lee"
+  venue: "*IEICE Transactions on Communications*, vol. E89-B, no. 11, pp. 3143-3147, November 2006."
+
+- year: 2006
+  type: conference
+  label: "Conference"
+  title: "Performance Analysis of Location-based Dynamic Carrier Allocation in OFDM Systems"
+  url: "https://doi.org/10.1109/GLOCOM.2006.774"
+  authors: "Sungjun Ham, **Sungho Jeon**, Younghyun Jeon, and Sanghoon Lee"
+  venue: "*IEEE Global Telecommunications Conference* (GLOBECOM 2006), San Francisco, CA, USA, December 2006."
+
+- year: 2006
+  type: conference
+  label: "Conference"
+  title: "Cross-Layer Optimization for Downlink Wavelet Image Transmission"
+  url: "https://doi.org/10.1109/GLOCOM.2006.225"
+  authors: "Hyungkeuk Lee, **Sungho Jeon**, and Sanghoon Lee"
+  venue: "*IEEE Global Telecommunications Conference* (GLOBECOM 2006), San Francisco, CA, USA, December 2006."
+
+- year: 2006
+  type: conference
+  label: "Conference"
+  title: "A Hierarchical Network Synchronization Technique for Asynchronous Broadband Networks"
+  url: "https://doi.org/10.1109/COINNGNCON.2006.4454590"
+  authors: "**Sungho Jeon** and Sanghoon Lee"
+  venue: "*The Joint International Conference on Optical Internet and Next Generation Network* (COIN-NGNCON 2006), Jeju, Republic of Korea, July 2006."
+
+
+# ---------- 2005 ----------
+
+- year: 2005
+  type: conference
+  label: "Conference"
+  lang: ko
+  title: "OFDM 기반 광대역 엑세스 망에서 동기화 기술"
+  url: "http://www.dbpia.co.kr/Journal/ArticleDetail/NODE02154962"
+  authors: "**전성호**, 손혁민, 이상훈"
+  venue: "2005.6. 『한국통신학회 학술대회논문집』, 376-379."
+
+- year: 2005
+  type: conference
+  label: "Conference"
+  lang: ko
+  title: "OFDM 기반 광대역 엑세스 망에서 세미-소프트 핸드오버 기술"
+  url: "http://www.dbpia.co.kr/Journal/ArticleDetail/NODE02154970"
+  authors: "이형극, **전성호**, 이상훈"
+  venue: "2005.6. 『한국통신학회 학술대회논문집』, 404-407."

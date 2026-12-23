@@ -511,6 +511,8 @@ th {
 }
 
 .pub-badge--standard {
+  color: $accentStrong;
+  border-color: $accent;
   border-style: dashed;
 }
 
@@ -1683,5 +1685,206 @@ a.gt-dot:focus-visible {
   .gt-axis .gt-label,
   .gt-grp .gt-track {
     display: none;
+  }
+}
+
+/* Research: results by topic & publications by year */
+[hidden] {
+  display: none !important;
+}
+
+.rs-topics dl {
+  margin: 0;
+}
+
+.rs-topics dl > div {
+  display: grid;
+  grid-template-columns: 15.5em 1fr;
+  column-gap: 20px;
+  padding: 11px 0;
+  border-bottom: 1px solid $border;
+}
+
+.rs-topics dt {
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.rs-topics dd {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.rs-chain {
+  display: block;
+  color: $inkMuted;
+  font-size: 0.88rem;
+}
+
+.rs-archive {
+  margin-top: 3.2rem;
+  scroll-margin-top: 12px;
+}
+
+.rs-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  background: $paper;
+  border-bottom: 1px solid $border;
+}
+
+.rs-bar .filter-chip span {
+  margin-left: 2px;
+  font-size: 0.9em;
+  font-variant-numeric: tabular-nums;
+}
+
+.rs-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 12px;
+  padding: 10px 0 8px;
+  border-bottom: 1px solid $border;
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.rs-jump a {
+  color: $inkMuted;
+  border-bottom-color: transparent;
+}
+
+.rs-jump a:hover,
+.rs-jump a:focus {
+  color: $accentStrong;
+  border-bottom-color: $accentStrong;
+}
+
+.rs-year {
+  display: grid;
+  grid-template-columns: 5rem 1fr;
+  border-bottom: 1px solid $border;
+  scroll-margin-top: 10px;
+}
+
+.rs-year h3 {
+  position: sticky;
+  top: 0;
+  align-self: start;
+  margin: 0;
+  padding: 15px 0;
+  font-size: 1.3rem;
+  color: $accentStrong;
+  font-variant-numeric: tabular-nums;
+}
+
+.rs-list {
+  list-style: none;
+  margin: 0;
+  padding: 6px 0;
+  min-width: 0;
+}
+
+.rs-item {
+  display: grid;
+  grid-template-columns: 7.6rem 1fr;
+  margin: 0;
+  padding: 10px 8px 10px 0;
+  scroll-margin-top: 10px;
+}
+
+.rs-item:target {
+  background: $paperMuted;
+  box-shadow: -8px 0 0 $paperMuted, -11px 0 0 $accent;
+}
+
+.rs-item > .pub-badge {
+  justify-self: start;
+  align-self: start;
+  margin: 4px 0 0;
+}
+
+.rs-body {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.rs-body p {
+  margin: 0;
+}
+
+.rs-title {
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.rs-sub,
+.rs-authors,
+.rs-venue,
+.rs-outcome {
+  font-size: 0.86rem;
+  line-height: 1.6;
+  color: $inkMuted;
+}
+
+.rs-authors {
+  margin-top: 2px !important;
+}
+
+.rs-outcome {
+  margin-top: 3px !important;
+  padding-left: 12px;
+  border-left: 2px solid $border;
+}
+
+.rs-role {
+  color: $ink;
+}
+
+.rs-link {
+  white-space: nowrap;
+}
+
+// The filter row stays in view only where it fits on one line.
+@media screen and (min-width: 1160px) {
+  .rs-bar {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+  }
+
+  .rs-year {
+    scroll-margin-top: 56px;
+  }
+
+  .rs-year h3 {
+    top: 56px;
+  }
+
+  .rs-item,
+  .rs-item a {
+    scroll-margin-top: 62px;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .rs-topics dl > div,
+  .rs-year,
+  .rs-item {
+    grid-template-columns: 1fr;
+  }
+
+  .rs-year h3 {
+    position: static;
+    padding-bottom: 0;
+  }
+
+  .rs-item > .pub-badge {
+    margin: 0 0 4px;
   }
 }

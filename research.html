@@ -1,0 +1,155 @@
+---
+layout: default
+permalink: /research/
+title: Research
+---
+
+{% assign pubs = site.data.publications %}
+{% assign years = pubs | map: "year" | uniq | sort | reverse %}
+{% assign types = "journal,conference,standard,article" | split: "," %}
+
+<style media="print">
+  .site-sidebar, .rs-bar, .rs-jump { display: none; }
+  .site-main { padding: 0; }
+  .rs-item { break-inside: avoid; }
+  .rs-year h3 { position: static; }
+  .pub-badge--award { color: #141414; background: none; }
+</style>
+
+<section class="page-intro">
+  <h1 class="page-title">Research</h1>
+  <p class="page-subtitle">Broadcast systems engineering for terrestrial networks, with emphasis on data services, precise positioning, and resilient public infrastructure.</p>
+</section>
+
+<section class="rs-topics" aria-labelledby="results-by-topic">
+  <h2 class="home-section-title" id="results-by-topic">Selected Results by Topic</h2>
+  <dl>
+    <div>
+      <dt>Broadcast RTK (eGPS)</dt>
+      <dd>World-first commercial cm-level positioning over terrestrial broadcast networks, in service in Korea.
+        <span class="rs-chain"><a href="#hybrid-rtk">IEEE BMSB 2026</a> (first author)</span></dd>
+    </div>
+    <div>
+      <dt>Emergency alert latency</dt>
+      <dd>End-to-end latency analysis, measurement, and optimization for emergency alert delivery over ATSC 3.0.
+        <span class="rs-chain"><a href="#emergency-alert-latency">IEEE BMSB 2026</a> (co-author, Best Paper Award)</span></dd>
+    </div>
+    <div>
+      <dt>Drone-based antenna measurement</dt>
+      <dd>Field verification of DTV transmitting antenna patterns, which became the case basis for a TTA measurement standard.
+        <span class="rs-chain"><a href="#ttar-07-0048">TTAR-07.0048</a> (2025) &rarr; <a href="#ttak-ko-07-0175">TTAK.KO-07.0175</a> (2026, co-editor)</span></dd>
+    </div>
+    <div>
+      <dt>Nationwide UHD network monitoring</dt>
+      <dd>Integrated 24/7 monitoring of ATSC 3.0 single frequency networks.
+        <span class="rs-chain"><a href="#ttak-ko-07-0154">TTAK.KO-07.0154</a> (2021, revised 2023) &middot; <a href="#sfn-monitoring">IEEE BMSB 2022</a> and <a href="#sfn-anomaly-detection">2023</a> (first author)</span></dd>
+    </div>
+    <div>
+      <dt>In-vehicle ATSC 3.0 reception</dt>
+      <dd>Multi-antenna diversity reception in the Seoul metropolitan area.
+        <span class="rs-chain"><a href="#multi-antenna-seoul">IEEE BMSB 2021</a>, <a href="#in-vehicle-reception">IEEE Trans. Broadcasting 2024</a>, and <a href="#diversity-antenna-types">IEEE BMSB 2025</a> (co-author) &middot; <a href="#wp6a-81">ITU-R WP6A Contribution 81</a> (2024), now Annex 12 of <a href="https://www.itu.int/pub/R-REP-BT.2526">Report ITU-R BT.2526-3</a></span></dd>
+    </div>
+    <div>
+      <dt>ATSC 3.0 vs. 5G Broadcast</dt>
+      <dd>Physical-layer performance comparison, including laboratory and field tests.
+        <span class="rs-chain">IEEE Trans. Broadcasting <a href="#comparison-handheld">2023</a> and <a href="#comparison-tbc-2025">2025</a>, IEEE BMSB 2024 (<a href="#comparison-lab-field">lab and field</a>, <a href="#comparison-cellular">cellular</a>) (co-author) &middot; ITU-R WP6A Contributions <a href="#wp6a-14">14</a> and <a href="#wp6a-15">15</a> (2024), now Annexes 9 and 10 of <a href="https://www.itu.int/pub/R-REP-BT.2526">Report ITU-R BT.2526-3</a> &middot; <a href="#ttar-07-0043">TTAR-07.0043/R1</a> (2024, work item proposer)</span></dd>
+    </div>
+  </dl>
+</section>
+
+<section class="rs-archive" id="full-publication-archive" aria-labelledby="publications-and-standards">
+  <h2 class="home-section-title" id="publications-and-standards">Publications and Standards by Year</h2>
+
+  <div class="rs-bar" id="rs-bar" hidden>
+    <div class="talk-filters" id="rs-filters" role="group" aria-label="Filter by type">
+      <button type="button" class="filter-chip is-active" data-type="all" aria-pressed="true">All <span>{{ pubs | size }}</span></button>
+      {% for t in types %}{% assign of_type = pubs | where: "type", t %}<button type="button" class="filter-chip" data-type="{{ t }}" aria-pressed="false">{% case t %}{% when "journal" %}Journals{% when "conference" %}Conferences{% when "standard" %}Standards &amp; contributions{% when "article" %}Articles{% endcase %} <span>{{ of_type | size }}</span></button>
+      {% endfor %}
+    </div>
+  </div>
+  <nav class="rs-jump" id="rs-jump" aria-label="Jump to year">
+    {% for y in years %}<a href="#y{{ y }}">{{ y }}</a>
+    {% endfor %}
+  </nav>
+  <p class="visually-hidden" id="rs-status" role="status"></p>
+
+{% for y in years %}{% assign of_year = pubs | where: "year", y %}
+  <section class="rs-year" id="y{{ y }}">
+    <h3>{{ y }}</h3>
+    <ul class="rs-list">
+    {% for t in types %}{% for p in of_year %}{% if p.type == t %}
+      <li class="rs-item" data-type="{{ p.type }}"{% if p.id %} id="{{ p.id }}"{% endif %}>
+        <span class="pub-badge pub-badge--{{ p.type }}">{{ p.label }}</span>
+        <div class="rs-body">
+          <p class="rs-title"{% if p.lang %} lang="{{ p.lang }}"{% endif %}>{% if p.url %}{% assign first = p.url | slice: 0 %}<a href="{% if first == '/' %}{{ site.baseurl }}{% endif %}{{ p.url | escape }}">{{ p.title | escape }}</a>{% else %}{{ p.title | escape }}{% endif %}{% if p.award %} {% if p.award_url %}<a class="pub-badge pub-badge--award" href="{{ p.award_url }}">{{ p.award }}</a>{% else %}<span class="pub-badge pub-badge--award">{{ p.award }}</span>{% endif %}{% endif %}</p>
+          {% if p.title_en %}<p class="rs-sub">{{ p.title_en | escape }}</p>{% endif %}
+          {% if p.authors %}<p class="rs-authors"{% if p.lang %} lang="{{ p.lang }}"{% endif %}>{{ p.authors | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}
+          <p class="rs-venue"{% if p.lang %} lang="{{ p.lang }}"{% endif %}>{{ p.venue | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% if p.role %} <span class="rs-role">({{ p.role | escape }})</span>{% endif %}{% for l in p.links %} <span class="rs-link">[<a href="{{ l.url | escape }}">{{ l.text }}</a>]</span>{% endfor %}</p>
+          {% if p.outcome %}<p class="rs-outcome">{{ p.outcome | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}
+        </div>
+      </li>
+    {% endif %}{% endfor %}{% endfor %}
+    </ul>
+  </section>
+{% endfor %}
+</section>
+
+<script>
+(function () {
+  var bar = document.getElementById('rs-bar');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#rs-filters .filter-chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('.rs-item'));
+  var years = Array.prototype.slice.call(document.querySelectorAll('.rs-year'));
+  var status = document.getElementById('rs-status');
+  bar.hidden = false;
+
+  function apply(type) {
+    var shown = 0;
+    chips.forEach(function (c) {
+      var on = c.getAttribute('data-type') === type;
+      c.classList.toggle('is-active', on);
+      c.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    items.forEach(function (i) {
+      i.hidden = type !== 'all' && i.getAttribute('data-type') !== type;
+      if (!i.hidden) shown++;
+    });
+    years.forEach(function (y) {
+      y.hidden = !y.querySelector('.rs-item:not([hidden])');
+      document.querySelector('#rs-jump a[href="#' + y.id + '"]').hidden = y.hidden;
+    });
+    return shown;
+  }
+
+  // A link to a record that the current filter hides shows the full list first.
+  function show(id) {
+    var target = id && document.getElementById(id);
+    if (!target || !target.closest('[hidden]')) return null;
+    status.textContent = apply('all') + ' entries shown';
+    return target;
+  }
+
+  function reveal() {
+    var target = show(location.hash.slice(1));
+    if (target) target.scrollIntoView();
+  }
+
+  // Runs before the browser follows the link, so a second click on the same link works too.
+  document.getElementById('main').addEventListener('click', function (e) {
+    var a = e.target.closest('a[href^="#"]');
+    if (a) show(a.getAttribute('href').slice(1));
+  });
+
+  document.getElementById('rs-filters').addEventListener('click', function (e) {
+    var chip = e.target.closest('.filter-chip');
+    if (!chip) return;
+    var archive = document.getElementById('full-publication-archive');
+    var n = apply(chip.getAttribute('data-type'));
+    status.textContent = n + ' entries shown';
+    if (archive.getBoundingClientRect().top < 0) archive.scrollIntoView();
+  });
+
+  window.addEventListener('hashchange', reveal);
+  reveal();
+})();
+</script>
